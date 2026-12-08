@@ -5,10 +5,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = [
     "",
     "/areas-we-serve",
+    "/areas-we-serve/charlotte/garage-door-repair",
     "/careers",
     "/contact",
+    "/coupons",
+    "/faq",
     "/leave-a-review",
     "/privacy-policy",
+    "/results",
+    "/reviews",
+    "/services",
+    "/services/appliance-repair",
     "/terms-and-conditions"
   ];
 
