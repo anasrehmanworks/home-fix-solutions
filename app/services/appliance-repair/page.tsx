@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { createMetadata, localBusinessSchema, site } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Appliance Repair | Home Fix Solution",
+  title: "Appliance Repair",
   description:
     "Request appliance repair with Home Fix Solution. Professional diagnostics, clear service options, and responsive scheduling across 30+ states.",
   path: "/services/appliance-repair",

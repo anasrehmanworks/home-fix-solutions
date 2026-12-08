@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BadgePercent } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: Props) {
   if (!offer) return {};
   return createMetadata({
     title: `${offer.discount} ${offer.title} Coupon`,
-    description: `Claim coupon code ${offer.code} for ${offer.title} from Home Fix Solution.`,
+    description: `Claim ${offer.discount} ${offer.title} with code ${offer.code}. ${offer.details}. Call ${site.phone} or book online with Home Fix Solution.`,
     path: `/offers/${offer.slug}`
   });
 }
@@ -69,6 +70,19 @@ export default async function OfferPage({ params }: Props) {
               <h2 className="font-black">Coupon Code</h2>
               <p className="mt-2 text-2xl font-black tracking-wide text-brand-blue">{offer.code}</p>
             </div>
+            {service && (
+              <p className="mt-6 leading-7 text-slate-300">
+                Want the full details first? See what our{" "}
+                <Link
+                  href={`/services/${service.slug}`}
+                  className="font-bold text-brand-sky underline decoration-brand-blue underline-offset-4 transition hover:text-brand-ice"
+                >
+                  {service.title}
+                </Link>{" "}
+                service includes, the signs you need it, and answers to common
+                questions.
+              </p>
+            )}
           </div>
           <OfferRedeemForm offer={offer} />
         </div>

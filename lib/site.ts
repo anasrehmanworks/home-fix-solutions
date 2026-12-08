@@ -63,6 +63,8 @@ export type ServiceCategory =
 export type ServicePage = {
   slug: string;
   title: string;
+  seoTitle: string;
+  seoDescription: string;
   category: ServiceCategory;
   summary: string;
   emphasis: string;
@@ -278,6 +280,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-repair",
     title: "Garage Door Repair",
+    seoTitle: "Professional Garage Door Repair",
+    seoDescription: "Garage door repair for stuck, loud, crooked, off-track or unreliable doors — tracks, rollers, sensors and hardware. Call 757-908-4102 or book online.",
     category: "Garage Door",
     summary:
       "Responsive repair for stuck, loud, crooked, off-track, or unreliable garage doors.",
@@ -291,6 +295,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-installation",
     title: "Garage Door Installation",
+    seoTitle: "Garage Door Installation Services",
+    seoDescription: "Professional installation for new garage doors with careful sizing, balance and finish selection. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Garage Door",
     summary:
       "Professional installation for new garage doors with careful sizing, balance, and finish selection.",
@@ -304,6 +310,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-opener-repair",
     title: "Garage Door Opener Repair",
+    seoTitle: "Garage Door Opener Repair Services",
+    seoDescription: "Garage door opener repair for motors, remotes, wall controls, keypads, sensors and drive systems. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Garage Door",
     summary:
       "Troubleshooting and repair for openers, remotes, wall controls, keypads, sensors, and drive systems.",
@@ -317,6 +325,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-opener-installation",
     title: "Garage Door Opener Installation",
+    seoTitle: "Garage Door Opener Installation",
+    seoDescription: "Installation of quiet, reliable garage door openers matched to your door size and daily usage. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Garage Door",
     summary:
       "Installation of quiet, reliable garage door openers matched to your door size and usage.",
@@ -330,6 +340,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-spring-repair",
     title: "Garage Door Spring Repair",
+    seoTitle: "Garage Door Spring Repair Services",
+    seoDescription: "Garage door spring repair for worn, noisy, stretched or failing spring systems, with balance and safety checks. Call 757-908-4102 or book online.",
     category: "Garage Door",
     summary:
       "Repair for worn, noisy, stretched, or failing garage door spring systems.",
@@ -343,6 +355,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-spring-replacement",
     title: "Garage Door Spring Replacement",
+    seoTitle: "Garage Door Spring Replacement",
+    seoDescription: "Broken garage door spring? We replace broken or exhausted springs with proper balancing and cycle testing. Call 757-908-4102 or book online today.",
     category: "Garage Door",
     summary:
       "Replacement of broken or exhausted garage door springs with proper balancing and cycle testing.",
@@ -356,6 +370,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-cable-repair",
     title: "Garage Door Cable Repair",
+    seoTitle: "Garage Door Cable Repair Services",
+    seoDescription: "Garage door cable repair for frayed, loose, snapped or drum-wrapped cables, plus drum and track checks. Call 757-908-4102 or book online today.",
     category: "Garage Door",
     summary:
       "Cable repair for frayed, loose, snapped, or drum-wrapped garage door cables.",
@@ -369,6 +385,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-panel-replacement",
     title: "Garage Door Panel Replacement",
+    seoTitle: "Garage Door Panel Replacement",
+    seoDescription: "Garage door panel replacement for dented, cracked, weather-damaged or impact-damaged doors. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Garage Door",
     summary:
       "Panel replacement for dented, cracked, weather-damaged, or impact-damaged garage doors.",
@@ -382,6 +400,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-maintenance",
     title: "Garage Door Maintenance",
+    seoTitle: "Garage Door Maintenance Services",
+    seoDescription: "Preventive garage door maintenance that keeps doors safer, quieter and smoother — lubrication, balance and seals. Call 757-908-4102 or book online.",
     category: "Garage Door",
     summary:
       "Preventive maintenance that keeps residential and commercial garage doors safer, quieter, and smoother.",
@@ -395,6 +415,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "garage-door-tune-up",
     title: "Garage Door Tune-Up",
+    seoTitle: "Garage Door Tune-Up Services",
+    seoDescription: "Garage door tune-up service for noise reduction, smoother movement and full safety checks. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Garage Door",
     summary:
       "Focused garage door tune-up service for noise reduction, smoother movement, and safety checks.",
@@ -408,6 +430,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "emergency-garage-door-repair",
     title: "Emergency Garage Door Repair",
+    seoTitle: "Emergency Garage Door Repair",
+    seoDescription: "Emergency garage door repair for doors stuck open, stuck closed, damaged or unsafe. Call 757-908-4102 now or book online with Home Fix Solution.",
     category: "Garage Door",
     summary:
       "Responsive support for garage doors that are stuck open, stuck closed, damaged, or unsafe.",
@@ -421,6 +445,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "commercial-garage-door-repair",
     title: "Commercial Garage Door Repair",
+    seoTitle: "Commercial Garage Door Repair",
+    seoDescription: "Commercial garage door repair for shop doors, rolling doors and busy access points, with clear scheduling. Call 757-908-4102 or book online.",
     category: "Garage Door",
     summary:
       "Repair support for commercial garage doors, shop doors, rolling doors, and busy access points.",
@@ -434,6 +460,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "air-duct-cleaning",
     title: "Air Duct Cleaning",
+    seoTitle: "Professional Air Duct Cleaning Services",
+    seoDescription: "Professional air duct cleaning to reduce buildup in supply and return ductwork. Save $10 with code HFSDUCT10 — call 757-908-4102 or book online.",
     category: "Air Duct Cleaning",
     summary:
       "Detailed duct cleaning to reduce buildup inside supply and return ductwork.",
@@ -447,6 +475,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "dryer-vent-cleaning",
     title: "Dryer Vent Cleaning",
+    seoTitle: "Dryer Vent Cleaning Services",
+    seoDescription: "Dryer vent cleaning that clears lint restrictions and helps your dryer run efficiently again. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Air Duct Cleaning",
     summary:
       "Dryer vent cleaning that helps improve drying performance and reduce lint restrictions.",
@@ -460,6 +490,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "hvac-duct-cleaning",
     title: "HVAC Duct Cleaning",
+    seoTitle: "HVAC Duct Cleaning Services",
+    seoDescription: "HVAC duct cleaning for heating and cooling systems with dusty or restricted ductwork and weak airflow. Call 757-908-4102 or book online today.",
     category: "Air Duct Cleaning",
     summary:
       "HVAC duct cleaning for heating and cooling systems with dusty or restricted ductwork.",
@@ -473,6 +505,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "air-vent-sanitizing",
     title: "Air Vent Sanitizing",
+    seoTitle: "Air Vent Sanitizing Services",
+    seoDescription: "Air vent sanitizing for a cleaner, fresher indoor air pathway after cleaning, remodeling or odor events. Call 757-908-4102 or book online today.",
     category: "Air Duct Cleaning",
     summary:
       "Air vent sanitizing for homes and businesses that want a cleaner, fresher indoor air pathway.",
@@ -486,6 +520,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "residential-duct-cleaning",
     title: "Residential Duct Cleaning",
+    seoTitle: "Residential Duct Cleaning Services",
+    seoDescription: "Residential duct cleaning for houses, townhomes and condos — vents, returns and a full system review. Call 757-908-4102 or book online today.",
     category: "Air Duct Cleaning",
     summary:
       "Residential duct cleaning for houses, townhomes, condos, and rental properties.",
@@ -499,6 +535,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "commercial-duct-cleaning",
     title: "Commercial Duct Cleaning",
+    seoTitle: "Commercial Duct Cleaning Services",
+    seoDescription: "Commercial duct cleaning for offices, shops and shared facilities, scheduled around your operating hours. Call 757-908-4102 or book online.",
     category: "Air Duct Cleaning",
     summary:
       "Commercial duct cleaning for offices, shops, service locations, and shared facilities.",
@@ -512,6 +550,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "chimney-cleaning",
     title: "Chimney Cleaning",
+    seoTitle: "Chimney Cleaning & Sweep Services",
+    seoDescription: "Chimney cleaning and sweeping to remove soot, residue and debris before fireplace season. Save $10 with code HFSCHIMNEY10 — call 757-908-4102.",
     category: "Chimney Cleaning",
     summary:
       "Chimney cleaning to remove soot, residue, and debris before regular fireplace use.",
@@ -525,6 +565,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "chimney-inspection",
     title: "Chimney Inspection",
+    seoTitle: "Chimney Inspection Services",
+    seoDescription: "Chimney inspection with clear documentation before you use or repair your fireplace — flue, exterior and caps. Call 757-908-4102 or book online.",
     category: "Chimney Cleaning",
     summary:
       "Chimney inspection for homeowners who want clear documentation before using or repairing a fireplace.",
@@ -538,6 +580,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "chimney-repair",
     title: "Chimney Repair",
+    seoTitle: "Chimney Repair Services",
+    seoDescription: "Chimney repair for masonry, caps, flashing, crowns and moisture issues before damage spreads. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Chimney Cleaning",
     summary:
       "Chimney repair support for masonry, caps, flashing, crowns, moisture issues, and visible wear.",
@@ -551,6 +595,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "chimney-cap-installation",
     title: "Chimney Cap Installation",
+    seoTitle: "Chimney Cap Installation Services",
+    seoDescription: "Chimney cap installation to help keep out rain, leaves, animals, sparks and debris. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Chimney Cleaning",
     summary:
       "Chimney cap installation to help keep out rain, leaves, animals, sparks, and debris.",
@@ -564,6 +610,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "chimney-waterproofing",
     title: "Chimney Waterproofing",
+    seoTitle: "Chimney Waterproofing Services",
+    seoDescription: "Chimney waterproofing to reduce water absorption and protect exterior masonry, crowns and flashing. Call 757-908-4102 or book online today.",
     category: "Chimney Cleaning",
     summary:
       "Chimney waterproofing to help reduce water absorption and exterior masonry damage.",
@@ -577,6 +625,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "fireplace-cleaning",
     title: "Fireplace Cleaning",
+    seoTitle: "Fireplace Cleaning Services",
+    seoDescription: "Fireplace cleaning for cleaner fireboxes, ash and soot removal, damper review and seasonal readiness. Call 757-908-4102 or book online today.",
     category: "Chimney Cleaning",
     summary:
       "Fireplace cleaning for cleaner fireboxes, better presentation, and seasonal readiness.",
@@ -590,6 +640,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "plumbing",
     title: "Plumbing Services",
+    seoTitle: "Professional Plumbing Services",
+    seoDescription: "Plumbing services for leaks, clogs, fixtures, running toilets and water pressure concerns at home. Call 757-908-4102 or book online today.",
     category: "Plumbing",
     summary:
       "Professional plumbing support for leaks, clogs, fixtures, water pressure concerns, and urgent home or business requests.",
@@ -603,6 +655,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "electrician",
     title: "Electrician Services",
+    seoTitle: "Professional Electrician Services",
+    seoDescription: "Electrician services for outlets, lighting, fixtures, breakers and troubleshooting at home. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Electrician",
     summary:
       "Professional electrician service requests for outlets, lights, fixtures, breakers, troubleshooting, and urgent electrical concerns.",
@@ -616,6 +670,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "locksmith",
     title: "Locksmith Services",
+    seoTitle: "Professional Locksmith Services",
+    seoDescription: "Locksmith services for lockouts, rekeying, lock replacement and damaged locks for homes and businesses. Call 757-908-4102 or book online today.",
     category: "Locksmith",
     summary:
       "Locksmith support for lockouts, rekeying, lock replacement, damaged locks, keys, and home or business access needs.",
@@ -629,6 +685,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "roofing",
     title: "Roofing Services",
+    seoTitle: "Roof Repair & Replacement Services",
+    seoDescription: "Roofing services for inspections, roof leak help, repair planning and replacement discussions. Call 757-908-4102 or book online with Home Fix Solution.",
     category: "Roofing",
     summary:
       "Professional residential roofing support for inspections, repair planning, replacement discussions, roof leaks, and visible storm or weather damage.",
@@ -647,6 +705,8 @@ export const servicePages: ServicePage[] = [
   {
     slug: "hvac",
     title: "HVAC Services",
+    seoTitle: "HVAC Repair & Maintenance Services",
+    seoDescription: "HVAC services for heating and air conditioning repair planning, maintenance and troubleshooting at home. Call 757-908-4102 or book online.",
     category: "HVAC",
     summary:
       "Residential HVAC support for heating and air conditioning concerns, maintenance requests, repair planning, and heating and cooling troubleshooting.",

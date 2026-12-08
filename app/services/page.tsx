@@ -5,7 +5,7 @@ import { ServiceCards } from "@/components/ServiceCards";
 import { createMetadata, getService, localBusinessSchema, primaryServices, site } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Our Services | Home Fix Solution",
+  title: "Our Services",
   description:
     "Explore Home Fix Solution services: garage door, air duct cleaning, chimney cleaning, plumbing, electrician, locksmith, roofing, HVAC, dryer vent cleaning, and appliance repair across 30+ states.",
   path: "/services"

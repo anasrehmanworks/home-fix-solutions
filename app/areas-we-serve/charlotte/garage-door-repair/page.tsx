@@ -25,7 +25,7 @@ const pagePath = "/areas-we-serve/charlotte/garage-door-repair/";
 const pageTitle = "Garage Door Repair in Charlotte, NC";
 
 const pageDescription =
-  "Need Garage Door Repair in Charlotte, NC? Home Fix Solution provides reliable residential and commercial garage door repair services.";
+  "Garage door repair in Charlotte, NC — broken springs, cables, openers, tracks and panels repaired for local homeowners. Call 757-908-4102 or book online.";
 
 export const metadata: Metadata = createMetadata({
   title: pageTitle,

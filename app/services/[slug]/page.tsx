@@ -10,6 +10,7 @@ import {
   getService,
   getServicesByCategory,
   localBusinessSchema,
+  offers,
   servicePages,
   site
 } from "@/lib/site";
@@ -33,8 +34,8 @@ export async function generateMetadata({ params }: Props) {
   if (!service) return {};
 
   return createMetadata({
-    title: `${service.title} | Professional ${service.category} Service`,
-    description: `${service.summary} Book ${service.title.toLowerCase()} with Home Fix Solution across 30+ states.`,
+    title: service.seoTitle,
+    description: service.seoDescription,
     path: `/services/${service.slug}`,
     image: service.image
   });
@@ -65,6 +66,8 @@ export default async function ServicePage({ params }: Props) {
   const related = getServicesByCategory(service.category)
     .filter((item) => item.slug !== service.slug)
     .slice(0, 8);
+
+  const matchedOffer = offers.find((offer) => offer.serviceSlug === service.slug);
 
   const paragraphs = service.details ?? longServiceCopy(service.title, service.category);
   const matchedReview = reviewForService(service.title, service.slug);
@@ -196,6 +199,26 @@ export default async function ServicePage({ params }: Props) {
               ))}
             </div>
 
+            {service.slug === "garage-door-repair" && (
+              <>
+                <h2 className="mt-12 font-display text-3xl font-semibold">
+                  Garage Door Repair in Charlotte, NC
+                </h2>
+                <p className="mt-5 text-base leading-8 text-slate-200">
+                  Charlotte homeowners can find local service details, the
+                  repair problems we handle most often, and booking options on
+                  our dedicated page for{" "}
+                  <Link
+                    href="/areas-we-serve/charlotte/garage-door-repair"
+                    className="font-bold text-brand-sky underline decoration-brand-blue underline-offset-4 transition hover:text-brand-ice"
+                  >
+                    garage door repair in Charlotte
+                  </Link>
+                  .
+                </p>
+              </>
+            )}
+
             <h2 className="mt-12 font-display text-3xl font-semibold">
               What This Service Can Include
             </h2>
@@ -214,6 +237,26 @@ export default async function ServicePage({ params }: Props) {
                 </div>
               ))}
             </div>
+
+            {matchedOffer && (
+              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-dashed border-brand-blue bg-coal p-6">
+                <div>
+                  <p className="text-sm font-black uppercase tracking-wide text-brand-blue">
+                    Current Offer
+                  </p>
+                  <p className="mt-1.5 text-lg font-bold leading-7 text-slate-100">
+                    {matchedOffer.discount} {matchedOffer.title} — use code{" "}
+                    {matchedOffer.code} when you book.
+                  </p>
+                </div>
+                <TransitionLink
+                  href={`/offers/${matchedOffer.slug}`}
+                  className="btn-primary"
+                >
+                  View Coupon
+                </TransitionLink>
+              </div>
+            )}
 
             <h2 className="mt-12 font-display text-3xl font-semibold">
               Signs You Should Schedule Service
