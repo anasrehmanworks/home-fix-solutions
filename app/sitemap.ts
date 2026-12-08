@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { cityPagePath, cityPages } from "@/lib/cities";
 import { offers, servicePages, site } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -25,6 +26,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: path === "" ? 1 : 0.7
+    })),
+    ...cityPages.map((page) => ({
+      url: `${site.url}${cityPagePath(page)}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8
     })),
     ...servicePages.map((service) => ({
       url: `${site.url}/services/${service.slug}`,

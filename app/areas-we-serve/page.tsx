@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { MapPin } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
+import { cityPagePath, cityPages } from "@/lib/cities";
 import { createMetadata, localBusinessSchema, site, statesServed } from "@/lib/site";
 
 export const metadata = createMetadata({
@@ -18,9 +19,9 @@ export default function AreasWeServePage() {
 
       <PageHero
         crumbs={[{ label: "Areas We Serve" }]}
-        eyebrow="State-Level Service Areas"
+        eyebrow="Service Areas"
         title="Areas We Serve"
-        intro="Home Fix Solution proudly serves customers across 30+ states for garage door services, air duct cleaning, chimney cleaning, plumbing, electrician, locksmith, roofing, and HVAC requests. Explore our current service footprint below and access available local service pages where applicable."
+        intro="Home Fix Solution proudly serves customers across 30+ states for garage door services, air duct cleaning, chimney cleaning, plumbing, electrician, locksmith, roofing, and HVAC requests. Explore our service footprint below — and for the cities where our coverage runs deepest, visit the dedicated local service pages with ZIP-level coverage, local FAQs and booking."
       >
         <a href={site.phoneHref} className="btn-primary mt-8">
           Call <span>{site.phone}</span>
@@ -53,6 +54,48 @@ export default function AreasWeServePage() {
                 </div>
               )
             )}
+          </div>
+
+          <div className="mt-14">
+            <p className="eyebrow text-brand-ice">Popular City Services</p>
+
+            <h2 className="mt-3 font-display text-3xl font-semibold text-white">
+              Local Service Pages for Our Deepest Coverage Areas
+            </h2>
+
+            <p className="mt-3 max-w-3xl leading-7 text-slate-300">
+              These dedicated city pages are built on our verified ZIP-code
+              coverage — each one lists the neighbourhoods and ZIP codes we
+              serve in that city, the problems local homeowners call about,
+              city-specific FAQs and direct booking.
+            </p>
+
+            <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {cityPages.map((page) => (
+                <Link
+                  key={cityPagePath(page)}
+                  href={cityPagePath(page)}
+                  className="group flex items-start gap-3 rounded-xl border border-white/10 bg-smoke p-4 transition hover:-translate-y-0.5 hover:border-brand-blue hover:shadow-crisp"
+                >
+                  <MapPin className="mt-0.5 shrink-0 text-brand-blue" size={20} />
+                  <span>
+                    <span className="block font-bold text-white">
+                      {page.serviceTitle} in {page.cityName}, {page.stateAbbr}
+                    </span>
+                    <span className="mt-1 block text-sm leading-6 text-slate-400">
+                      {page.zipSummary}
+                    </span>
+                    <span className="mt-2 inline-flex items-center gap-1 text-sm font-black text-brand-sky">
+                      View page
+                      <ArrowRight
+                        size={14}
+                        className="transition group-hover:translate-x-0.5"
+                      />
+                    </span>
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
 
           <div className="mt-12 overflow-hidden rounded-2xl bg-night p-7 text-white md:p-9">

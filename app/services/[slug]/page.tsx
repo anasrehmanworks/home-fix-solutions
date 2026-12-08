@@ -15,6 +15,7 @@ import {
   site
 } from "@/lib/site";
 import { reviewForService } from "@/lib/reviews";
+import { cityPagePath, cityPages } from "@/lib/cities";
 import { familyPairs } from "@/lib/gallery";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
 import { TransitionLink } from "@/components/ServiceTransition";
@@ -51,7 +52,7 @@ function longServiceCopy(serviceTitle: string, category: string) {
 
     `${category} service also has a strong maintenance component. Many expensive problems begin as small signs: louder movement, slower operation, uneven lifting, dusty vents, weak airflow, smoky fireplace use, water staining, or visible exterior wear. Routine inspection and tune-up work can catch those signals early. For homeowners, that means fewer interruptions and a more comfortable daily routine. For businesses, it can mean better uptime, safer access points, and fewer service surprises during busy hours.`,
 
-    `Home Fix Solution proudly serves customers across 30+ states while keeping the website focused on state-level service areas rather than individual city pages. That structure makes it easier to maintain accurate coverage information and keeps visitors focused on choosing the right service. To request ${serviceTitle.toLowerCase()}, use the booking form or call the highlighted phone number with the property address, preferred date, and an available appointment slot. This helps prepare the request and match it to the right service path.`
+    `Home Fix Solution proudly serves customers across 30+ states and publishes dedicated local pages for the cities where our verified coverage runs deepest, so homeowners can check real ZIP-level coverage, local FAQs, and booking options for their own area before they request service. To request ${serviceTitle.toLowerCase()}, use the booking form or call the highlighted phone number with the property address, preferred date, and an available appointment slot. This helps prepare the request and match it to the right service path.`
   ];
 }
 
@@ -68,6 +69,7 @@ export default async function ServicePage({ params }: Props) {
     .slice(0, 8);
 
   const matchedOffer = offers.find((offer) => offer.serviceSlug === service.slug);
+  const cityLinks = cityPages.filter((page) => page.serviceSlug === service.slug);
 
   const paragraphs = service.details ?? longServiceCopy(service.title, service.category);
   const matchedReview = reviewForService(service.title, service.slug);
@@ -216,6 +218,34 @@ export default async function ServicePage({ params }: Props) {
                   </Link>
                   .
                 </p>
+              </>
+            )}
+
+            {cityLinks.length > 0 && (
+              <>
+                <h2 className="mt-12 font-display text-3xl font-semibold">
+                  Local {service.title} Pages
+                </h2>
+                <p className="mt-5 text-base leading-8 text-slate-200">
+                  Home Fix Solution publishes dedicated local pages for the
+                  cities where our verified {service.title.toLowerCase()}{" "}
+                  coverage runs deepest — each with the neighbourhoods and ZIP
+                  codes served, local FAQs and direct booking:
+                </p>
+                <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                  {cityLinks.map((page) => (
+                    <TransitionLink
+                      key={cityPagePath(page)}
+                      href={cityPagePath(page)}
+                      className="block rounded-xl border border-white/10 p-4 font-bold transition hover:-translate-y-0.5 hover:border-brand-blue hover:shadow-crisp"
+                    >
+                      {page.serviceTitle} in {page.cityName}, {page.stateAbbr}
+                      <span className="mt-1 block text-sm font-semibold text-slate-400">
+                        {page.zipSummary}
+                      </span>
+                    </TransitionLink>
+                  ))}
+                </div>
               </>
             )}
 
