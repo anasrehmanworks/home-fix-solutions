@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: "Do you serve individual cities?",
-    a: "The website lists states served rather than creating individual city pages. Home Fix Solution proudly serves customers across 30+ states."
+    a: "Yes. Home Fix Solution serves customers across 30+ states and publishes dedicated city pages for our deepest verified coverage areas — including Houston, Dallas, Miami, San Antonio, Los Angeles, Phoenix and Chicago — each with local coverage details, FAQs and booking for that city."
   }
 ];
 
@@ -256,7 +256,7 @@ export default function HomePage() {
             <p className="eyebrow">Coverage</p>
             <h2 className="mt-3 font-display text-4xl font-semibold">Areas We Serve</h2>
             <p className="mt-3 leading-7 text-slate-300">
-              Home Fix Solution proudly serves customers across 30+ states. City-specific pages are intentionally avoided so the service area stays clear and easy to maintain.
+              Home Fix Solution proudly serves customers across 30+ states. For the cities where our verified coverage runs deepest, we publish dedicated city pages with local coverage details, FAQs and booking — including Houston, Dallas, Miami, San Antonio, Los Angeles, Phoenix and Chicago.
             </p>
             <Link href="/areas-we-serve" className="btn-outline mt-6">View All States</Link>
           </div>
