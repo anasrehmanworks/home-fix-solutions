@@ -4,7 +4,7 @@ import { BadgePercent } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { OfferRedeemForm } from "@/components/OfferRedeemForm";
-import { createMetadata, getOffer, getService, localBusinessSchema, offers, site } from "@/lib/site";
+import { createMetadata, getOffer, getService, offers, site } from "@/lib/site";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -35,7 +35,6 @@ export default async function OfferPage({ params }: Props) {
     <>
       <JsonLd
         data={[
-          localBusinessSchema(`/offers/${offer.slug}`),
           {
             "@context": "https://schema.org",
             "@type": "Offer",

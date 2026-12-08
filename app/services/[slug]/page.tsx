@@ -9,7 +9,6 @@ import {
   createMetadata,
   getService,
   getServicesByCategory,
-  localBusinessSchema,
   offers,
   servicePages,
   site
@@ -79,7 +78,6 @@ export default async function ServicePage({ params }: Props) {
     <>
       <JsonLd
         data={[
-          localBusinessSchema(`/services/${service.slug}`),
           {
             "@context": "https://schema.org",
             "@type": "Service",

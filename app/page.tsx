@@ -4,7 +4,6 @@ import { CheckCircle2, Clock, ShieldCheck, Star } from "lucide-react";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
 import { BookingForm } from "@/components/BookingForm";
 import { CountUp } from "@/components/CountUp";
-import { JsonLd } from "@/components/JsonLd";
 import { Marquee } from "@/components/Marquee";
 import { OffersSection } from "@/components/OffersSection";
 import { Reveal } from "@/components/Reveal";
@@ -12,7 +11,7 @@ import { ServiceRack } from "@/components/ServiceRack";
 import type { RackItem } from "@/components/ServiceRack";
 import { sceneForSlug } from "@/lib/scenes";
 import { Tilt } from "@/components/Tilt";
-import { createMetadata, customerReviews, getService, getServicesByCategory, localBusinessSchema, primaryServices, site, statesServed } from "@/lib/site";
+import { createMetadata, customerReviews, getService, getServicesByCategory, primaryServices, site, statesServed } from "@/lib/site";
 import { beforeAfterPairs } from "@/lib/gallery";
 
 export const metadata = createMetadata({
@@ -94,14 +93,6 @@ const heroWords = "Premium Home Services, Booked With Confidence".split(" ");
 export default function HomePage() {
   return (
     <>
-      <JsonLd
-        data={{
-          ...localBusinessSchema("/"),
-          "@type": "HomeAndConstructionBusiness",
-          makesOffer: primaryServices.map((service) => ({ "@type": "Offer", itemOffered: service.title }))
-        }}
-      />
-
       {/* HERO */}
       <section className="relative overflow-hidden bg-night text-white">
         <Image src="/site-images/hero-background.jpg" alt="Bright luxury home with garage door" fill priority className="ken-burns object-cover opacity-45" sizes="100vw" />

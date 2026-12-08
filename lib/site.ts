@@ -7,8 +7,6 @@ export const site = {
   url: "https://homefixsolution.org",
   description:
     "Professional garage door, air duct cleaning, chimney cleaning, plumbing, electrician, locksmith, roofing, and HVAC services for homeowners and businesses across 30+ states.",
-  primaryCity: "Virginia Beach",
-  primaryState: "VA",
   logo: "/logo-horizontal.png",
   logoIcon: "/logo-icon.png",
   heroImage:
@@ -21,11 +19,16 @@ export const statesServed = [
   "California",
   "Colorado",
   "Connecticut",
+  "Delaware",
   "Florida",
   "Georgia",
   "Hawaii",
+  "Idaho",
   "Illinois",
   "Indiana",
+  "Iowa",
+  "Kansas",
+  "Kentucky",
   "Louisiana",
   "Maryland",
   "Massachusetts",
@@ -33,6 +36,7 @@ export const statesServed = [
   "Minnesota",
   "Missouri",
   "Nevada",
+  "New Hampshire",
   "New Jersey",
   "New York",
   "North Carolina",
@@ -40,9 +44,11 @@ export const statesServed = [
   "Oklahoma",
   "Oregon",
   "Pennsylvania",
+  "Rhode Island",
   "South Carolina",
   "Tennessee",
   "Texas",
+  "Utah",
   "Virginia",
   "Washington",
   "West Virginia",
@@ -966,22 +972,30 @@ export function createMetadata({
   };
 }
 
-export function localBusinessSchema(path = "/") {
+export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "HomeAndConstructionBusiness",
     name: site.name,
-    url: `${site.url}${path}`,
-    telephone: site.phone,
-    image: site.heroImage,
-    areaServed: statesServed.map((state) => ({ "@type": "State", name: state })),
-    priceRange: "$$",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: site.primaryCity,
-      addressRegion: site.primaryState,
-      addressCountry: "US"
+    url: site.url,
+    telephone: "+1-757-908-4102",
+    email: "sales@homefixsolution.org",
+    logo: `${site.url}${site.logo}`,
+    image: `${site.url}${site.heroImage}`,
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      opens: "08:00",
+      closes: "19:00"
     },
+    areaServed: statesServed.map((state) => ({ "@type": "State", name: state })),
     serviceType: [
       "Garage Door Services",
       "Air Duct Cleaning",
@@ -991,6 +1005,14 @@ export function localBusinessSchema(path = "/") {
       "Locksmith Services",
       "Roofing Services",
       "HVAC Services"
+    ],
+    makesOffer: [
+      ...primaryServices.map((service) => ({
+        "@type": "Offer",
+        itemOffered: service.title
+      })),
+      { "@type": "Offer", itemOffered: "Dryer Vent Cleaning" },
+      { "@type": "Offer", itemOffered: "Appliance Repair" }
     ]
   };
 }

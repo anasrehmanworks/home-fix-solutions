@@ -1,9 +1,8 @@
 import { Clock, MapPinned, Phone } from "lucide-react";
 import { BookingForm } from "@/components/BookingForm";
 import { ContactForm } from "@/components/ContactForm";
-import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
-import { createMetadata, localBusinessSchema, site, statesServed } from "@/lib/site";
+import { createMetadata, site, statesServed } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Contact Home Fix Solution",
@@ -15,7 +14,6 @@ export const metadata = createMetadata({
 export default function ContactPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/contact")} />
 
       <PageHero
         crumbs={[{ label: "Contact" }]}

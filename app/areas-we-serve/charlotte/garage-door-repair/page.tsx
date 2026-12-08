@@ -16,7 +16,6 @@ import { BookingForm } from "@/components/BookingForm";
 import { JsonLd } from "@/components/JsonLd";
 import {
   createMetadata,
-  localBusinessSchema,
   site
 } from "@/lib/site";
 
@@ -116,7 +115,6 @@ export default function CharlotteGarageDoorRepairPage() {
     <>
       <JsonLd
         data={[
-          localBusinessSchema(pagePath),
           {
             "@context": "https://schema.org",
             "@type": "Service",

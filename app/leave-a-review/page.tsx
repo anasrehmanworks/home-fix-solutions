@@ -1,7 +1,6 @@
-import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { ReviewForm } from "@/components/ReviewForm";
-import { createMetadata, localBusinessSchema } from "@/lib/site";
+import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Leave a Review",
@@ -12,7 +11,6 @@ export const metadata = createMetadata({
 export default function LeaveReviewPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/leave-a-review")} />
       <PageHero
         crumbs={[{ label: "Leave a Review" }]}
         eyebrow="Customer Reviews"

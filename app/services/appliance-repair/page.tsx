@@ -3,8 +3,7 @@ import Link from "next/link";
 import { CheckCircle2, Phone, ShieldCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BookingForm } from "@/components/BookingForm";
-import { JsonLd } from "@/components/JsonLd";
-import { createMetadata, localBusinessSchema, site } from "@/lib/site";
+import { createMetadata, site } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Appliance Repair",
@@ -49,7 +48,6 @@ const faqs = [
 export default function ApplianceRepairPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/services/appliance-repair")} />
 
       <section className="relative overflow-hidden bg-night text-white">
         <Image

@@ -1,9 +1,8 @@
 import Link from "next/link";
 import { BeforeAfterSlider } from "@/components/BeforeAfterSlider";
-import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
-import { createMetadata, localBusinessSchema, site } from "@/lib/site";
+import { createMetadata, site } from "@/lib/site";
 import { beforeAfterPairs } from "@/lib/gallery";
 
 export const metadata = createMetadata({
@@ -16,7 +15,6 @@ export const metadata = createMetadata({
 export default function ResultsPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/results")} />
       <PageHero
         crumbs={[{ href: "/", label: "Home" }, { label: "Results" }]}
         eyebrow="Before & After"

@@ -1,10 +1,9 @@
 import Link from "next/link";
 import { Star } from "lucide-react";
-import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import { allReviews } from "@/lib/reviews";
-import { createMetadata, localBusinessSchema } from "@/lib/site";
+import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Customer Reviews",
@@ -16,7 +15,6 @@ export const metadata = createMetadata({
 export default function ReviewsPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/reviews")} />
       <PageHero
         crumbs={[{ href: "/", label: "Home" }, { label: "Reviews" }]}
         eyebrow="Customer Feedback"

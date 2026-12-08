@@ -1,8 +1,7 @@
 import Link from "next/link";
 import { Phone } from "lucide-react";
-import { JsonLd } from "@/components/JsonLd";
 import { ServiceCards } from "@/components/ServiceCards";
-import { createMetadata, getService, localBusinessSchema, primaryServices, site } from "@/lib/site";
+import { createMetadata, getService, primaryServices, site } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Our Services",
@@ -40,7 +39,6 @@ const services = [
 export default function ServicesPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/services")} />
       <section className="relative overflow-hidden bg-night pb-20 pt-36 text-white">
         <div className="absolute -left-24 top-0 h-72 w-72 rounded-full bg-brand-blue/25 blur-3xl" />
         <div className="absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-brand-sky/15 blur-3xl" />

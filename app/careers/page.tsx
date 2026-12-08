@@ -1,7 +1,6 @@
 import { CareersForm } from "@/components/CareersForm";
-import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
-import { createMetadata, localBusinessSchema } from "@/lib/site";
+import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Careers | Apply As A Technician",
@@ -13,7 +12,6 @@ export const metadata = createMetadata({
 export default function CareersPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/careers")} />
 
       <PageHero
         crumbs={[{ label: "Careers" }]}
