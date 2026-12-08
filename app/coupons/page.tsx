@@ -1,7 +1,6 @@
-import { JsonLd } from "@/components/JsonLd";
 import { OffersSection } from "@/components/OffersSection";
 import { PageHero } from "@/components/PageHero";
-import { createMetadata, localBusinessSchema } from "@/lib/site";
+import { createMetadata } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Coupons & Offers",
@@ -13,7 +12,6 @@ export const metadata = createMetadata({
 export default function CouponsPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/coupons")} />
       <PageHero
         crumbs={[{ href: "/", label: "Home" }, { label: "Coupons" }]}
         eyebrow="Save On Service"

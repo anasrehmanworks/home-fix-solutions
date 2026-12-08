@@ -1,9 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
-import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { cityPagePath, cityPages } from "@/lib/cities";
-import { createMetadata, localBusinessSchema, site, statesServed } from "@/lib/site";
+import { createMetadata, site, statesServed } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Areas We Serve",
@@ -15,7 +14,6 @@ export const metadata = createMetadata({
 export default function AreasWeServePage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/areas-we-serve")} />
 
       <PageHero
         crumbs={[{ label: "Areas We Serve" }]}

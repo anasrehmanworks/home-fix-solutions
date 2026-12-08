@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
-import { createMetadata, localBusinessSchema, site } from "@/lib/site";
+import { createMetadata, site } from "@/lib/site";
 
 export const metadata = createMetadata({
   title: "Frequently Asked Questions",
@@ -45,7 +44,6 @@ const faqs = [
 export default function FaqPage() {
   return (
     <>
-      <JsonLd data={localBusinessSchema("/faq")} />
       <PageHero
         crumbs={[{ href: "/", label: "Home" }, { label: "FAQ" }]}
         eyebrow="Good To Know"
