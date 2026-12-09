@@ -78,7 +78,7 @@ export function ServiceRack({ items }: { items: RackItem[] }) {
           <Image
             key={item.title}
             src={item.image}
-            alt=""
+            alt={`${item.title} service`}
             fill
             sizes="(min-width: 1024px) 60vw, 100vw"
             className={`object-cover transition-all duration-[1200ms] ${i === active ? "scale-100 opacity-100" : "scale-[1.06] opacity-0"}`}
