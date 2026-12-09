@@ -219,6 +219,29 @@ export default async function ServicePage({ params }: Props) {
               </>
             )}
 
+            {service.slug === "hvac" && (
+              <>
+                <h2 className="mt-12 font-display text-3xl font-semibold">
+                  Plumbing Services From the Same Team
+                </h2>
+                <p className="mt-5 text-base leading-8 text-slate-200">
+                  Heating and cooling work often sits alongside the pipes,
+                  drains and fixtures in the same home. If you are also
+                  dealing with a leak, a clog, or water pressure that is not
+                  right, Home Fix Solution&apos;s{" "}
+                  <Link
+                    href="/services/plumbing"
+                    className="font-bold text-brand-sky underline decoration-brand-blue underline-offset-4 transition hover:text-brand-ice"
+                  >
+                    plumbing services
+                  </Link>{" "}
+                  cover fixture repair, drain and leak help, and urgent
+                  plumbing concerns across the same service areas — bookable
+                  through the same form or one call.
+                </p>
+              </>
+            )}
+
             {cityLinks.length > 0 && (
               <>
                 <h2 className="mt-12 font-display text-3xl font-semibold">

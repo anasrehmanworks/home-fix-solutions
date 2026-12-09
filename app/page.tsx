@@ -88,7 +88,7 @@ const heroStats: Array<{ value: number; suffix: string; label: string }> = [
   { value: 6, suffix: "", label: "Current Coupons" }
 ];
 
-const heroWords = "Premium Home Services, Booked With Confidence".split(" ");
+const heroWords = "Garage Door Repair & Home Services Near You".split(" ");
 
 export default function HomePage() {
   return (
@@ -103,7 +103,7 @@ export default function HomePage() {
             <p className="eyebrow rounded-full border border-brand-sky/40 bg-brand-blue/25 px-4 py-2 text-brand-ice backdrop-blur">
               Home Service Specialists
             </p>
-            <h1 className="mt-6 font-display text-5xl font-black leading-[1.04] tracking-tight md:text-7xl" aria-label="Premium Home Services, Booked With Confidence">
+            <h1 className="mt-6 font-display text-5xl font-black leading-[1.04] tracking-tight md:text-7xl" aria-label="Garage Door Repair & Home Services Near You">
               {heroWords.map((word, i) => (
                 <span key={i} className="w" aria-hidden="true">
                   <span style={{ animationDelay: `${0.08 + i * 0.07}s` }}>{word}</span>
@@ -112,7 +112,7 @@ export default function HomePage() {
               ))}
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-200 md:text-xl md:leading-9">
-              Garage door, duct and chimney cleaning, plumbing, electrical, roofing, HVAC, and locksmith service for homes and businesses across 30+ states.
+              Garage door repair, air duct cleaning, chimney cleaning, plumbing, electrical, roofing, HVAC, locksmith, dryer vent cleaning, and appliance repair for homeowners across 30+ states.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={site.phoneHref} className="btn-primary px-6 py-3.5 text-base">Call Now: <span>{site.phone}</span></a>
@@ -289,7 +289,7 @@ export default function HomePage() {
             <p className="eyebrow text-brand-ice">Get Started</p>
             <h2 className="mt-3 font-display text-4xl font-semibold">Contact Home Fix Solution</h2>
             <p className="mt-4 leading-8 text-slate-300">
-              Ready for home service support? Call <a href={site.phoneHref} className="font-black text-brand-sky">{site.phone}</a> or submit the booking form for garage door, cleaning, plumbing, electrical, locksmith, roofing, or HVAC service.
+              Ready for home service support? Call <a href={site.phoneHref} className="font-black text-brand-sky">{site.phone}</a> or submit the booking form for garage door, cleaning, <Link href="/services/plumbing" className="font-bold text-brand-sky underline decoration-brand-blue underline-offset-4 transition hover:text-brand-ice">plumbing</Link>, electrical, locksmith, roofing, or HVAC service.
             </p>
             <div className="mt-8 grid gap-3 text-sm font-bold sm:grid-cols-2">
               {["Responsive scheduling", "Residential & commercial"].map((item) => (
