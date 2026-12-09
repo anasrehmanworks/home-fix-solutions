@@ -110,7 +110,7 @@ export function Header() {
             <Phone size={16} />
             <span>{site.phone}</span>
           </a>
-          <Link href="/contact#book" className="btn-primary px-4 py-2.5">
+          <Link href="/contact#book" className="btn-primary px-4 py-3">
             Book Now
           </Link>
           <button
@@ -136,7 +136,7 @@ export function Header() {
               <div className="mt-3 grid gap-4">
                 {serviceCategories.map((category) => (
                   <div key={category}>
-                    <TransitionLink href={`/services/${getServicesByCategory(category)[0].slug}`} className="font-black text-brand-ice" onClick={() => setOpen(false)}>
+                    <TransitionLink href={`/services/${getServicesByCategory(category)[0].slug}`} className="block py-2.5 font-black text-brand-ice" onClick={() => setOpen(false)}>
                       {category}
                     </TransitionLink>
                     <div className="mt-2 grid gap-1">
@@ -144,7 +144,7 @@ export function Header() {
                         <TransitionLink
                           key={service.slug}
                           href={`/services/${service.slug}`}
-                          className="block rounded-lg px-2 py-2 text-slate-300 hover:bg-white/10"
+                          className="block rounded-lg px-2 py-3 text-slate-300 hover:bg-white/10"
                           onClick={() => setOpen(false)}
                         >
                           {service.title}
@@ -153,7 +153,7 @@ export function Header() {
                     </div>
                   </div>
                 ))}
-                <TransitionLink href="/services/appliance-repair" className="font-black text-brand-ice" onClick={() => setOpen(false)}>
+                <TransitionLink href="/services/appliance-repair" className="block py-2.5 font-black text-brand-ice" onClick={() => setOpen(false)}>
                   Appliance Repair
                 </TransitionLink>
               </div>

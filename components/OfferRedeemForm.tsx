@@ -50,7 +50,7 @@ export function OfferRedeemForm({ offer }: OfferFormProps) {
         </label>
         <label className="grid gap-1">
           <span className="label">Phone Number</span>
-          <input className="field" name="phone" required autoComplete="tel" />
+          <input className="field" name="phone" type="tel" inputMode="tel" required autoComplete="tel" />
         </label>
         <label className="grid gap-1">
           <span className="label">Email</span>
@@ -69,7 +69,7 @@ export function OfferRedeemForm({ offer }: OfferFormProps) {
         </label>
         <label className="grid gap-1">
           <span className="label">ZIP Code</span>
-          <input className="field" name="zip" required autoComplete="postal-code" />
+          <input className="field" name="zip" inputMode="numeric" required autoComplete="postal-code" />
         </label>
         <label className="grid gap-1">
           <span className="label">Category</span>

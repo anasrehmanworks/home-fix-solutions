@@ -26,7 +26,7 @@ export function ContactForm() {
       </label>
       <label className="grid gap-1">
         <span className="label">Phone</span>
-        <input className="field" name="phone" required />
+        <input className="field" name="phone" type="tel" inputMode="tel" required autoComplete="tel" />
       </label>
       <label className="grid gap-1">
         <span className="label">Email</span>
