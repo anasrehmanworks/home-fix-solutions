@@ -86,6 +86,42 @@ const processByCategory: Record<string, { title: string; text: string }[]> = {
       title: "System review",
       text: "The appointment finishes with a review of the system, so you know what was cleaned and the condition it was left in."
     }
+  ],
+  "Chimney Cleaning": [
+    {
+      title: "Tell us about your fireplace",
+      text: "Call or book online — the form asks when your chimney was last swept, so the visit is planned around your fireplace's history."
+    },
+    {
+      title: "Chimney and flue inspection",
+      text: "The technician looks over the firebox, flue and cap, and notes any blockage, moisture or wear before sweeping begins."
+    },
+    {
+      title: "Sweeping and soot removal",
+      text: "The flue is swept and soot and creosote buildup removed, with the firebox cleaned and cared for as booked."
+    },
+    {
+      title: "Cleanup and condition notes",
+      text: "The room is left clean, and you receive clear notes on the chimney's condition — including anything that deserves repair attention."
+    }
+  ],
+  "Dryer Vent Cleaning": [
+    {
+      title: "Tell us how your dryer is behaving",
+      text: "Call or book online — the form asks about drying times and lint, so the visit is planned around the symptoms you have noticed."
+    },
+    {
+      title: "Vent line inspection",
+      text: "The technician locates the full vent run and the exterior hood, and checks where lint has been collecting."
+    },
+    {
+      title: "Full-run lint clearing",
+      text: "Lint is cleared from the entire vent run and the exterior hood, not just at the dryer end."
+    },
+    {
+      title: "Airflow review",
+      text: "The appointment finishes with an airflow check, so you can confirm the dryer is exhausting properly again."
+    }
   ]
 };
 
@@ -100,7 +136,8 @@ export default async function CityServicePage({ params }: Props) {
   const review = allReviews.find((r) => r.service === page.reviewService);
   const beforeAfter = familyPairs[page.category];
   const siblings = siblingCityPages(page);
-  const steps = processByCategory[page.category] ?? [];
+  const steps =
+    processByCategory[page.serviceTitle] ?? processByCategory[page.category] ?? [];
   const cityLabel = `${page.cityName}, ${page.stateAbbr}`;
 
   const relatedLinks: { href: string; label: string; note: string }[] = [
@@ -118,7 +155,7 @@ export default async function CityServicePage({ params }: Props) {
           }
         ]
       : []),
-    ...(page.serviceSlug === "garage-door-repair"
+    ...(page.serviceSlug === "garage-door-repair" || page.citySlug === "charlotte"
       ? [
           {
             href: "/areas-we-serve/charlotte/garage-door-repair",

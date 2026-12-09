@@ -649,6 +649,56 @@ export default function CharlotteGarageDoorRepairPage() {
 
         
 
+            {/* More Charlotte services */}
+            <section className="mt-14">
+              <h2 className="text-3xl font-black text-white md:text-4xl">
+                More Home Fix Solution Services in Charlotte
+              </h2>
+
+              <p className="mt-5 text-base leading-8 text-slate-200">
+                The same verified Charlotte coverage — 33 ZIP codes across the
+                city — also backs our local air duct cleaning and chimney
+                cleaning pages, each with its own local details, FAQs and
+                booking:
+              </p>
+
+              <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                <Link
+                  href="/areas-we-serve/north-carolina/charlotte/air-duct-cleaning"
+                  className="block rounded-xl border border-white/10 p-4 transition hover:-translate-y-0.5 hover:border-brand-blue hover:shadow-crisp"
+                >
+                  <span className="flex items-start gap-2 font-bold text-slate-100">
+                    <ShieldCheck
+                      className="mt-0.5 shrink-0 text-brand-blue"
+                      size={18}
+                    />
+                    Air Duct Cleaning in Charlotte, NC
+                  </span>
+                  <span className="mt-1 block text-sm leading-6 text-slate-400">
+                    Supply and return ducts, vents and registers cleaned
+                    across 33 Charlotte ZIP codes
+                  </span>
+                </Link>
+
+                <Link
+                  href="/areas-we-serve/north-carolina/charlotte/chimney-cleaning"
+                  className="block rounded-xl border border-white/10 p-4 transition hover:-translate-y-0.5 hover:border-brand-blue hover:shadow-crisp"
+                >
+                  <span className="flex items-start gap-2 font-bold text-slate-100">
+                    <ShieldCheck
+                      className="mt-0.5 shrink-0 text-brand-blue"
+                      size={18}
+                    />
+                    Chimney Cleaning in Charlotte, NC
+                  </span>
+                  <span className="mt-1 block text-sm leading-6 text-slate-400">
+                    Sweeping, soot and creosote removal and fireplace care
+                    across 33 Charlotte ZIP codes
+                  </span>
+                </Link>
+              </div>
+            </section>
+
             {/* FAQ */}
             <section className="mt-14">
               <h2 className="text-3xl font-black text-white md:text-4xl">

@@ -1,7 +1,7 @@
 /* Dedicated city service pages (Master Plan §5).
    Coverage figures come ONLY from the owner's verified ZIP files
    (~/workspace/hfs-seo/COVERAGE.md): garage list for garage pages, the
-   chimney/duct list for the Houston duct page. Area names are neighbourhoods
+   chimney/duct list for duct, chimney and dryer vent pages. Area names are neighbourhoods
    inside the verified ZIP ranges for each city — checked ZIP by ZIP against
    the coverage CSVs on 2026-12-08. Never add a city, ZIP count, review,
    price or claim that is not backed by those files or lib/reviews.ts. */
@@ -40,6 +40,37 @@ export type CityPageData = {
 
 const garageImage = "/site-images/garage-door-repair.jpg";
 const ductImage = "/site-images/air-duct-cleaning.jpg";
+const chimneyImage = "/site-images/chimney-cleaning.jpg";
+const dryerImage = "/site-images/dryer-vent-cleaning.jpg";
+
+const ductServices = [
+  "Supply vent cleaning throughout the home",
+  "Return duct cleaning",
+  "Register and grille cleaning",
+  "System review on completion",
+  "Vent sanitizing options — see our Air Vent Sanitizing service",
+  "Dryer vent cleaning can be requested on the same visit"
+];
+
+const chimneyServices = [
+  "Chimney sweeping and flue cleaning",
+  "Soot and creosote removal",
+  "Firebox cleaning and care",
+  "Draft and smoke observations",
+  "Chimney inspection",
+  "Fireplace cleaning",
+  "Chimney cap checks",
+  "Moisture and blockage observations"
+];
+
+const dryerServices = [
+  "Full dryer vent line clearing",
+  "Lint removal from the vent run",
+  "Exterior vent hood check and clearing",
+  "Airflow review after cleaning",
+  "Dryer duct connector check",
+  "Air duct cleaning can be requested on the same visit"
+];
 
 const garageServices = [
   "Broken garage door springs",
@@ -67,6 +98,18 @@ const couponFaq: CityFaq = {
   answer:
     "Yes. Mention code HFSREPAIR10 when you book to save $10 on garage door repairs up to $150. The offer details are on our coupons page, and the code can be added when you request your appointment."
 };
+
+const ductCouponFaq = (city: string): CityFaq => ({
+  question: `Can I save money on air duct cleaning in ${city}?`,
+  answer:
+    "Yes. Mention code HFSDUCT10 when you book to save $10 on air duct cleaning service. The offer details are on our coupons page, and the code can be added when you request your appointment."
+});
+
+const chimneyCouponFaq = (city: string): CityFaq => ({
+  question: `Can I save money on chimney cleaning in ${city}?`,
+  answer:
+    "Yes. Mention code HFSCHIMNEY10 when you book to save $10 on chimney cleaning service. The offer details are on our coupons page, and the code can be added when you request your appointment."
+});
 
 export const cityPages: CityPageData[] = [
   {
@@ -787,6 +830,621 @@ export const cityPages: CityPageData[] = [
           "Yes. Mention code HFSDUCT10 when you book to save $10 on air duct cleaning service. The offer details are on our coupons page, and the code can be added when you request your appointment."
       },
       bookingFaq("Houston", "Air Duct Cleaning")
+    ]
+  },
+  {
+    stateSlug: "colorado",
+    stateName: "Colorado",
+    stateAbbr: "CO",
+    citySlug: "denver",
+    cityName: "Denver",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Denver, CO",
+    description:
+      "Garage door repair in Denver, CO — cold-snapped springs, hail-damaged panels, openers and tracks repaired for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Denver's weather runs a garage door through all four seasons — sometimes in the same week. Freeze-thaw cycles work on springs and hardware all winter, spring cold snaps make tired spring steel brittle, and summer hail season arrives with dents. At a mile high, intense sun and dry air age seals, panels and lubricants the rest of the year.",
+      "Home Fix Solution provides garage door repair across 52 Denver ZIP codes, from Downtown and Capitol Hill through Park Hill and Washington Park to Aurora, Lakewood and Westminster. Our technicians inspect the complete system, explain what the weather has done to it, and repair springs, cables, rollers, tracks, panels and openers for homeowners across the metro.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Doors that are stuck, frozen or off track can be requested as Emergency Service in the booking form."
+    ],
+    areas: [
+      "Downtown & LoDo",
+      "Capitol Hill",
+      "Lincoln Park",
+      "Five Points",
+      "City Park",
+      "Park Hill",
+      "Washington Park",
+      "University Park & the DU area",
+      "The Highland & LoHi",
+      "Berkeley",
+      "Montclair & Lowry",
+      "Hilltop",
+      "Central Park",
+      "Green Valley Ranch",
+      "Hampden & University Hills",
+      "Aurora",
+      "Lakewood",
+      "Wheat Ridge",
+      "Westminster",
+      "Thornton & Northglenn",
+      "Commerce City",
+      "Littleton"
+    ],
+    zipSummary: "52 ZIP codes across Denver",
+    problemsHeading: "Garage Door Problems We Repair in Denver",
+    problemsIntro:
+      "Altitude, freeze-thaw and hail shape Denver's repair list. These are the problems our technicians handle most in Denver homes:",
+    problems: [
+      {
+        title: "Cold-Snapped Springs",
+        text: "Spring steel loses flexibility in deep cold, and Denver's freeze-thaw pattern — a warm afternoon followed by a bitter night — fatigues springs faster than steady cold does. The classic failure is a loud bang on a cold morning and a door that lifts a few inches and stops. Spring replacement is a professional repair because of the tension involved."
+      },
+      {
+        title: "Hail-Damaged Panels",
+        text: "Denver sits in hail alley, and spring and summer storms dent and crack door sections. A damaged panel is not just cosmetic: it can unbalance the door, strain the opener and make sections bind in the tracks. We inspect the full system after hail damage and explain whether section repair or replacement is the sensible fix."
+      },
+      {
+        title: "Dry Rollers, Seals & Hardware",
+        text: "Mile-high sun and dry air bake bottom seals hard and dry out lubrication, while wind-blown dust works into rollers and tracks. The result is a door that shrieks, shudders and lets weather in at the edges. Fresh seals, rollers and proper lubrication restore quiet, even travel."
+      },
+      {
+        title: "Openers Straining in the Cold",
+        text: "On the coldest mornings, thickened lubricant and a heavier-feeling door load the opener hard. An opener that labours, reverses or stops mid-travel in winter is often reporting a door problem rather than dying itself — a proper diagnosis separates the two before you pay for the wrong fix."
+      },
+      {
+        title: "Frozen, Stuck & Off-Track Doors",
+        text: "Meltwater refreezes at the threshold and bonds the bottom seal to the concrete, and a door forced against ice can bend sections or jump its tracks. Our emergency repair service covers frozen, stuck and off-track doors across Denver."
+      }
+    ],
+    servicesIntro:
+      "Every Denver visit starts with a full-system inspection, with particular attention to cold- and hail-worn parts. Garage door services available in Denver include:",
+    services: garageServices,
+    localHeading: "Denver Coverage — the Metro, Plus Colorado Springs",
+    localParagraphs: [
+      "Our Denver coverage spans 52 ZIP codes across the city and its nearest metro neighbours — Aurora, Lakewood, Wheat Ridge, Westminster, Thornton, Commerce City and Littleton among them. Colorado Springs, with 31 covered ZIP codes, is the only other Colorado metro in our garage door network, and Denver homeowners booking with us are covered by the same service standard there.",
+      "Most Denver homes use the garage as the main entrance, so a broken door in a cold snap is not something that can wait for the weekend. When you book, your ZIP and address come first, so coverage for your home is confirmed before your appointment slot is set."
+    ],
+    reviewService: "Garage Door Spring Replacement",
+    faqs: [
+      {
+        question: "Which parts of Denver do you cover for garage door repair?",
+        answer:
+          "We cover 52 Denver ZIP codes, including Downtown and LoDo, Capitol Hill, Lincoln Park, Five Points, City Park, Park Hill, Washington Park, University Park, the Highland, Berkeley, Lowry, Central Park, Green Valley Ranch, Aurora, Lakewood, Wheat Ridge, Westminster, Thornton, Commerce City and Littleton. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "Why do garage door springs break more often in Denver winters?",
+        answer:
+          "Cold makes spring steel brittle, and Denver's freeze-thaw swings fatigue the metal further with every cycle. A spring that survived autumn can snap on the first bitter morning. If your door suddenly feels far too heavy or will not lift, stop running the opener and book a repair — spring work involves high tension and is handled by a technician."
+      },
+      couponFaq,
+      bookingFaq("Denver", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "georgia",
+    stateName: "Georgia",
+    stateAbbr: "GA",
+    citySlug: "atlanta",
+    cityName: "Atlanta",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Atlanta, GA",
+    description:
+      "Garage door repair in Atlanta, GA — broken springs, storm-damaged panels, openers, cables and tracks repaired for homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Atlanta's garage doors work in Southern humidity and under a canopy of tall trees — a combination that rusts springs and cables, swells and strains hardware, and drops limbs on panels during the region's frequent thunderstorms. Add the heavy daily use of the suburban ring, where the garage is the main entrance for most homes, and wear arrives on a predictable schedule.",
+      "Home Fix Solution provides garage door repair across 45 Atlanta ZIP codes, from Downtown and Midtown through Buckhead and Virginia-Highland to Sandy Springs, Dunwoody and East Point. Our technicians inspect the whole system — springs, cables, rollers, tracks, panels, opener and safety sensors — explain your options in plain language, and repair what is needed.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Stuck, off-track and storm-damaged doors can be requested as Emergency Service in the booking form."
+    ],
+    areas: [
+      "Downtown Atlanta",
+      "Midtown",
+      "Buckhead",
+      "Virginia-Highland & Morningside",
+      "Inman Park & Edgewood",
+      "Grant Park",
+      "Old Fourth Ward",
+      "West Midtown",
+      "Vine City",
+      "West End & Adair Park",
+      "East Atlanta",
+      "Kirkwood",
+      "Cascade Heights",
+      "Druid Hills",
+      "Brookhaven",
+      "Sandy Springs",
+      "Dunwoody",
+      "Chamblee & Doraville",
+      "Vinings",
+      "East Point & College Park"
+    ],
+    zipSummary: "45 ZIP codes across Atlanta",
+    problemsHeading: "Garage Door Problems We Repair in Atlanta",
+    problemsIntro:
+      "Humidity, storms and heavy daily use write Atlanta's repair list. These are the problems our technicians are called to diagnose most often in Atlanta homes:",
+    problems: [
+      {
+        title: "Broken Springs",
+        text: "Springs lift most of the door's weight on every cycle, and Atlanta households cycle their doors hard — the garage is the front door in most of the metro. A snapped spring leaves the door feeling impossibly heavy or stops it a few inches off the ground. Because springs are under high tension, replacement is a professional job, not a DIY one."
+      },
+      {
+        title: "Storm-Damaged Panels",
+        text: "Atlanta thunderstorms bring straight-line winds and falling limbs, and a mature tree canopy hangs over much of the city's housing stock. Dented or racked sections can unbalance the door and strain the opener, so storm damage is assessed together with the tracks, springs and balance — not just the visible dent."
+      },
+      {
+        title: "Opener & Sensor Failures",
+        text: "Humidity and lightning-season power surges are hard on opener motors, logic boards and photo-eye sensors. Doors that reverse for no reason, ignore remotes or stop mid-travel usually have a diagnosable electrical or sensor fault — not necessarily a dead opener."
+      },
+      {
+        title: "Rusted Cables & Worn Rollers",
+        text: "Year-round humidity rusts cables strand by strand and corrodes hinges and rollers. Frayed cables and worn rollers make doors crooked, noisy and jerky, and they overload the springs and opener around them. Replacing worn hardware early is the cheapest repair there is."
+      },
+      {
+        title: "Stuck & Off-Track Doors",
+        text: "A door off its tracks or stuck halfway is a security and safety problem for any household that parks inside. Our emergency repair service covers stuck, off-track and suddenly failed doors across Atlanta."
+      }
+    ],
+    servicesIntro:
+      "Every Atlanta appointment begins with a complete inspection of the door system, so the repair fixes the cause — not just the symptom. Garage door services available in Atlanta include:",
+    services: garageServices,
+    localHeading: "Atlanta's Suburban Ring Is Garage Country",
+    localParagraphs: [
+      "Atlanta's 45 covered ZIP codes run from the intown neighbourhoods — Midtown, Virginia-Highland, Inman Park, Grant Park — out through Buckhead to the suburban ring of Sandy Springs, Dunwoody, Brookhaven, Chamblee and Vinings. That ring is single-family, garage-first housing, which is exactly why this page exists: the failure patterns here are specific, and so is the service.",
+      "Georgia coverage in our garage network spans 27 cities, most of them Atlanta suburbs, and Atlanta is its deepest city. When you book, we ask for your ZIP and address first, confirm coverage for your home, and set your appointment slot when we call you back."
+    ],
+    reviewService: "Garage Door Opener Installation",
+    faqs: [
+      {
+        question: "Which parts of Atlanta do you cover for garage door repair?",
+        answer:
+          "We cover 45 Atlanta ZIP codes, including Downtown, Midtown, Buckhead, Virginia-Highland, Morningside, Inman Park, Grant Park, Old Fourth Ward, West Midtown, West End, East Atlanta, Kirkwood, Cascade Heights, Druid Hills, Brookhaven, Sandy Springs, Dunwoody, Chamblee, Doraville, Vinings, East Point and College Park. Enter your ZIP in the booking form and we will confirm coverage for your address."
+      },
+      {
+        question: "A storm dented my garage door panel. Is it worth repairing?",
+        answer:
+          "Usually it is worth having it inspected. A technician can check whether the damaged section has thrown the door out of balance or begun to bind in the tracks, and explain whether section repair or replacement is the right fix. Damage that looks cosmetic can strain the opener if it is left to run crooked."
+      },
+      couponFaq,
+      bookingFaq("Atlanta", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "miami",
+    cityName: "Miami",
+    serviceSlug: "air-duct-cleaning",
+    serviceTitle: "Air Duct Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Air Duct Cleaning in Miami, FL",
+    description:
+      "Air duct cleaning in Miami, FL — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: ductImage,
+    intro: [
+      "In Miami the air conditioner is not a seasonal appliance — it runs nearly all year, and the ductwork that carries its air runs with it. Every hour the system runs, it moves household dust, outdoor particles carried in on the coastal air, pet dander and everyday debris through returns and along duct walls. Over the years that buildup collects where you cannot see it: inside supply runs, return ducts and behind registers.",
+      "Home Fix Solution provides air duct cleaning across 63 Miami ZIP codes, from Miami Beach and Brickell to Coral Gables, Doral and Kendall — the same verified coverage we publish for Miami chimney and dryer vent services. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system, so you know exactly what was cleaned and what condition it was left in.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how many units your home has and what is happening with your ductwork, so the visit is planned around your setup."
+    ],
+    areas: [
+      "Miami Beach",
+      "Downtown & Brickell",
+      "Coral Gables",
+      "Coconut Grove",
+      "Little Havana",
+      "Wynwood & the Design District",
+      "Little Haiti",
+      "Doral",
+      "Fontainebleau",
+      "Westchester",
+      "South Miami",
+      "Kendall",
+      "The Hammocks & Country Walk",
+      "North Miami",
+      "Aventura"
+    ],
+    zipSummary: "63 ZIP codes across Miami",
+    problemsHeading: "Signs Your Miami Home's Ducts Need Cleaning",
+    problemsIntro:
+      "Duct buildup announces itself in everyday ways. Miami homeowners usually call us after noticing one or more of these:",
+    problems: [
+      {
+        title: "Dust That Comes Straight Back",
+        text: "If surfaces dust over again within days of cleaning, or you see dust puff from a register when the system starts, the ductwork itself is likely holding a reservoir of dust that housekeeping cannot reach."
+      },
+      {
+        title: "Musty Odours When the AC Runs",
+        text: "Miami humidity is relentless, and ductwork running through hot attics and wall cavities collects damp dust over time. A stale, musty smell that appears when the air conditioning kicks on — and fades when it stops — is one of the most common reasons Miami homeowners schedule a cleaning."
+      },
+      {
+        title: "Weak or Uneven Airflow",
+        text: "Rooms that never quite cool down while others feel fine can point to buildup restricting supply runs or returns. A cleaning visit includes a system review, so airflow problems are looked at as part of the appointment rather than guessed at."
+      },
+      {
+        title: "Visible Buildup at Registers",
+        text: "Dark, fuzzy buildup around vent covers and return grilles is the visible edge of what is inside the ducts. In a coastal city, registers also collect the fine grit the sea air carries in. If the registers look dirty, the runs behind them almost certainly are too."
+      },
+      {
+        title: "After Renovations or Moving In",
+        text: "Remodelling dust, drywall sanding and years of a previous occupant's living all end up in ductwork. A cleaning after renovation work — or when you move into a home whose ducts have no known history — resets the system to a known-clean starting point."
+      }
+    ],
+    servicesIntro:
+      "A Miami air duct cleaning appointment follows the same scope as our main air duct cleaning service:",
+    services: ductServices,
+    localHeading: "Year-Round AC Means Year-Round Ductwork",
+    localParagraphs: [
+      "Few American cities ask as much of their ductwork as Miami. A cooling season that stretches across nearly the whole calendar means the system moves air — and everything floating in it — through the ducts far more hours per year than in seasonal climates. Buildup simply accumulates faster here, and there is no off-season when the system rests.",
+      "Our Miami duct coverage spans 63 ZIP codes across the city and its western suburbs — Miami Beach, Brickell, Coral Gables, Coconut Grove, Doral, Kendall and beyond. It is the same coverage we publish for Miami chimney and dryer vent services. When you book, we ask for your ZIP and address first, and confirm coverage for your home when we call you back."
+    ],
+    reviewService: "Air Duct Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Miami do you cover for air duct cleaning?",
+        answer:
+          "We cover 63 Miami ZIP codes, including Miami Beach, Downtown and Brickell, Coral Gables, Coconut Grove, Little Havana, Wynwood, Doral, Westchester, South Miami, Kendall, North Miami and Aventura. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "What does an air duct cleaning appointment include?",
+        answer:
+          "The service covers your supply vents, return ducts and register cleaning, and finishes with a review of the system. When you book, the form asks how many units your home has and what is happening with your ductwork, so the technician arrives knowing your setup. Vent sanitizing and dryer vent cleaning can also be requested."
+      },
+      ductCouponFaq("Miami"),
+      bookingFaq("Miami", "Air Duct Cleaning")
+    ]
+  },
+  {
+    stateSlug: "north-carolina",
+    stateName: "North Carolina",
+    stateAbbr: "NC",
+    citySlug: "charlotte",
+    cityName: "Charlotte",
+    serviceSlug: "air-duct-cleaning",
+    serviceTitle: "Air Duct Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Air Duct Cleaning in Charlotte, NC",
+    description:
+      "Air duct cleaning in Charlotte, NC — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: ductImage,
+    intro: [
+      "Charlotte homes run their heating and cooling hard in both directions — humid summers push the air conditioning for months, and winter heating keeps the same ductwork working through the cold. Every hour the system runs, in either mode, it pulls household dust, spring pollen tracked in from outside, pet dander and everyday debris through returns and along duct walls, where it builds up out of sight.",
+      "Home Fix Solution provides air duct cleaning across 33 Charlotte ZIP codes, from Uptown and Dilworth through Plaza Midwood and University City to Steele Creek and Ballantyne — the same verified coverage we publish for Charlotte chimney and dryer vent services. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Charlotte homeowners can also book our local garage door repair and chimney cleaning pages — all three services cover the same Charlotte neighbourhoods."
+    ],
+    areas: [
+      "Uptown Charlotte",
+      "Dilworth & South End",
+      "Plaza Midwood",
+      "NoDa",
+      "Elizabeth & Chantilly",
+      "Myers Park & Eastover",
+      "Cotswold",
+      "East Charlotte & Hickory Grove",
+      "University City & the UNC Charlotte area",
+      "Hidden Valley & Derita",
+      "Steele Creek",
+      "Ballantyne",
+      "South Charlotte & Quail Hollow",
+      "Providence & Carmel",
+      "Mint Hill",
+      "West Charlotte",
+      "Mountain Island & Paw Creek"
+    ],
+    zipSummary: "33 ZIP codes across Charlotte",
+    problemsHeading: "Signs Your Charlotte Home's Ducts Need Cleaning",
+    problemsIntro:
+      "Duct buildup announces itself in everyday ways. Charlotte homeowners usually call us after noticing one or more of these:",
+    problems: [
+      {
+        title: "Dust That Comes Straight Back",
+        text: "If surfaces dust over again within days of cleaning, or you see dust puff from a register when the system starts, the ductwork itself is likely holding a reservoir of dust that housekeeping cannot reach."
+      },
+      {
+        title: "Uneven Temperatures Between Floors",
+        text: "Many Charlotte homes are two-storey builds where the upstairs runs warm in summer and chilly in winter while the ground floor stays comfortable. Buildup restricting supply runs or returns can be part of that picture, and a cleaning visit includes a system review so airflow is looked at properly."
+      },
+      {
+        title: "Musty Odours When the System Runs",
+        text: "Charlotte's humid summers mean ducts — especially runs through crawl spaces and attics — collect damp dust over time. A stale, musty smell that appears when the heating or cooling kicks on is a common reason local homeowners schedule a cleaning."
+      },
+      {
+        title: "Visible Buildup at Registers",
+        text: "Dark, fuzzy buildup around vent covers and return grilles is the visible edge of what is inside the ducts. Charlotte's heavy spring pollen season adds its share — if the registers look dirty, the runs behind them almost certainly are too."
+      },
+      {
+        title: "After Renovations or Moving In",
+        text: "Remodelling dust, drywall sanding and years of a previous owner's living all end up in ductwork. A cleaning after renovation work — or when you move into a home whose ducts have no known history — resets the system to a known-clean starting point."
+      }
+    ],
+    servicesIntro:
+      "A Charlotte air duct cleaning appointment follows the same scope as our main air duct cleaning service:",
+    services: ductServices,
+    localHeading: "One Charlotte Cluster: Ducts, Chimney and Garage",
+    localParagraphs: [
+      "Charlotte is one of the deepest local markets in our network: the same 33 ZIP codes are verified for air duct cleaning, chimney cleaning and dryer vent services, and our dedicated Charlotte garage door repair page covers the city as well. Homeowners here can book all of them from local pages, with local FAQs and the same booking standard.",
+      "Charlotte's housing stock mixes older intown homes in Dilworth, Plaza Midwood and NoDa with newer two-storey builds across Steele Creek, Ballantyne and University City — different ages of ductwork, the same steady accumulation of dust and debris inside it. When you book, we ask for your ZIP and address first, and confirm coverage for your home when we call you back."
+    ],
+    reviewService: "Air Duct Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Charlotte do you cover for air duct cleaning?",
+        answer:
+          "We cover 33 Charlotte ZIP codes, including Uptown, Dilworth, South End, Plaza Midwood, NoDa, Elizabeth, Myers Park, Cotswold, East Charlotte, University City, Steele Creek, Ballantyne, South Charlotte, Mint Hill and West Charlotte. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "What does an air duct cleaning appointment include?",
+        answer:
+          "The service covers your supply vents, return ducts and register cleaning, and finishes with a review of the system. When you book, the form asks how many units your home has and what is happening with your ductwork, so the technician arrives knowing your setup. Vent sanitizing and dryer vent cleaning can also be requested."
+      },
+      ductCouponFaq("Charlotte"),
+      bookingFaq("Charlotte", "Air Duct Cleaning")
+    ]
+  },
+  {
+    stateSlug: "north-carolina",
+    stateName: "North Carolina",
+    stateAbbr: "NC",
+    citySlug: "charlotte",
+    cityName: "Charlotte",
+    serviceSlug: "chimney-cleaning",
+    serviceTitle: "Chimney Cleaning",
+    category: "Chimney Cleaning",
+    title: "Chimney Cleaning in Charlotte, NC",
+    description:
+      "Chimney cleaning in Charlotte, NC — sweeping, soot and creosote removal and fireplace care for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: chimneyImage,
+    intro: [
+      "Charlotte's heating season is long enough to matter: from the first cold nights of autumn through the last frosts of spring, fireplaces and wood stoves across the city are in regular use. Every fire leaves soot and creosote behind in the flue, and that buildup grows quietly, season after season, until it affects how the fireplace draws — and how cleanly it burns.",
+      "Home Fix Solution provides chimney cleaning across 33 Charlotte ZIP codes, from Uptown and Dilworth through Plaza Midwood and University City to Steele Creek and Ballantyne — the same verified coverage we publish for Charlotte air duct and dryer vent services. A visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and finishes with clear notes on the condition of your chimney.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept, so the visit is planned around your fireplace's history."
+    ],
+    areas: [
+      "Uptown Charlotte",
+      "Dilworth & South End",
+      "Plaza Midwood",
+      "NoDa",
+      "Elizabeth & Chantilly",
+      "Myers Park & Eastover",
+      "Cotswold",
+      "East Charlotte & Hickory Grove",
+      "University City & the UNC Charlotte area",
+      "Hidden Valley & Derita",
+      "Steele Creek",
+      "Ballantyne",
+      "South Charlotte & Quail Hollow",
+      "Providence & Carmel",
+      "Mint Hill",
+      "West Charlotte",
+      "Mountain Island & Paw Creek"
+    ],
+    zipSummary: "33 ZIP codes across Charlotte",
+    problemsHeading: "Chimney Problems We Handle in Charlotte",
+    problemsIntro:
+      "A working fireplace asks for a clean, clear flue. These are the chimney issues Charlotte homeowners call us about most:",
+    problems: [
+      {
+        title: "Creosote & Soot Buildup",
+        text: "Every wood fire deposits soot and creosote inside the flue, and regular heating-season use builds it up layer by layer. Sweeping removes that buildup so the fireplace draws properly and burns the way it should — it is the core of the service, and the reason a chimney that has not been swept in years needs attention before heavy use."
+      },
+      {
+        title: "Smoky Fireplaces & Poor Draft",
+        text: "Smoke that spills into the room instead of rising, fires that are hard to light, or a fireplace that only draws once the house warms up all point to a flue that needs cleaning or a draft problem that needs looking at. A cleaning visit includes draft observations, so you hear what the technician found."
+      },
+      {
+        title: "Blockages & Debris",
+        text: "Leaves, twigs, animal nests and fallen debris can partially block a flue — especially on chimneys without a sound cap. A blocked flue shows up as smoke problems and strange odours in warmer months, and it is cleared as part of a proper sweep."
+      },
+      {
+        title: "Caps, Crowns & Moisture",
+        text: "Charlotte's rain finds its way into chimneys with cracked crowns or missing caps, staining fireboxes and rusting dampers. A cleaning visit includes cap checks and moisture observations, so water entry is spotted while it is still a small fix."
+      },
+      {
+        title: "Firebox Wear",
+        text: "The firebox itself takes the heat of every fire: mortar joints crack and panels wear over years of use. Firebox care is part of the service, and the technician's notes flag anything that needs repair attention before the next season."
+      }
+    ],
+    servicesIntro:
+      "A Charlotte chimney cleaning appointment follows the same scope as our main chimney cleaning service:",
+    services: chimneyServices,
+    localHeading: "Heating Season in Charlotte Starts With a Clean Flue",
+    localParagraphs: [
+      "Charlotte homeowners tend to book chimney cleaning in two waves: before the heating season, and after the first smoky fire of autumn reminds them the flue was never swept. Booking ahead of the season is the calmer path — the form asks when your chimney was last swept, and a chimney with no known history is exactly the one that should be cleaned before regular fires begin.",
+      "Charlotte is one of the deepest local markets in our network: the same 33 ZIP codes are verified for chimney cleaning, air duct cleaning and dryer vent services, and our dedicated Charlotte garage door repair page covers the city as well. When you book, we ask for your ZIP and address first, and confirm coverage for your home when we call you back."
+    ],
+    reviewService: "Chimney Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Charlotte do you cover for chimney cleaning?",
+        answer:
+          "We cover 33 Charlotte ZIP codes, including Uptown, Dilworth, South End, Plaza Midwood, NoDa, Elizabeth, Myers Park, Cotswold, East Charlotte, University City, Steele Creek, Ballantyne, South Charlotte, Mint Hill and West Charlotte. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "How often should a Charlotte chimney be swept?",
+        answer:
+          "If you use your fireplace regularly through the heating season, most homeowners schedule a sweep once a year, ideally before the season starts. If the fireplace is used only occasionally — or you have just moved into a home whose chimney history you do not know — a cleaning and inspection is the sensible starting point before regular use."
+      },
+      chimneyCouponFaq("Charlotte"),
+      bookingFaq("Charlotte", "Chimney Cleaning")
+    ]
+  },
+  {
+    stateSlug: "tennessee",
+    stateName: "Tennessee",
+    stateAbbr: "TN",
+    citySlug: "memphis",
+    cityName: "Memphis",
+    serviceSlug: "chimney-cleaning",
+    serviceTitle: "Chimney Cleaning",
+    category: "Chimney Cleaning",
+    title: "Chimney Cleaning in Memphis, TN",
+    description:
+      "Chimney cleaning in Memphis, TN — sweeping, soot and creosote removal and fireplace care for local homeowners, including older homes. Call 757-908-4102.",
+    heroImage: chimneyImage,
+    intro: [
+      "Memphis has some of the oldest housing stock in our network — Midtown bungalows, East Memphis ranches and generations of homes where the fireplace or wood stove is a real part of how the house is heated through a Tennessee winter. Older chimneys work hard, and many of them have no recent service history: flues carry years of soot and creosote, firebox mortar has weathered decades of fires, and caps have come and gone.",
+      "Home Fix Solution provides chimney cleaning across 31 Memphis ZIP codes, from Downtown and Midtown through Whitehaven and Hickory Hill to Germantown and Bartlett — verified coverage from our chimney and duct network. A visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and finishes with clear notes on the condition of your chimney.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept — for many Memphis homes the honest answer is 'never, or not that we know of', and that is a perfectly good reason to book."
+    ],
+    areas: [
+      "Downtown Memphis",
+      "Midtown & Cooper-Young",
+      "South Memphis",
+      "North Memphis & Frayser",
+      "Whitehaven",
+      "The University of Memphis area",
+      "East Memphis",
+      "Colonial Acres & River Oaks",
+      "Highland Heights",
+      "Hickory Hill",
+      "Raleigh",
+      "Bartlett",
+      "Germantown",
+      "Southwind"
+    ],
+    zipSummary: "31 ZIP codes across Memphis",
+    problemsHeading: "Chimney Problems We Handle in Memphis",
+    problemsIntro:
+      "Older housing stock and real wood heating give Memphis its own chimney profile. These are the issues our technicians are called about most in Memphis homes:",
+    problems: [
+      {
+        title: "Creosote Buildup in Older Flues",
+        text: "Homes that heat with wood — or burn regularly all winter — deposit soot and creosote in the flue with every fire, and older Memphis flues may carry years of it. Sweeping removes that buildup so the fireplace draws properly, and it is the essential first step for any chimney whose service history is unknown."
+      },
+      {
+        title: "Ageing Fireboxes & Mortar",
+        text: "The firebox takes the direct heat of every fire, and in older homes the mortar joints and firebrick have weathered decades of heating seasons. Firebox care is part of the service, and the technician's notes flag cracked joints or worn panels that need repair attention."
+      },
+      {
+        title: "Smoky Rooms & Poor Draft",
+        text: "Smoke spilling into the room, fires that struggle to light, or a fireplace that smokes until the flue warms up all point to buildup, a partial blockage or a draft problem. A cleaning visit includes draft observations, so the cause is looked at rather than guessed at."
+      },
+      {
+        title: "Blockages, Nests & Debris",
+        text: "Chimneys without a sound cap collect leaves, twigs and animal nests — a common find in older Memphis homes with tall, tree-covered lots. A blocked flue announces itself through smoke problems and off-season odours, and it is cleared as part of a proper sweep."
+      },
+      {
+        title: "Moisture, Caps & Crowns",
+        text: "Memphis rain enters through cracked crowns and missing caps, staining fireboxes, rusting dampers and damaging mortar over time. Cap checks and moisture observations are part of the visit, so water entry is caught while it is still a small fix."
+      }
+    ],
+    servicesIntro:
+      "A Memphis chimney cleaning appointment follows the same scope as our main chimney cleaning service:",
+    services: chimneyServices,
+    localHeading: "Memphis: the Deepest Chimney-Only Market in Our Network",
+    localParagraphs: [
+      "Memphis is unusual in our coverage: it is the deepest city that exists only in our chimney and duct network — 31 verified ZIP codes for chimney cleaning, air duct cleaning and dryer vent services. That coverage exists because the demand is real: cold winters, older homes and genuine wood heating make chimney care a working necessity here, not a cosmetic extra.",
+      "Tennessee coverage in our chimney and duct network also includes Chattanooga, Knoxville and the Nashville area, and Memphis is its deepest western market. When you book, we ask for your ZIP and address first, and confirm coverage for your home when we call you back."
+    ],
+    reviewService: "Chimney Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Memphis do you cover for chimney cleaning?",
+        answer:
+          "We cover 31 Memphis ZIP codes, including Downtown, Midtown and Cooper-Young, South Memphis, North Memphis and Frayser, Whitehaven, the University of Memphis area, East Memphis, Colonial Acres, Highland Heights, Hickory Hill, Raleigh, Bartlett, Germantown and Southwind. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "My Memphis home is older and the chimney has not been swept in years. Where do we start?",
+        answer:
+          "With a cleaning and a proper look at the system. The visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and you receive clear notes on the chimney's condition — including anything, such as worn firebox mortar or a missing cap, that deserves repair attention before regular fires."
+      },
+      chimneyCouponFaq("Memphis"),
+      bookingFaq("Memphis", "Chimney Cleaning")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "dallas",
+    cityName: "Dallas",
+    serviceSlug: "dryer-vent-cleaning",
+    serviceTitle: "Dryer Vent Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Dryer Vent Cleaning in Dallas, TX",
+    description:
+      "Dryer vent cleaning in Dallas, TX — lint cleared from the full vent run and exterior hood for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: dryerImage,
+    intro: [
+      "A dryer vent is easy to forget — it is hidden behind the machine and exits somewhere on a wall or roof — but it works on every load. Each cycle pushes hot, damp air and fine lint through the vent run, and lint that escapes the filter collects along the walls of that run, load after load. The first signs are ordinary: loads that need a second cycle, a laundry room that runs hot, lint gathering around the exterior hood.",
+      "Home Fix Solution provides dryer vent cleaning across 54 Dallas ZIP codes, from Downtown and Uptown through Lakewood and Lake Highlands to Oak Cliff and Pleasant Grove — the same verified Dallas coverage we publish for air duct cleaning. A visit clears the full vent run and the exterior hood, and finishes with an airflow review so you can feel the difference at the dryer.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how your dryer is behaving, so the visit is planned around the symptoms you have noticed."
+    ],
+    areas: [
+      "Downtown Dallas",
+      "Uptown",
+      "Deep Ellum",
+      "Highland Park",
+      "University Park",
+      "Lower Greenville & the M Streets",
+      "Lakewood",
+      "White Rock & Forest Hills",
+      "Lake Highlands",
+      "Preston Hollow",
+      "North Dallas",
+      "Oak Cliff & Bishop Arts",
+      "West Dallas",
+      "South Dallas",
+      "Red Bird",
+      "Pleasant Grove"
+    ],
+    zipSummary: "54 ZIP codes across Dallas",
+    problemsHeading: "Signs Your Dallas Dryer Vent Needs Cleaning",
+    problemsIntro:
+      "A restricted dryer vent announces itself through the laundry first. Dallas homeowners usually call us after noticing one or more of these:",
+    problems: [
+      {
+        title: "Clothes Take Too Long to Dry",
+        text: "The classic sign. If loads that used to dry in one cycle now need two — especially heavy loads like towels and bedding — the vent run is the first place to look. Hot, damp air that cannot escape keeps clothes wet and makes the dryer work far longer than it should."
+      },
+      {
+        title: "The Dryer & Laundry Room Run Hot",
+        text: "A dryer that is hot to the touch, clothes that come out unusually hot, or a laundry room that heats up and feels humid during a cycle all point to air that is not exhausting properly. The heat has to go somewhere, and a restricted vent keeps it in the room."
+      },
+      {
+        title: "Lint Where It Should Not Be",
+        text: "Lint collecting behind the dryer, around the exterior vent hood, or a hood flap that barely opens when the dryer runs are visible signs the run is carrying more lint than it should. The lint you can see at the ends usually means there is more along the run between them."
+      },
+      {
+        title: "Long Vent Runs in Newer Homes",
+        text: "Many newer Dallas homes vent the dryer through the roof or across long runs to an outside wall — more distance means more places for lint to settle and more airflow lost along the way. Long runs benefit most from a full-line clearing rather than a quick clean at the dryer end."
+      },
+      {
+        title: "The Vent Has Never Been Cleaned",
+        text: "Dryer vents are out of sight, and many homes — especially purchases and rentals with no maintenance history — have simply never had the run cleaned. If you do not know when it was last done, a cleaning resets it to a known condition, and the airflow review confirms the result."
+      }
+    ],
+    servicesIntro:
+      "A Dallas dryer vent cleaning appointment follows the same scope as our main dryer vent cleaning service:",
+    services: dryerServices,
+    localHeading: "Dallas Homes, Dallas Vent Runs — and a Same-Visit Option",
+    localParagraphs: [
+      "Dallas coverage for dryer vent cleaning spans 54 ZIP codes and matches our Dallas air duct coverage exactly, which makes the same-visit combination easy: many homeowners book dryer vent cleaning together with air duct cleaning, and both can be requested in a single booking. Our Dallas garage door repair page covers the wider Dallas–Fort Worth metro for homeowners who need that service too.",
+      "When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed. If your dryer is showing the classic signs — long cycles, excess heat, visible lint — mention them in the form's dryer question so the technician arrives knowing what to expect."
+    ],
+    reviewService: "Dryer Vent Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Dallas do you cover for dryer vent cleaning?",
+        answer:
+          "We cover 54 Dallas ZIP codes, including Downtown, Uptown, Deep Ellum, Highland Park, University Park, Lower Greenville, Lakewood, White Rock, Lake Highlands, Preston Hollow, North Dallas, Oak Cliff, West Dallas, South Dallas, Red Bird and Pleasant Grove. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "How often should a dryer vent be cleaned?",
+        answer:
+          "It depends on how much laundry the home does and how long the vent run is. Clear signs it is due: loads needing a second cycle, the dryer or laundry room running hot, or visible lint at the exterior hood. Many homeowners schedule a cleaning about once a year, and any vent with no known cleaning history is worth doing now."
+      },
+      {
+        question: "Can I book air duct cleaning on the same visit?",
+        answer:
+          "Yes. Dryer vent cleaning and air duct cleaning share the same Dallas coverage, and both can be requested when you book — mention the duct cleaning in your request and we will coordinate the two when we call to confirm your appointment."
+      },
+      bookingFaq("Dallas", "Dryer Vent Cleaning")
     ]
   }
 ];
