@@ -175,7 +175,7 @@ export function BookingForm({
               </label>
               <label className="grid gap-1">
                 <span className="label">Phone Number</span>
-                <input className="field" name="phone" required autoComplete="tel" defaultValue={values.phone ?? ""} suppressHydrationWarning />
+                <input className="field" name="phone" type="tel" inputMode="tel" required autoComplete="tel" defaultValue={values.phone ?? ""} suppressHydrationWarning />
               </label>
               <label className="grid gap-1">
                 <span className="label">Email Address</span>
@@ -199,7 +199,7 @@ export function BookingForm({
               </label>
               <label className="grid gap-1">
                 <span className="label">ZIP Code</span>
-                <input className="field" name="zip" required autoComplete="postal-code" value={zip || values.zip || ""} onChange={(event) => setZip(event.target.value)} suppressHydrationWarning />
+                <input className="field" name="zip" inputMode="numeric" required autoComplete="postal-code" value={zip || values.zip || ""} onChange={(event) => setZip(event.target.value)} suppressHydrationWarning />
               </label>
               {suggestions.length > 0 && (
                 <fieldset className={compact ? "grid gap-3" : "grid gap-3 md:col-span-2"}>
@@ -347,7 +347,7 @@ export function BookingForm({
       </form>
 
       {toast && (
-        <div className="toast-in fixed bottom-6 left-1/2 z-[300] flex max-w-[calc(100vw-2rem)] -translate-x-1/2 items-center gap-2.5 rounded-xl bg-charcoal px-5 py-3.5 text-center text-[0.92rem] font-bold text-white shadow-lift" role="status">
+        <div className="toast-in fixed bottom-24 left-1/2 z-[300] flex max-w-[calc(100vw-2rem)] -translate-x-1/2 items-center gap-2.5 rounded-xl bg-charcoal px-5 py-3.5 text-center text-[0.92rem] font-bold text-white shadow-lift min-[861px]:bottom-6" role="status">
           <Check size={17} className="shrink-0 text-brand-sky" />
           {toast}
         </div>

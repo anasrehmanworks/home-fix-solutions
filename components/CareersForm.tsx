@@ -62,7 +62,7 @@ export function CareersForm() {
           ].map(([label, name, autoComplete]) => (
             <label key={name} className={name === "address" ? "grid gap-1 md:col-span-2" : "grid gap-1"}>
               <span className="label">{label}</span>
-              <input className="field" name={name} required type={name === "email" ? "email" : "text"} autoComplete={autoComplete} />
+              <input className="field" name={name} required type={name === "email" ? "email" : name === "phone" ? "tel" : "text"} inputMode={name === "phone" ? "tel" : name === "zip" ? "numeric" : undefined} autoComplete={autoComplete} />
             </label>
           ))}
           <label className="grid gap-1">

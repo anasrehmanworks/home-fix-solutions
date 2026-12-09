@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronsLeftRight } from "lucide-react";
 
 /**
@@ -21,8 +21,31 @@ export function BeforeAfterSlider({
   description: string;
 }) {
   const [pos, setPos] = useState(50);
+  const [inView, setInView] = useState(false);
   const trackRef = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
+
+  /* The before/after photos are heavy; only fetch them once the slider
+     is near the viewport so they never weigh down the initial page load. */
+  useEffect(() => {
+    const el = trackRef.current;
+    if (!el) return;
+    if (typeof IntersectionObserver === "undefined") {
+      setInView(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setInView(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "300px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   const setFromClientX = useCallback((clientX: number) => {
     const el = trackRef.current;
@@ -65,10 +88,10 @@ export function BeforeAfterSlider({
           dragging.current = false;
         }}
       >
-        <div className="ba-layer ba-before" style={{ backgroundImage: `url(${before})` }} />
+        <div className="ba-layer ba-before" style={inView ? { backgroundImage: `url(${before})` } : undefined} />
         <div
           className="ba-layer ba-after"
-          style={{ backgroundImage: `url(${after})`, clipPath: `inset(0 0 0 ${pos}%)` }}
+          style={{ backgroundImage: inView ? `url(${after})` : undefined, clipPath: `inset(0 0 0 ${pos}%)` }}
         />
         {/* labels clipped to their own side */}
         <div className="pointer-events-none absolute inset-y-0 left-0 overflow-hidden" style={{ width: `${pos}%` }}>
