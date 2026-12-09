@@ -85,9 +85,9 @@ const garageImage = "/site-images/garage-door-repair.jpg";
 const ductImage = "/site-images/air-duct-cleaning.jpg";
 const chimneyImage = "/site-images/chimney-cleaning.jpg";
 const plumbingImage = "/site-images/clear-service-options.jpg";
-const electricianImage = "/site-images/professional-diagnostics.jpg";
+const electricianImage = "/site-images/professional-diagnostics.svg";
 const locksmithImage = "/site-images/fast-scheduling.jpg";
-const roofingImage = "/site-images/hero-background.jpg";
+const roofingImage = "/site-images/hero-background.svg";
 const hvacImage = "/site-images/hvac-duct-cleaning.jpg";
 
 const serviceImageOverrides: Record<string, string> = {

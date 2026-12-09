@@ -95,7 +95,7 @@ export default function HomePage() {
     <>
       {/* HERO */}
       <section className="relative overflow-hidden bg-night text-white">
-        <Image src="/site-images/hero-background.jpg" alt="Bright luxury home with garage door" fill priority className="ken-burns object-cover opacity-45" sizes="100vw" />
+        <Image src="/site-images/hero-background.svg" alt="Bright luxury home with garage door" fill priority className="ken-burns object-cover opacity-45" sizes="100vw" />
         <div className="absolute inset-0 bg-gradient-to-r from-night via-night/78 to-night/25" />
         <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-night to-transparent" />
         <div className="section-shell relative grid items-center gap-10 pb-14 pt-32 lg:grid-cols-[minmax(0,1fr)_540px] lg:pb-20 lg:pt-36">
@@ -186,7 +186,7 @@ export default function HomePage() {
       <section className="bg-night py-20">
         <div className="section-shell grid gap-6 lg:grid-cols-3">
           {[
-            { title: "Professional Diagnostics", text: "We identify the real issue before recommending repair or replacement.", Icon: ShieldCheck, img: "/site-images/professional-diagnostics.jpg" },
+            { title: "Professional Diagnostics", text: "We identify the real issue before recommending repair or replacement.", Icon: ShieldCheck, img: "/site-images/professional-diagnostics.svg" },
             { title: "Fast Scheduling", text: "Urgent service problems are handled as quickly as scheduling allows.", Icon: Clock, img: "/site-images/fast-scheduling.jpg" },
             { title: "Clear Service Options", text: "Customers get practical explanations and a straightforward service path.", Icon: CheckCircle2, img: "/site-images/clear-service-options.jpg" }
           ].map(({ title, text, Icon, img }, i) => (
