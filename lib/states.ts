@@ -1,0 +1,144 @@
+/* Dedicated state service pages (Master Plan §5, owner instruction 2026-12-10:
+   "make all the state and city different pages where we provide services").
+   Coverage figures come ONLY from the owner's verified ZIP files
+   (~/workspace/hfs-seo/COVERAGE.md): garage list for garage door coverage,
+   the chimney/duct list for air duct, chimney and dryer vent coverage.
+   HVAC, plumbing, electrical, locksmith, roofing and appliance repair are
+   complete-USA coverage per the owner. Never add a state, ZIP count, review,
+   price or claim that is not backed by those files or lib/reviews.ts. */
+
+export type StateFaq = { question: string; answer: string };
+
+export type StatePageData = {
+  stateSlug: string;
+  stateName: string;
+  stateAbbr: string;
+  title: string;
+  description: string;
+  heroImage: string;
+  intro: string[];
+  /** Verified coverage facts, one line per coverage-gated service family. */
+  coverageFacts: { label: string; text: string }[];
+  localHeading: string;
+  localParagraphs: string[];
+  faqs: StateFaq[];
+};
+
+const stateBookingFaq = (state: string): StateFaq => ({
+  question: `How do I book a home service in ${state}?`,
+  answer:
+    "Call 757-908-4102 or use the booking form on this page. Choose your service, add your address and ZIP, and pick a two-hour appointment slot — we are open Monday to Saturday, 8 AM to 7 PM, and we will call you within 10 minutes to confirm your booking and coverage for your exact address."
+});
+
+export const statePages: StatePageData[] = [
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    title: "Home Services in Texas — Garage Door, Air Duct & More",
+    description:
+      "Home services in Texas — garage door repair across 442 verified ZIP codes, plus air duct, chimney and dryer vent cleaning, HVAC, plumbing and more. Call 757-908-4102.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Texas is one of our deepest coverage states. Home Fix Solution provides garage door repair across 442 verified Texas ZIP codes in 72 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 300 verified ZIP codes in Houston, San Antonio, Dallas, Austin and Fort Worth. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "Texas homes put their systems through a lot: Gulf humidity on the coast, long air-conditioning seasons that load ductwork with dust, hail and storm seasons in North Texas, and garage doors cycling several times a day in single-family neighbourhoods from Houston to El Paso. Our Texas city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      {
+        label: "Garage Door Repair in Texas",
+        text: "442 verified ZIP codes across 72 Texas cities — deepest in Houston (98 ZIP codes), San Antonio (65), Dallas (54), Austin (47) and Fort Worth (36)."
+      },
+      {
+        label: "Air Duct, Chimney & Dryer Vent Cleaning in Texas",
+        text: "300 verified ZIP codes across 5 Texas cities: Houston, San Antonio, Dallas, Austin and Fort Worth."
+      },
+      {
+        label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair",
+        text: "Covered across Texas — book online or call and we will confirm the service path for your address."
+      }
+    ],
+    localHeading: "Serving Texas Homeowners, Metro to Metro",
+    localParagraphs: [
+      "Our Texas footprint is built around the state's big single-family metros. Houston is our deepest single city anywhere — 98 ZIP codes for garage door, air duct and dryer vent services. Dallas–Fort Worth adds a 90-ZIP metro cluster, San Antonio 65 ZIP codes, and Austin 47, with garage door coverage reaching a further 67 Texas cities beyond the big five.",
+      "That depth matters when something breaks: a snapped garage door spring in Katy, a dust-loaded duct system in Plano, or a lint-choked dryer vent in San Antonio all book through the same simple flow — pick a two-hour slot, and we call you within 10 minutes to confirm. Current offers apply in Texas too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
+    ],
+    faqs: [
+      {
+        question: "Which Texas cities do you cover?",
+        answer:
+          "Garage door repair covers 442 verified ZIP codes in 72 Texas cities, including Houston, San Antonio, Dallas, Austin and Fort Worth. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 300 verified ZIP codes in Houston, San Antonio, Dallas, Austin and Fort Worth. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back."
+      },
+      {
+        question: "What home services can I book in Texas?",
+        answer:
+          "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified Texas coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro."
+      },
+      {
+        question: "Are there any current offers for Texas homeowners?",
+        answer:
+          "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page."
+      },
+      stateBookingFaq("Texas")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    title: "Home Services in Florida — Garage Door, Air Duct & More",
+    description:
+      "Home services in Florida — garage door repair across 651 verified ZIP codes, plus air duct, chimney and dryer vent cleaning, HVAC, plumbing and more. Call 757-908-4102.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Florida is our deepest garage door state. Home Fix Solution provides garage door repair across 651 verified Florida ZIP codes in 175 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 292 verified ZIP codes in 18 cities including Miami, Jacksonville, Orlando, Fort Lauderdale and Tampa. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "Florida homes run their systems year-round: air conditioning that rarely rests, salt air and humidity working on garage door hardware, and storm seasons that test panels, tracks and openers. Our Florida city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      {
+        label: "Garage Door Repair in Florida",
+        text: "651 verified ZIP codes across 175 Florida cities — deepest in Miami (63 ZIP codes), Jacksonville (36), Orlando (32), Fort Lauderdale (29) and Tampa (27)."
+      },
+      {
+        label: "Air Duct, Chimney & Dryer Vent Cleaning in Florida",
+        text: "292 verified ZIP codes across 18 Florida cities, including Miami, Jacksonville, Orlando, Fort Lauderdale and Tampa."
+      },
+      {
+        label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair",
+        text: "Covered across Florida — book online or call and we will confirm the service path for your address."
+      }
+    ],
+    localHeading: "Serving Florida Homeowners, Coast to Coast",
+    localParagraphs: [
+      "Our Florida coverage reaches from Miami and Fort Lauderdale on the Atlantic side to Tampa and St. Petersburg on the Gulf, with Orlando and Jacksonville anchoring Central and North Florida — 175 cities in the garage door network alone. Miami is the deepest Florida city at 63 ZIP codes, with dedicated garage door and air duct cleaning pages.",
+      "Year-round air conditioning makes duct cleaning a non-seasonal need here, and storm-season wear makes garage door springs, cables and openers a steady source of calls. Whatever the job, booking works the same way: pick a two-hour slot online or call 757-908-4102, and we call you within 10 minutes to confirm. Current offers apply in Florida too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
+    ],
+    faqs: [
+      {
+        question: "Which Florida cities do you cover?",
+        answer:
+          "Garage door repair covers 651 verified ZIP codes in 175 Florida cities, including Miami, Jacksonville, Orlando, Fort Lauderdale and Tampa. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 292 verified ZIP codes in 18 Florida cities. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back."
+      },
+      {
+        question: "What home services can I book in Florida?",
+        answer:
+          "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified Florida coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro."
+      },
+      {
+        question: "Are there any current offers for Florida homeowners?",
+        answer:
+          "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page."
+      },
+      stateBookingFaq("Florida")
+    ]
+  }
+];
+
+export function getStatePage(state: string) {
+  return statePages.find((page) => page.stateSlug === state);
+}
+
+export function statePagePath(page: StatePageData) {
+  return `/areas-we-serve/${page.stateSlug}`;
+}

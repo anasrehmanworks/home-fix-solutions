@@ -216,7 +216,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Dallas, TX",
     description:
-      "Garage door repair across Dallas–Fort Worth — broken springs, openers, cables, tracks and panels repaired for homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Dallas, TX — broken springs, openers, cables, tracks and panels repaired for homeowners. Call 757-908-4102 or book online.",
     heroImage: garageImage,
     intro: [
       "Across Dallas–Fort Worth, the garage is where the day starts and ends — and North Texas weather works a garage door hard. Summer heat bakes opener electronics in uninsulated garages, and spring storm season sends wind and hail against panels and tracks. When something gives, it is usually the hardest-working part in the system: a spring, a cable or the opener.",
@@ -2173,6 +2173,708 @@ export const cityPages: CityPageData[] = [
       },
       ductCouponFaq("Dallas"),
       bookingFaq("Dallas", "Air Duct Cleaning")
+    ]
+  },
+{
+    stateSlug: "california",
+    stateName: "California",
+    stateAbbr: "CA",
+    citySlug: "los-angeles",
+    cityName: "Los Angeles",
+    serviceSlug: "air-duct-cleaning",
+    serviceTitle: "Air Duct Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Air Duct Cleaning in Los Angeles, CA",
+    description:
+      "Air duct cleaning in Los Angeles, CA — dust, pollen and smoke residue cleared from supply and return ducts for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: ductImage,
+    intro: [
+      "Los Angeles air has a way of getting indoors. Santa Ana winds push dry desert dust across the basin, freeway corridors shed fine road grime year-round, and during wildfire season smoke can settle into a home even with the windows shut. Once that material reaches your ductwork, every heating and cooling cycle can stir some of it back into the rooms you live in.",
+      "Home Fix Solution provides air duct cleaning across 67 Los Angeles ZIP codes, from Downtown, Echo Park and Highland Park through Mid-Wilshire and West Adams to Venice, San Pedro and the San Fernando Valley. Our technicians clean supply vents and return ducts, wash registers and grilles, and review the system with you when the work is done.",
+      "If dust reappears on furniture soon after cleaning, vents blow a musty smell when the system starts, or you have recently finished a remodel, a professional duct cleaning is a sensible next step. Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Los Angeles",
+      "Silver Lake",
+      "Echo Park",
+      "Los Feliz",
+      "Highland Park",
+      "Eagle Rock",
+      "Boyle Heights",
+      "Koreatown",
+      "Mid-Wilshire",
+      "Hancock Park",
+      "West Adams",
+      "Leimert Park",
+      "Venice",
+      "Mar Vista",
+      "San Pedro",
+      "Sherman Oaks",
+      "North Hollywood",
+      "Woodland Hills"
+    ],
+    zipSummary: "67 ZIP codes across Los Angeles",
+    problemsHeading: "Why Los Angeles Homeowners Book Air Duct Cleaning",
+    problemsIntro:
+      "Ducts collect whatever a household and its surroundings produce. In Los Angeles, these are the build-ups our technicians are most often asked to clear:",
+    problems: [
+      {
+        title: "Santa Ana Dust and Freeway Grime",
+        text: "Homes near the 110, 405, 101 and 10 corridors, and neighbourhoods exposed to Santa Ana winds, take in a steady load of fine dust. It settles inside return ducts first, then works its way toward supply vents, so a whole-system cleaning matters more than wiping the registers you can see."
+      },
+      {
+        title: "Wildfire Smoke Residue",
+        text: "After a smoky week, the smell often lingers longest when the heating or air conditioning kicks on. Smoke particles and ash drawn into the return side can coat duct interiors; cleaning the supply and return runs helps remove that residue from the air path."
+      },
+      {
+        title: "Construction and Remodel Debris",
+        text: "Los Angeles homeowners renovate constantly — kitchen remodels in Sherman Oaks, additions in Mar Vista, restorations of older Craftsman and Spanish-style homes in Highland Park and West Adams. Drywall dust and sawdust travel through open registers and settle in the ducts, where they keep recirculating long after the builders leave."
+      },
+      {
+        title: "Pollen and Pet Dander",
+        text: "Tree pollen, hillside brush and year-round open-window weather mean allergens enter easily, and pet hair and dander collect around return grilles. Cleaning the duct system removes a reservoir of that material instead of letting the blower redistribute it room to room."
+      },
+      {
+        title: "Musty Odours at Start-Up",
+        text: "A stale or musty smell in the first minutes of a heating or cooling cycle often points to dust and debris sitting in the ductwork, especially in older homes where ducts may not have been cleaned in many years. A cleaning and system review can show you what has been accumulating."
+      }
+    ],
+    servicesIntro:
+      "Every Los Angeles visit covers the supply and return sides of your system, not just the vents nearest the door. Air duct cleaning services available in Los Angeles include:",
+    services: ductServices,
+    localHeading: "Serving Los Angeles Homeowners, Basin to Valley",
+    localParagraphs: [
+      "Los Angeles housing spans a century of building styles: 1920s bungalows in Echo Park, postwar ranch homes across the Valley, hillside houses in Los Feliz and Silver Lake, and newer construction from Downtown to Woodland Hills. Duct layouts differ in every one of them, so our technicians work through your home vent by vent rather than assuming a standard floor plan.",
+      "Our Los Angeles coverage spans 67 ZIP codes. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Air Duct Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Los Angeles do you cover for air duct cleaning?",
+        answer:
+          "We cover 67 Los Angeles ZIP codes, including Downtown, Silver Lake, Echo Park, Los Feliz, Highland Park, Boyle Heights, Koreatown, Mid-Wilshire, Hancock Park, West Adams, Leimert Park, Venice, Mar Vista, San Pedro, Sherman Oaks, North Hollywood and Woodland Hills. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "We had smoke in the neighbourhood during fire season. Should we clean our ducts?",
+        answer:
+          "If your home took in noticeable smoke or ash, or the system smells smoky when it runs, duct cleaning is worth considering once the air outside has cleared. Cleaning the supply and return ducts and the registers removes residue sitting in the air path. If you also want vent sanitizing, that is available as a separate service — mention it when you book."
+      },
+      ductCouponFaq("Los Angeles"),
+      bookingFaq("Los Angeles", "Air Duct Cleaning")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "san-antonio",
+    cityName: "San Antonio",
+    serviceSlug: "air-duct-cleaning",
+    serviceTitle: "Air Duct Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Air Duct Cleaning in San Antonio, TX",
+    description:
+      "Air duct cleaning in San Antonio, TX — cedar and oak pollen, dust and pet dander cleared from supply and return ducts. Call 757-908-4102 or book online.",
+    heroImage: ductImage,
+    intro: [
+      "San Antonio homeowners know the calendar by what is in the air: mountain cedar pollen in winter, oak pollen in spring, and a long, hot cooling season that keeps air conditioners — and the ducts feeding every room — working for months at a stretch. Whatever gets drawn into the return side of that system has plenty of chances to be blown back out.",
+      "Home Fix Solution provides air duct cleaning across 65 San Antonio ZIP codes, from King William, Lavaca and Tobin Hill near Downtown out to Alamo Ranch, Westover Hills, the Medical Center area and Stone Oak. Our technicians clean supply vents and return ducts, clean registers and grilles, and review the system with you on completion.",
+      "If allergy season hits harder indoors than it should, dust builds up quickly around vents, or you have just moved into a newly built home, book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown San Antonio",
+      "King William",
+      "Lavaca",
+      "Southtown",
+      "Tobin Hill",
+      "Monte Vista",
+      "Beacon Hill",
+      "Woodlawn Lake",
+      "West Side",
+      "South Side",
+      "Harlandale",
+      "Alamo Ranch",
+      "Westover Hills",
+      "Medical Center area",
+      "Stone Oak",
+      "Encino Park",
+      "Great Northwest"
+    ],
+    zipSummary: "65 ZIP codes across San Antonio",
+    problemsHeading: "Why San Antonio Homeowners Book Air Duct Cleaning",
+    problemsIntro:
+      "Between Hill Country pollen and a cooling season that barely pauses, San Antonio ductwork collects more than most. These are the build-ups we are most often called to clear:",
+    problems: [
+      {
+        title: "Cedar Fever Season Build-Up",
+        text: "When mountain cedar pollen counts spike in winter, it finds its way indoors on clothes, hair and pets, then into return ducts. Homeowners who suffer through cedar season often book a cleaning to remove the pollen reservoir sitting inside their duct system."
+      },
+      {
+        title: "Oak Pollen and Spring Dust",
+        text: "Spring brings heavy oak pollen that coats cars, porches and window screens across the city — and settles inside ductwork too. Combined with wind-blown dust from open land on the city's edges, it can leave supply vents visibly dusty within weeks of a house cleaning."
+      },
+      {
+        title: "Long Cooling Seasons",
+        text: "San Antonio air conditioners run hard from spring into autumn, which means far more air moving through ducts than in cooler climates. More airflow means more dust, dander and debris deposited along duct walls, and more of it recirculated when the system starts."
+      },
+      {
+        title: "New-Construction Debris",
+        text: "Fast-growing areas such as Alamo Ranch, Stone Oak and the far West Side add new homes every year. Drywall dust, insulation fibres and sawdust from construction often sit in brand-new ductwork, so many owners schedule a cleaning soon after moving in."
+      },
+      {
+        title: "Pet Hair Around Returns",
+        text: "In homes with dogs and cats, return grilles act like magnets for hair and dander. That material builds up inside the return duct and can restrict airflow as well as recirculate. Cleaning the return side is a core part of every visit."
+      }
+    ],
+    servicesIntro:
+      "Every San Antonio visit covers supply vents, return ducts and the registers and grilles in between. Air duct cleaning services available in San Antonio include:",
+    services: ductServices,
+    localHeading: "Serving San Antonio Homeowners, Inside the Loop and Beyond",
+    localParagraphs: [
+      "San Antonio's housing ranges from historic homes in King William and Monte Vista, where ductwork may have been added decades after the house was built, to large newer two-storey homes in Stone Oak and Alamo Ranch with multiple systems and long duct runs. Our technicians work through the home vent by vent, whatever its age or layout.",
+      "Our San Antonio coverage spans 65 ZIP codes. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Air Duct Cleaning",
+    faqs: [
+      {
+        question: "Which parts of San Antonio do you cover for air duct cleaning?",
+        answer:
+          "We cover 65 San Antonio ZIP codes, including Downtown, King William, Lavaca, Southtown, Tobin Hill, Monte Vista, Beacon Hill, Woodlawn Lake, the West Side, the South Side, Harlandale, Alamo Ranch, Westover Hills, the Medical Center area, Stone Oak, Encino Park and Great Northwest. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "When is the best time of year to clean ducts in San Antonio?",
+        answer:
+          "Many homeowners book after cedar season in late winter or after the spring oak pollen drops, so the build-up from those seasons is cleared before the air conditioner starts running daily. That said, if vents look dusty or the system smells stale, there is no reason to wait for a particular month."
+      },
+      ductCouponFaq("San Antonio"),
+      bookingFaq("San Antonio", "Air Duct Cleaning")
+    ]
+  },
+  {
+    stateSlug: "illinois",
+    stateName: "Illinois",
+    stateAbbr: "IL",
+    citySlug: "chicago",
+    cityName: "Chicago",
+    serviceSlug: "chimney-cleaning",
+    serviceTitle: "Chimney Cleaning",
+    category: "Chimney Cleaning",
+    title: "Chimney Cleaning in Chicago, IL",
+    description:
+      "Chimney cleaning in Chicago, IL — soot and creosote swept from flues and fireboxes before the long heating season. Call 757-908-4102 or book online.",
+    heroImage: chimneyImage,
+    intro: [
+      "A Chicago fireplace earns its keep. From the first cold snap off the lake to the last stubborn freeze in spring, wood fires run for months in brick two-flats, bungalows and single-family homes across the city — and every fire leaves soot and creosote behind in the flue. Left to build up, that coating is the fuel for chimney fires and a common cause of smoke backing into the room.",
+      "Home Fix Solution provides chimney cleaning across 64 Chicago ZIP codes, from Lincoln Park, Logan Square and Pilsen to Beverly, Hyde Park, Portage Park and Edison Park. Our technicians sweep the flue, remove soot and creosote, clean the firebox, and check the cap, draft and any signs of moisture or blockage.",
+      "Whether you burn wood every weekend or light the fireplace a few times a year, an annual sweep before heating season is the simplest way to start winter with a clean flue. Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "The Loop",
+      "Lincoln Park",
+      "Lake View",
+      "Logan Square",
+      "Wicker Park",
+      "Bucktown",
+      "Pilsen",
+      "Bridgeport",
+      "Hyde Park",
+      "Kenwood",
+      "Beverly",
+      "Mount Greenwood",
+      "Albany Park",
+      "Rogers Park",
+      "Lincoln Square",
+      "Portage Park",
+      "Edison Park"
+    ],
+    zipSummary: "64 ZIP codes across Chicago",
+    problemsHeading: "Chimney Problems We Clean and Check in Chicago",
+    problemsIntro:
+      "Chicago winters are hard on masonry chimneys. These are the conditions our technicians most often find — and clean — in Chicago homes:",
+    problems: [
+      {
+        title: "Creosote Build-Up",
+        text: "Slow, smouldering fires and damp firewood leave tarry creosote coating the flue walls. It is highly flammable, and a thick build-up is the leading cause of chimney fires. Sweeping removes soot and creosote so the flue is clean before the next fire."
+      },
+      {
+        title: "Soot and Smoke Staining",
+        text: "Black staining above the fireplace opening usually means smoke is not drafting properly — often because soot has narrowed the flue or the smoke chamber. A thorough sweep and firebox cleaning, plus draft observations, can identify why smoke is spilling into the room."
+      },
+      {
+        title: "Freeze-Thaw Moisture Damage",
+        text: "Chicago's cycle of snow, thaw and deep freeze drives moisture into brick and mortar. Water entering through a damaged cap or cracked crown shows up as damp stains, white efflorescence or a musty smell from the fireplace in summer. Cap checks and moisture observations are part of every visit."
+      },
+      {
+        title: "Blockages and Animal Nests",
+        text: "Squirrels, birds and raccoons treat an uncapped Chicago chimney as shelter, and fallen leaves and debris collect on smoke shelves. Blockages restrict draft and can push smoke and gases back indoors, so clearing them is essential before the first fire of the season."
+      },
+      {
+        title: "Heavy Ash and Firebox Build-Up",
+        text: "A winter of regular fires leaves deep ash, charcoal and soot packed into the firebox and smoke chamber. Cleaning the firebox properly — not just shovelling ash — removes material that holds moisture against the masonry all summer."
+      }
+    ],
+    servicesIntro:
+      "Every Chicago visit combines a full sweep with checks of the parts winter damages most. Chimney cleaning services available in Chicago include:",
+    services: chimneyServices,
+    localHeading: "Serving Chicago Homeowners, North Side to South Side",
+    localParagraphs: [
+      "Chicago's housing stock is full of working chimneys: brick bungalows in Portage Park and Dunning, two- and three-flats in Logan Square and Pilsen, greystones in Hyde Park and Kenwood, and larger single-family homes in Beverly and Edison Park. Many of these chimneys are a century old, which makes regular sweeping and inspection more important, not less.",
+      "Our Chicago coverage spans 64 ZIP codes. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Chimney Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Chicago do you cover for chimney cleaning?",
+        answer:
+          "We cover 64 Chicago ZIP codes, including the Loop, Lincoln Park, Lake View, Logan Square, Wicker Park, Bucktown, Pilsen, Bridgeport, Hyde Park, Kenwood, Beverly, Mount Greenwood, Albany Park, Rogers Park, Lincoln Square, Portage Park and Edison Park. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "How often should a Chicago chimney be swept?",
+        answer:
+          "If you burn wood regularly through a Chicago winter, plan on a sweep and inspection every year, ideally before heating season starts. Even occasional-use fireplaces benefit from an annual check, because blockages, moisture damage and animal nests can develop while the fireplace sits unused over summer."
+      },
+      chimneyCouponFaq("Chicago"),
+      bookingFaq("Chicago", "Chimney Cleaning")
+    ]
+  },
+  {
+    stateSlug: "missouri",
+    stateName: "Missouri",
+    stateAbbr: "MO",
+    citySlug: "kansas-city",
+    cityName: "Kansas City",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Kansas City, MO",
+    description:
+      "Garage door repair in Kansas City, MO — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Kansas City weather puts garage doors through every season at full strength: ice storms and bitter cold snaps in winter, humid heat in summer, and storm season in between. Springs, cables and opener electronics all feel those swings, and a door that worked fine in October can refuse to move on the coldest morning of January.",
+      "Home Fix Solution provides garage door repair across 53 Kansas City ZIP codes, from the River Market, Crossroads and Midtown through Brookside, Waldo and the Plaza area to South Kansas City, Martin City and the Northland. Our technicians diagnose the actual failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "Whether your door is stuck shut with the car inside, hanging crooked, or grinding through every cycle, you can book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Kansas City",
+      "River Market",
+      "Crossroads",
+      "Columbus Park",
+      "Midtown",
+      "Westport",
+      "Country Club Plaza",
+      "Brookside",
+      "Waldo",
+      "Hyde Park",
+      "Armour Hills",
+      "Historic Northeast",
+      "East Side",
+      "South Kansas City",
+      "Red Bridge",
+      "Martin City",
+      "Northland",
+      "Shoal Creek"
+    ],
+    zipSummary: "53 ZIP codes across Kansas City",
+    problemsHeading: "Garage Door Problems We Repair in Kansas City",
+    problemsIntro:
+      "Freeze-thaw winters and humid summers wear on the same hard-working parts. These are the failures our technicians are called to diagnose most often in Kansas City homes:",
+    problems: [
+      {
+        title: "Broken Springs in Cold Weather",
+        text: "Springs carry most of your door's weight, and cold metal is less forgiving — Kansas City cold snaps are prime time for a fatigued spring to snap, often with a loud bang from the garage. The door then feels impossibly heavy or will not lift at all, and because springs are under high tension, replacement is a professional job."
+      },
+      {
+        title: "Opener Failures",
+        text: "Summer humidity, storm-season power surges and winter cold all strain opener motors, logic boards and safety sensors. If the opener hums but will not lift, reverses for no clear reason, or ignores the remote, a technician can pinpoint whether the fault is electrical, mechanical or in the door itself."
+      },
+      {
+        title: "Frayed Cables and Worn Rollers",
+        text: "Cables work with the springs to lift the door evenly, while rollers guide it along the tracks. Road salt tracked in during winter and humid summers accelerate rust and wear on both. Frayed cables or flattened rollers make doors crooked, noisy and jerky — and overload the parts around them."
+      },
+      {
+        title: "Bent Tracks and Damaged Panels",
+        text: "A bumped track, a backed-into panel or storm-blown debris can bend sections out of alignment. Older detached garages in neighbourhoods like Hyde Park and the Historic Northeast often have doors that have absorbed decades of small knocks. Even a small bend makes the door bind or shake, so alignment problems are best corrected before they damage the opener."
+      },
+      {
+        title: "Doors Off Track or Stuck",
+        text: "Ice sealing a door to the driveway, a roller jumping its track, or a door stuck open during a storm is both a security problem and a safety problem. Our emergency repair service covers stuck and off-track doors, broken springs and other failures that cannot wait."
+      }
+    ],
+    servicesIntro:
+      "Every Kansas City visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Kansas City include:",
+    services: garageServices,
+    localHeading: "Serving Kansas City Homeowners, River to Red Bridge",
+    localParagraphs: [
+      "Kansas City garages come in every form: narrow detached garages behind Craftsman and shirtwaist homes in Brookside, Waldo and Hyde Park, alley-access garages in the Historic Northeast, and wide attached two- and three-car garages across the Northland and South Kansas City. Heavy sectional doors cycling several times a day wear springs, cables and openers fastest, whatever the neighbourhood.",
+      "Our Kansas City coverage spans 53 ZIP codes. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      {
+        question: "Which parts of Kansas City do you cover for garage door repair?",
+        answer:
+          "We cover 53 Kansas City ZIP codes, including Downtown, the River Market, Crossroads, Columbus Park, Midtown, Westport, the Country Club Plaza area, Brookside, Waldo, Hyde Park, Armour Hills, the Historic Northeast, the East Side, South Kansas City, Red Bridge, Martin City, the Northland and Shoal Creek. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "My garage door will not open on a freezing morning. What should I do?",
+        answer:
+          "First check whether ice is sealing the bottom of the door to the driveway, but do not force the door or keep running the opener against it — a broken spring or cable is just as likely in cold weather, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+      },
+      couponFaq,
+      bookingFaq("Kansas City", "Garage Door Repair")
+    ]
+  },
+{
+    stateSlug: "minnesota",
+    stateName: "Minnesota",
+    stateAbbr: "MN",
+    citySlug: "minneapolis",
+    cityName: "Minneapolis",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Minneapolis, MN",
+    description:
+      "Garage door repair in Minneapolis, MN — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "A Minneapolis garage door earns its keep in winter. It has to lift through sub-zero mornings, seal out blowing snow, and keep working when meltwater refreezes along the bottom edge overnight. That cold is hard on metal and electronics alike: springs grow brittle, lubricant thickens, and a door that ran fine in October can groan, shudder or stop dead in January.",
+      "Home Fix Solution provides garage door repair across 51 Minneapolis ZIP codes, from the North Loop and Northeast out to Linden Hills, Nokomis and Victory. Our technicians track down the real fault — a snapped spring, frayed cable, worn roller, bent track or a failing opener — explain the options in plain terms, and get the door moving safely and evenly again.",
+      "If your door is frozen shut, hanging at an angle, or leaving a gap that lets the cold pour in, book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Minneapolis",
+      "North Loop",
+      "Northeast Minneapolis",
+      "Marcy-Holmes",
+      "Prospect Park",
+      "Seward",
+      "Longfellow",
+      "Standish",
+      "Powderhorn",
+      "Uptown",
+      "Linden Hills",
+      "Fulton",
+      "Armatage",
+      "Nokomis",
+      "Hale",
+      "Victory",
+      "Webber-Camden",
+      "Cedar-Riverside"
+    ],
+    zipSummary: "51 ZIP codes across Minneapolis",
+    problemsHeading: "Garage Door Problems We Repair in Minneapolis",
+    problemsIntro:
+      "Minnesota winters put a particular strain on garage doors, and most Minneapolis call-outs come down to a few cold-weather failure points:",
+    problems: [
+      {
+        title: "Springs That Snap in the Cold",
+        text: "Torsion and extension springs carry most of your door's weight, and deep cold makes steel less forgiving. A spring that was near the end of its life often lets go on the coldest morning of the year, leaving the door too heavy to lift. Because springs are wound under high tension, replacement is a job for a technician, not a ladder and a wrench."
+      },
+      {
+        title: "Doors Frozen or Sealed Shut",
+        text: "Snowmelt that runs under the bottom seal during the day can refreeze overnight and glue the door to the slab. Forcing it with the opener can tear the seal, bend the bottom panel or strip the opener gear. A technician can free the door safely and check the seal and threshold so it is less likely to happen again."
+      },
+      {
+        title: "Stiff Rollers, Cables and Tracks",
+        text: "Cold-thickened lubricant, rust from road salt carried in on tyres, and worn rollers all make a door jerky and loud. Frayed cables are more serious: they lift the door evenly alongside the springs, and a cable that parts can drop one corner of the door without warning."
+      },
+      {
+        title: "Openers Struggling in Winter",
+        text: "Opener motors work harder when a door is stiff, icy or out of balance, and cold can also expose weak capacitors and tired logic boards. If the opener strains, reverses halfway, or ignores the remote, the fault may be in the opener — or the door may simply be asking more of it than it should."
+      },
+      {
+        title: "Gaps, Worn Seals and Damaged Panels",
+        text: "A flattened bottom seal or a dented panel lets wind-driven snow and cold air into the garage, which matters when the garage shares a wall with heated rooms. Replacing seals and repairing or replacing damaged sections restores the fit and helps the door close fully and squarely."
+      }
+    ],
+    servicesIntro:
+      "Every Minneapolis visit starts with a full-system inspection, so the repair addresses the cause rather than just the symptom. Garage door services available in Minneapolis include:",
+    services: garageServices,
+    localHeading: "Serving Minneapolis Homeowners Through Every Season",
+    localParagraphs: [
+      "Minneapolis housing runs from older detached garages off the alley in Longfellow, Seward and Northeast to larger attached garages in Fulton, Linden Hills and Nokomis. Older alley garages often have ageing hardware and doors that have absorbed decades of freeze-thaw cycles, while bigger modern doors put heavier loads on their springs and openers — either way, regular attention keeps them reliable.",
+      "Our Minneapolis coverage spans 51 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      {
+        question: "Which parts of Minneapolis do you cover for garage door repair?",
+        answer:
+          "We cover 51 Minneapolis ZIP codes, including Downtown, the North Loop, Northeast, Prospect Park, Seward, Longfellow, Powderhorn, Uptown, Linden Hills, Fulton, Nokomis, Hale and Victory. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "My garage door will not open on a freezing morning. Should I keep trying the opener?",
+        answer:
+          "No — repeated attempts can burn out the opener or damage the door if the cause is a broken spring or a door frozen to the slab. Look for a visible gap in the spring above the door and check whether ice is holding the bottom seal, but do not try to lift a heavy door by hand. Book an appointment on this page or call 757-908-4102, and use the Emergency Service option if your car is trapped inside."
+      },
+      couponFaq,
+      bookingFaq("Minneapolis", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "pennsylvania",
+    stateName: "Pennsylvania",
+    stateAbbr: "PA",
+    citySlug: "philadelphia",
+    cityName: "Philadelphia",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Philadelphia, PA",
+    description:
+      "Garage door repair in Philadelphia, PA — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Philadelphia garages come in every shape the city's history could produce: rear garages opening onto narrow alleys behind rowhouses in South Philadelphia and Fishtown, attached garages in the Northeast, and larger doors on the twin and single homes of Roxborough and Chestnut Hill. Many of those doors and their hardware have been in service for decades, through humid summers and freeze-thaw winters.",
+      "Home Fix Solution provides garage door repair across 50 Philadelphia ZIP codes, from Center City and Queen Village out to Manayunk, Mount Airy and Mayfair. Our technicians diagnose the actual failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "Whether your door is stuck shut, scraping its frame, or refusing to respond when you press the remote, you can book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Center City",
+      "Old City",
+      "Society Hill",
+      "Queen Village",
+      "South Philadelphia",
+      "Fishtown",
+      "Northern Liberties",
+      "Fairmount",
+      "Brewerytown",
+      "University City",
+      "West Philadelphia",
+      "Manayunk",
+      "Roxborough",
+      "Chestnut Hill",
+      "Mount Airy",
+      "Germantown",
+      "Mayfair",
+      "Northeast Philadelphia"
+    ],
+    zipSummary: "50 ZIP codes across Philadelphia",
+    problemsHeading: "Garage Door Problems We Repair in Philadelphia",
+    problemsIntro:
+      "Ageing hardware, tight alley access and Pennsylvania's swing between humid heat and freezing nights produce a familiar set of failures in Philadelphia homes:",
+    problems: [
+      {
+        title: "Worn-Out Springs on Older Doors",
+        text: "Springs do the heavy lifting every time your door moves, and on older Philadelphia doors they may have cycled for years past their best. A broken spring leaves the door dead weight or stops it mid-travel. Springs are under high tension, so replacement belongs with a technician who can size and wind them correctly for your door."
+      },
+      {
+        title: "Doors Binding in Tight Openings",
+        text: "Rowhouse and alley garages often have openings that have settled or shifted slightly over the years, so a door that once cleared its frame now rubs, scrapes or hangs up on one side. Correcting track alignment and worn rollers usually restores smooth travel without forcing the opener to drag the door through."
+      },
+      {
+        title: "Rust, Frayed Cables and Noisy Rollers",
+        text: "Humidity and winter road salt accelerate rust on cables, hinges and roller stems. Frayed cables can let one side of the door drop, and flattened or seized rollers make the whole door shudder and grind. Replacing worn hardware early protects the tracks and opener from extra strain."
+      },
+      {
+        title: "Opener and Sensor Faults",
+        text: "An opener that hums without lifting, reverses for no clear reason, or only works from inches away may have a failing motor, logic board, safety sensor or remote issue. A technician can test each part of the system and tell you whether the opener needs repair or the door itself is the problem."
+      },
+      {
+        title: "Bent Panels and Alley Bumps",
+        text: "Tight turns into alley garages make low-speed bumps common, and a dented panel or bent track throws the whole door out of line. Even modest damage can make the door bind or jump its tracks, so it is worth having alignment checked before the opener is damaged too."
+      }
+    ],
+    servicesIntro:
+      "Every Philadelphia visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Philadelphia include:",
+    services: garageServices,
+    localHeading: "Serving Philadelphia Homeowners, Block by Block",
+    localParagraphs: [
+      "No two Philadelphia neighbourhoods ask quite the same thing of a garage door. In Queen Village, Fishtown and South Philadelphia, compact rear garages and older hardware are the norm; in Roxborough, Mount Airy and the Northeast, wider attached garages carry heavier sectional doors. Knowing which setup you have helps a technician arrive ready for the door actually in front of them.",
+      "Our Philadelphia coverage spans 50 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      {
+        question: "Which parts of Philadelphia do you cover for garage door repair?",
+        answer:
+          "We cover 50 Philadelphia ZIP codes, including Center City, Old City, Society Hill, Queen Village, South Philadelphia, Fishtown, Northern Liberties, Fairmount, University City, Manayunk, Roxborough, Chestnut Hill, Mount Airy, Germantown, Mayfair and Northeast Philadelphia. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "My garage opens onto a narrow alley and the door is old. Can it still be repaired?",
+        answer:
+          "In many cases, yes. Springs, cables, rollers, tracks and openers on older doors can often be repaired or replaced individually, and a technician will inspect the whole system before recommending anything. If a panel or section is beyond sensible repair, they will explain the options so you can decide. Book online or call 757-908-4102 to arrange a visit."
+      },
+      couponFaq,
+      bookingFaq("Philadelphia", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "austin",
+    cityName: "Austin",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Austin, TX",
+    description:
+      "Garage door repair in Austin, TX — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Austin heat is the quiet enemy of the garage door. Long stretches of intense sun bake the door's outer skin, dry out seals and lubricant, and turn the garage itself into the hottest room of the house — right where the opener motor and its circuit board live. Add a fast-growing city where many doors cycle several times a day, and wear builds up quickly.",
+      "Home Fix Solution provides garage door repair across 47 Austin ZIP codes, from Zilker and Travis Heights out to Circle C Ranch, Avery Ranch and Northwest Hills. Our technicians identify the real failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "If your door is stuck, sagging, grinding through every cycle or ignoring the remote, book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Austin",
+      "Zilker",
+      "Barton Hills",
+      "Travis Heights",
+      "South Congress",
+      "Hyde Park",
+      "Mueller",
+      "Cherrywood",
+      "East Austin",
+      "Allandale",
+      "Crestview",
+      "Tarrytown",
+      "Northwest Hills",
+      "Great Hills",
+      "Circle C Ranch",
+      "Avery Ranch",
+      "Onion Creek",
+      "Davenport Ranch"
+    ],
+    zipSummary: "47 ZIP codes across Austin",
+    problemsHeading: "Garage Door Problems We Repair in Austin",
+    problemsIntro:
+      "Heat, sun exposure and heavy daily use shape the failures our technicians are called to diagnose most often in Austin homes:",
+    problems: [
+      {
+        title: "Springs Fatigued by Heat and Use",
+        text: "Torsion and extension springs lift most of your door's weight, and years of hot summers plus several cycles a day wear them toward failure. A snapped spring makes the door feel impossibly heavy or stops it moving altogether — and because springs are under high tension, replacing them is a professional job, not a DIY one."
+      },
+      {
+        title: "Openers Overheating or Giving Up",
+        text: "An opener mounted in a sun-baked garage works in punishing conditions, and storm-season power surges add to the strain on motors and logic boards. If your opener hums but will not lift, reverses unexpectedly, or no longer answers the remote, a technician can separate an opener fault from a door that has become too heavy or stiff for it."
+      },
+      {
+        title: "Dried Seals and Sun-Warped Panels",
+        text: "Relentless sun dries and cracks bottom seals and weatherstripping, letting dust, pests and hot air into the garage, and can fade or warp panel finishes on west-facing doors. Fresh seals and panel repair or replacement restore the fit and help the door close fully."
+      },
+      {
+        title: "Worn Rollers, Cables and Tracks",
+        text: "Heat thins and dries lubricant, so rollers and hinges run rougher and wear faster, while cables fray strand by strand. The result is a door that is noisy, jerky or crooked — and extra load on the opener. Replacing worn rollers and cables keeps the door travelling evenly in its tracks."
+      },
+      {
+        title: "Doors Off Track or Stuck Open",
+        text: "A door that has jumped its tracks, is stuck open, or will not close fully is both a security problem and a safety problem, especially with summer storms rolling through. Our emergency repair service covers stuck and off-track doors, broken springs and other failures that cannot wait."
+      }
+    ],
+    servicesIntro:
+      "Every Austin visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Austin include:",
+    services: garageServices,
+    localHeading: "Serving Austin Homeowners in a Growing City",
+    localParagraphs: [
+      "Austin's housing spans older central neighbourhoods like Hyde Park, Travis Heights and Allandale — where original doors and hardware may be decades old — and newer master-planned communities such as Mueller, Circle C Ranch and Avery Ranch, where large two- and three-car garages are standard. Both ends of that range keep technicians busy, just for different reasons.",
+      "Our Austin coverage spans 47 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      {
+        question: "Which parts of Austin do you cover for garage door repair?",
+        answer:
+          "We cover 47 Austin ZIP codes, including Downtown, Zilker, Barton Hills, Travis Heights, South Congress, Hyde Park, Mueller, Cherrywood, East Austin, Allandale, Crestview, Tarrytown, Northwest Hills, Great Hills, Circle C Ranch, Avery Ranch and Onion Creek. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "My opener stopped working during a heat wave. Does it need replacing?",
+        answer:
+          "Not necessarily. Heat and power surges can damage an opener's motor or logic board, but a door with a broken spring or worn rollers can also overwhelm a healthy opener. A technician will test the door's balance and the opener separately, then explain whether repair or replacement makes sense. Book online or call 757-908-4102 to arrange a visit."
+      },
+      couponFaq,
+      bookingFaq("Austin", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "ohio",
+    stateName: "Ohio",
+    stateAbbr: "OH",
+    citySlug: "cleveland",
+    cityName: "Cleveland",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Cleveland, OH",
+    description:
+      "Garage door repair in Cleveland, OH — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Cleveland garage doors work against Lake Erie weather for much of the year: lake-effect snow piling against the bottom panel, wind driving moisture into every seam, and repeated freeze-thaw cycles that swell, shrink and rust the hardware. A door that seals poorly or runs rough in autumn rarely improves once the snow bands start rolling in.",
+      "Home Fix Solution provides garage door repair across 45 Cleveland ZIP codes, from Ohio City and Tremont out to West Park, Collinwood and Old Brooklyn. Our technicians diagnose the actual failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "Whether your door is stuck shut after a storm, hanging crooked, or leaving a cold gap along the floor, you can book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Cleveland",
+      "Ohio City",
+      "Tremont",
+      "Detroit-Shoreway",
+      "Edgewater",
+      "West Park",
+      "Kamm's Corners",
+      "Old Brooklyn",
+      "Brooklyn Centre",
+      "Clark-Fulton",
+      "Slavic Village",
+      "University Circle",
+      "Little Italy",
+      "Glenville",
+      "Collinwood",
+      "Jefferson",
+      "Puritas-Longmead",
+      "Stockyards"
+    ],
+    zipSummary: "45 ZIP codes across Cleveland",
+    problemsHeading: "Garage Door Problems We Repair in Cleveland",
+    problemsIntro:
+      "Lake-effect winters and older housing stock combine to produce the failures our technicians see most often in Cleveland homes:",
+    problems: [
+      {
+        title: "Broken Springs in Freezing Weather",
+        text: "Springs carry most of your door's weight, and cold, fatigued steel is prone to snapping just when you need the car out. A broken spring leaves the door too heavy to lift safely or stops it altogether. Because springs are wound under high tension, replacement is work for a technician with the right tools."
+      },
+      {
+        title: "Rust and Corrosion from Salt and Moisture",
+        text: "Road salt tracked into the garage and moisture blowing in off the lake attack cables, hinges, roller stems and the bottom panel. Frayed, rusted cables can let one side of the door drop, and a corroded bottom section weakens the door where it meets the floor. Catching corrosion early is far simpler than replacing failed parts."
+      },
+      {
+        title: "Doors Frozen Down or Snowed In",
+        text: "Meltwater refreezing under the bottom seal, or wet snow packed against the door and then frozen, can hold a door fast. Forcing it with the opener risks tearing the seal or straining the motor. A technician can free the door safely and check the seal and threshold so it closes cleanly next time."
+      },
+      {
+        title: "Opener Strain and Sensor Trouble",
+        text: "A stiff, icy or out-of-balance door makes the opener work far harder than it should, and cold exposes weak motors and ageing circuit boards. If the opener reverses partway, grinds, or ignores the remote, testing the door and opener separately shows where the fault really lies."
+      },
+      {
+        title: "Worn Seals and Wind-Driven Gaps",
+        text: "Flattened bottom seals and tired weatherstripping let lake wind, snow and cold air under and around the door — a real problem when the garage shares a wall with heated rooms or holds pipes and stored items. New seals and panel repairs restore a snug, even close."
+      }
+    ],
+    servicesIntro:
+      "Every Cleveland visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Cleveland include:",
+    services: garageServices,
+    localHeading: "Serving Cleveland Homeowners on Both Sides of the River",
+    localParagraphs: [
+      "Cleveland's neighbourhoods hold a wide mix of garages: older detached garages behind homes in Tremont, Ohio City and Slavic Village, and attached garages across West Park, Old Brooklyn and Collinwood. Older doors often carry original hardware that has survived decades of lake weather, while larger attached doors place heavier demands on springs and openers.",
+      "Our Cleveland coverage spans 45 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      {
+        question: "Which parts of Cleveland do you cover for garage door repair?",
+        answer:
+          "We cover 45 Cleveland ZIP codes, including Downtown, Ohio City, Tremont, Detroit-Shoreway, Edgewater, West Park, Kamm's Corners, Old Brooklyn, Clark-Fulton, Slavic Village, University Circle, Little Italy, Glenville and Collinwood. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back."
+      },
+      {
+        question: "Snow and ice have frozen my garage door shut. What should I do?",
+        answer:
+          "Avoid repeatedly running the opener against a frozen door, as that can damage the seal, panels or motor, and do not try to force a heavy door up by hand in case a spring or cable has failed. Clear loose snow from the base if you can do so safely, then book an appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option if your car is trapped inside."
+      },
+      couponFaq,
+      bookingFaq("Cleveland", "Garage Door Repair")
     ]
   }
 ];

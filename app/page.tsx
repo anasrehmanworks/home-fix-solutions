@@ -250,6 +250,23 @@ export default function HomePage() {
               Home Fix Solution proudly serves customers across 30+ states. For the cities where our verified coverage runs deepest, we publish dedicated city pages with local coverage details, FAQs and booking — including Houston, Dallas, Miami, San Antonio, Los Angeles, Phoenix and Chicago.
             </p>
             <Link href="/areas-we-serve" className="btn-outline mt-6">View All States</Link>
+            <p className="mt-8 text-sm font-black uppercase tracking-wide text-brand-sky">Popular City Services</p>
+            <ul className="mt-3 grid gap-2 text-[15px] font-bold">
+              {[
+                { href: "/areas-we-serve/charlotte/garage-door-repair", label: "Garage Door Repair in Charlotte, NC" },
+                { href: "/areas-we-serve/texas/houston/garage-door-repair", label: "Garage Door Repair in Houston, TX" },
+                { href: "/areas-we-serve/texas/dallas/garage-door-repair", label: "Garage Door Repair in Dallas, TX" },
+                { href: "/areas-we-serve/florida/miami/garage-door-repair", label: "Garage Door Repair in Miami, FL" },
+                { href: "/areas-we-serve/arizona/phoenix/garage-door-repair", label: "Garage Door Repair in Phoenix, AZ" },
+                { href: "/areas-we-serve/illinois/chicago/garage-door-repair", label: "Garage Door Repair in Chicago, IL" }
+              ].map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="text-slate-200 underline decoration-brand-blue/60 underline-offset-4 transition hover:text-brand-ice">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
           <div className="grid grid-cols-2 content-start gap-2 text-sm font-bold text-slate-200 md:grid-cols-3">
             {statesServed.slice(0, 12).map((state) => <span key={state} className="rounded-lg border border-white/10 bg-smoke px-3 py-2.5">{state}</span>)}
