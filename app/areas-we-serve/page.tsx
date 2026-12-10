@@ -2,12 +2,13 @@ import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { cityPagePath, cityPages } from "@/lib/cities";
+import { statePagePath, statePages } from "@/lib/states";
 import { createMetadata, site, statesServed } from "@/lib/site";
 
 export const metadata = createMetadata({
-  title: "Areas We Serve",
+  title: "Areas We Serve — Garage Door, Air Duct & Home Services by City",
   description:
-    "Home Fix Solution proudly serves garage door, air duct cleaning, chimney cleaning, plumbing, electrician, locksmith, roofing, and HVAC customers across 30+ states.",
+    "Garage door repair, air duct cleaning, chimney cleaning and home services by city and state — dedicated local pages for Houston, Dallas, Miami, Charlotte and more. Call 757-908-4102.",
   path: "/areas-we-serve"
 });
 
@@ -30,14 +31,28 @@ export default function AreasWeServePage() {
         <div className="section-shell">
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {statesServed.map((state) =>
-              state === "North Carolina" ? (
+              statePages.some((sp) => sp.stateName === state) ? (
+                <Link
+                  key={state}
+                  href={statePagePath(
+                    statePages.find((sp) => sp.stateName === state)!
+                  )}
+                  className="flex items-center gap-3 rounded-xl border border-brand-blue/40 bg-smoke p-4 font-bold transition hover:-translate-y-0.5 hover:border-brand-blue hover:shadow-crisp"
+                >
+                  <MapPin className="text-brand-blue" size={20} />
+                  <span>Home Services in {state}</span>
+                  <span className="ml-auto rounded-full bg-brand-blue px-2.5 py-1 text-[11px] font-black uppercase tracking-wide text-white">
+                    State page
+                  </span>
+                </Link>
+              ) : state === "North Carolina" ? (
                 <Link
                   key={state}
                   href="/areas-we-serve/charlotte/garage-door-repair"
                   className="flex items-center gap-3 rounded-xl border border-brand-blue/40 bg-smoke p-4 font-bold transition hover:-translate-y-0.5 hover:border-brand-blue hover:shadow-crisp"
                 >
                   <MapPin className="text-brand-blue" size={20} />
-                  <span>{state}</span>
+                  <span>Garage Door Repair in Charlotte, NC</span>
                   <span className="ml-auto rounded-full bg-brand-blue px-2.5 py-1 text-[11px] font-black uppercase tracking-wide text-white">
                     Charlotte page
                   </span>
@@ -116,7 +131,7 @@ export default function AreasWeServePage() {
               href="/areas-we-serve/charlotte/garage-door-repair"
               className="btn-primary mt-6 inline-flex"
             >
-              View Charlotte Garage Door Repair
+              Garage Door Repair in Charlotte, NC
             </Link>
           </div>
         </div>
