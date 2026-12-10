@@ -1446,6 +1446,734 @@ export const cityPages: CityPageData[] = [
       },
       bookingFaq("Dallas", "Dryer Vent Cleaning")
     ]
+  },
+  {
+    stateSlug: "new-york",
+    stateName: "New York",
+    stateAbbr: "NY",
+    citySlug: "brooklyn",
+    cityName: "Brooklyn",
+    serviceSlug: "chimney-cleaning",
+    serviceTitle: "Chimney Cleaning",
+    category: "Chimney Cleaning",
+    title: "Chimney Cleaning in Brooklyn, NY",
+    description:
+      "Chimney cleaning in Brooklyn, NY — sweeping, soot and creosote removal and fireplace care for brownstones and family homes. Call 757-908-4102.",
+    heroImage: chimneyImage,
+    intro: [
+      "Brooklyn is a borough of working fireplaces. Brownstones in Park Slope and Brooklyn Heights, brick rowhouses in Bay Ridge and Bensonhurst, and family homes across Flatbush and Midwood all carry chimneys that were built to be used — and in a New York winter, they are. But a chimney that burns regularly collects soot and creosote in the flue with every fire, and many Brooklyn flues have no recent service history at all.",
+      "Home Fix Solution provides chimney cleaning across 44 Brooklyn ZIP codes, from Brooklyn Heights and Park Slope through Bay Ridge and Bensonhurst to Flatbush, Sheepshead Bay and Canarsie — verified coverage from our chimney and duct network. A visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and finishes with clear notes on the condition of your chimney.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept — for many Brooklyn homes the honest answer is 'never, or not that we know of', and that is a perfectly good reason to book."
+    ],
+    areas: [
+      "Brooklyn Heights & Downtown Brooklyn",
+      "Park Slope",
+      "Williamsburg",
+      "Greenpoint",
+      "Carroll Gardens & Red Hook",
+      "Fort Greene & Clinton Hill",
+      "Prospect Heights & Crown Heights",
+      "Bedford-Stuyvesant",
+      "Bushwick",
+      "Bay Ridge",
+      "Dyker Heights",
+      "Bensonhurst",
+      "Borough Park",
+      "Sunset Park",
+      "Windsor Terrace & Kensington",
+      "Flatbush & Prospect Lefferts Gardens",
+      "Midwood",
+      "Sheepshead Bay",
+      "Gravesend & Bath Beach",
+      "Coney Island & Brighton Beach",
+      "Canarsie",
+      "East New York"
+    ],
+    zipSummary: "44 ZIP codes across Brooklyn",
+    problemsHeading: "Chimney Problems We Handle in Brooklyn",
+    problemsIntro:
+      "Brownstones, brick rowhouses and older family homes give Brooklyn its own chimney profile. These are the issues our technicians are called about most in Brooklyn homes:",
+    problems: [
+      {
+        title: "Creosote Buildup in Older Flues",
+        text: "Homes that burn wood regularly deposit soot and creosote in the flue with every fire, and Brooklyn's older flues — some serving fireplaces for a century — may carry years of it. Sweeping removes that buildup so the fireplace draws properly, and it is the essential first step for any chimney whose service history is unknown."
+      },
+      {
+        title: "Ageing Fireboxes & Mortar",
+        text: "The firebox takes the direct heat of every fire, and in Brooklyn's brownstones and rowhouses the mortar joints and firebrick have weathered decades of heating seasons. Firebox care is part of the service, and the technician's notes flag cracked joints or worn panels that need repair attention."
+      },
+      {
+        title: "Smoky Rooms & Poor Draft",
+        text: "Smoke spilling into the room, fires that struggle to light, or a fireplace that smokes until the flue warms up all point to buildup, a partial blockage or a draft problem. Tall neighbouring buildings and shared party walls can complicate the draw, so a cleaning visit includes draft observations to look at the cause rather than guess at it."
+      },
+      {
+        title: "Blockages, Nests & Debris",
+        text: "Chimneys without a sound cap collect leaves, twigs and animal nests — a common find in Brooklyn, where street trees and rooftop pigeons are part of the neighbourhood. A blocked flue announces itself through smoke problems and off-season odours, and it is cleared as part of a proper sweep."
+      },
+      {
+        title: "Moisture, Caps & Crowns",
+        text: "Northeast winters and freeze-thaw cycles work on crowns and mortar, and rain enters through cracked crowns and missing caps, staining fireboxes, rusting dampers and damaging mortar over time. Cap checks and moisture observations are part of the visit, so water entry is caught while it is still a small fix."
+      }
+    ],
+    servicesIntro:
+      "A Brooklyn chimney cleaning appointment follows the same scope as our main chimney cleaning service:",
+    services: chimneyServices,
+    localHeading: "Brooklyn: the Homeowner-Aligned New York Entry Point",
+    localParagraphs: [
+      "New York City's five boroughs are dominated by apartments, co-ops and rentals, which is why Brooklyn — with its brownstones, rowhouses and single-family homes — is the borough where chimney cleaning is genuinely a homeowner service. Fireplaces here are not decorative: in Park Slope, Brooklyn Heights, Bay Ridge and Bensonhurst, a working fireplace is part of how the home heats through winter.",
+      "Our Brooklyn coverage spans 44 ZIP codes, the deepest single-borough footprint in our chimney and duct network, and it is the same coverage we publish for Brooklyn garage door repair. When you book, we ask for your ZIP and address first, and confirm coverage for your home when we call you back."
+    ],
+    reviewService: "Chimney Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Brooklyn do you cover for chimney cleaning?",
+        answer:
+          "We cover 44 Brooklyn ZIP codes, including Brooklyn Heights and Downtown Brooklyn, Park Slope, Williamsburg, Greenpoint, Carroll Gardens, Fort Greene, Crown Heights, Bedford-Stuyvesant, Bay Ridge, Bensonhurst, Borough Park, Sunset Park, Flatbush, Midwood, Sheepshead Bay, Gravesend, Coney Island, Canarsie and East New York. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "My Brooklyn brownstone has a fireplace that has not been swept in years. Where do we start?",
+        answer:
+          "With a cleaning and a proper look at the system. The visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and you receive clear notes on the chimney's condition — including anything, such as worn firebox mortar or a missing cap, that deserves repair attention before regular fires."
+      },
+      chimneyCouponFaq("Brooklyn"),
+      bookingFaq("Brooklyn", "Chimney Cleaning")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "orlando",
+    cityName: "Orlando",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Orlando, FL",
+    description:
+      "Garage door repair in Orlando, FL — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "In most Orlando homes the garage door works harder than any other part of the house — it opens and closes several times a day, in Central Florida heat and humidity that quietly wear on every spring, cable and circuit board in the system. Afternoon storms add their own strain: wind-blown rain, power surges and debris that find the weakest point in the door.",
+      "Home Fix Solution provides garage door repair across 32 Orlando ZIP codes, from Downtown and College Park out through Dr. Phillips and MetroWest to Lake Nona and Avalon Park. Our technicians diagnose the actual failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "Whether your door is stuck shut, hanging crooked, grinding through every cycle or simply refusing to respond to the opener, you can book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Orlando",
+      "Lake Eola & Thornton Park",
+      "College Park",
+      "Ivanhoe Village",
+      "Delaney Park",
+      "Conway & Belle Isle",
+      "Azalea Park",
+      "Pine Hills",
+      "Rosemont",
+      "Lockhart",
+      "MetroWest",
+      "Dr. Phillips & International Drive",
+      "Millenia",
+      "Holden Heights",
+      "East Orlando & Union Park",
+      "Waterford Lakes",
+      "Avalon Park",
+      "Lake Nona",
+      "Southchase",
+      "Hunters Creek",
+      "Southwest Orlando"
+    ],
+    zipSummary: "32 ZIP codes across Orlando",
+    problemsHeading: "Garage Door Problems We Repair in Orlando",
+    problemsIntro:
+      "Most Orlando garage door failures trace back to a handful of hard-working parts. These are the problems our technicians are called to diagnose most often in Orlando homes:",
+    problems: [
+      {
+        title: "Broken Springs",
+        text: "Torsion and extension springs lift most of your door's weight, and Central Florida's heat cycles plus daily use wear them out. A snapped spring makes the door feel impossibly heavy or stops it moving at all — and because springs are under high tension, replacing them is a professional job, not a DIY one."
+      },
+      {
+        title: "Opener Failures",
+        text: "Afternoon thunderstorms and hurricane-season power surges strain opener motors, logic boards and safety sensors. If your opener hums but will not lift, reverses for no reason, or ignores the remote, a technician can pinpoint whether the fault is electrical, mechanical or in the door itself."
+      },
+      {
+        title: "Frayed Cables & Worn Rollers",
+        text: "Cables work with the springs to lift the door evenly; rollers guide it along the tracks. Florida humidity accelerates rust and wear on both. Frayed cables or flattened rollers make doors crooked, noisy and jerky — and they overload the parts around them."
+      },
+      {
+        title: "Bent Tracks & Damaged Panels",
+        text: "A bumped track, a backed-into panel or wind-blown debris during storm season can bend sections out of alignment. Even a small bend makes the door bind, shake or jump its tracks, so alignment problems are best corrected before they damage the opener."
+      },
+      {
+        title: "Doors Off Track or Stuck",
+        text: "A door that has come off its tracks, is stuck open, or will not close fully is both a security problem and a safety problem. Our emergency repair service covers stuck and off-track doors, broken springs and other failures that cannot wait."
+      }
+    ],
+    servicesIntro:
+      "Every Orlando visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Orlando include:",
+    services: garageServices,
+    localHeading: "Orlando's New-Build Suburbs Are Garage Country",
+    localParagraphs: [
+      "Orlando's growth is written in garages: two- and three-car garages front most of the single-family homes in Lake Nona, Avalon Park, Hunters Creek and Dr. Phillips, and those big sectional doors cycle many times a day in heat and humidity that never really lets up. That is exactly the use pattern that wears springs, cables and openers fastest.",
+      "Our Orlando coverage spans 32 ZIP codes across the city, and it is the same coverage we publish for Orlando air duct cleaning. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      {
+        question: "Which parts of Orlando do you cover for garage door repair?",
+        answer:
+          "We cover 32 Orlando ZIP codes, including Downtown, Lake Eola, College Park, Ivanhoe Village, Delaney Park, Conway, Azalea Park, Pine Hills, MetroWest, Dr. Phillips, Millenia, East Orlando, Waterford Lakes, Avalon Park, Lake Nona, Southchase and Hunters Creek. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "My garage door will not open and my car is inside. What should I do?",
+        answer:
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+      },
+      couponFaq,
+      bookingFaq("Orlando", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "orlando",
+    cityName: "Orlando",
+    serviceSlug: "air-duct-cleaning",
+    serviceTitle: "Air Duct Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Air Duct Cleaning in Orlando, FL",
+    description:
+      "Air duct cleaning in Orlando, FL — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: ductImage,
+    intro: [
+      "In Orlando, your air conditioner — and the ductwork that carries its air — runs for most of the year. Every hour it runs, the system pulls household dust, pollen tracked in from outside, pet dander and renovation debris through returns and along duct walls. Over the years that buildup collects where you cannot see it: inside supply runs, return ducts and behind registers.",
+      "Home Fix Solution provides air duct cleaning across the same 32 Orlando ZIP codes we cover for garage door repair, from Downtown and College Park to Dr. Phillips and MetroWest, Lake Nona and Avalon Park. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system — so you know exactly what was cleaned and what condition it is in.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair in Orlando as well, you can request both services and we will coordinate them when we call to confirm."
+    ],
+    areas: [
+      "Downtown Orlando",
+      "Lake Eola & Thornton Park",
+      "College Park",
+      "Ivanhoe Village",
+      "Delaney Park",
+      "Conway & Belle Isle",
+      "Azalea Park",
+      "Pine Hills",
+      "Rosemont",
+      "Lockhart",
+      "MetroWest",
+      "Dr. Phillips & International Drive",
+      "Millenia",
+      "Holden Heights",
+      "East Orlando & Union Park",
+      "Waterford Lakes",
+      "Avalon Park",
+      "Lake Nona",
+      "Southchase",
+      "Hunters Creek",
+      "Southwest Orlando"
+    ],
+    zipSummary: "32 ZIP codes across Orlando",
+    problemsHeading: "Signs Your Orlando Home's Ducts Need Cleaning",
+    problemsIntro:
+      "Duct buildup announces itself in everyday ways. Orlando homeowners usually call us after noticing one or more of these:",
+    problems: [
+      {
+        title: "Dust That Comes Straight Back",
+        text: "If surfaces dust over again within days of cleaning, or you see dust puff from a register when the system starts, the ductwork itself is likely holding a reservoir of dust that housekeeping cannot reach."
+      },
+      {
+        title: "Weak or Uneven Airflow",
+        text: "Rooms that never quite cool down while others freeze can point to buildup restricting supply runs or returns. A cleaning visit includes a system review, so airflow problems are looked at as part of the appointment rather than guessed at."
+      },
+      {
+        title: "Musty Odours When the AC Runs",
+        text: "Orlando humidity is relentless, and ducts running through hot attics sweat and collect damp dust. A stale, musty smell that appears when the air conditioning kicks on is a common reason Orlando homeowners schedule a cleaning."
+      },
+      {
+        title: "Visible Buildup at Registers",
+        text: "Dark, fuzzy buildup around vent covers and return grilles is the visible edge of what is inside the ducts. If the registers look dirty, the runs behind them almost certainly are too."
+      },
+      {
+        title: "After Renovations or Moving In",
+        text: "Remodelling dust, drywall sanding and years of a previous owner's living all end up in ductwork. A cleaning after renovation work — or when you move into a home whose ducts have no known history — resets the system to a known-clean starting point."
+      }
+    ],
+    servicesIntro:
+      "An Orlando air duct cleaning appointment follows the same scope as our main air duct cleaning service:",
+    services: ductServices,
+    localHeading: "Year-Round AC Means Year-Round Ductwork",
+    localParagraphs: [
+      "Few American cities ask as much of their ductwork as Orlando. A cooling season that stretches across most of the calendar means the system moves air — and everything floating in it — through the ducts far more hours per year than in cooler climates, and the humidity means that dust often arrives damp. Buildup simply accumulates faster here.",
+      "Our Orlando duct coverage spans 32 ZIP codes, the same coverage we publish for Orlando garage door repair, and it pairs with the same-visit dryer vent option. When you book, we ask for your ZIP and address first, and confirm coverage for your home when we call you back."
+    ],
+    reviewService: "Air Duct Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Orlando do you cover for air duct cleaning?",
+        answer:
+          "We cover 32 Orlando ZIP codes, including Downtown, Lake Eola, College Park, Ivanhoe Village, Delaney Park, Conway, Azalea Park, Pine Hills, MetroWest, Dr. Phillips, Millenia, East Orlando, Waterford Lakes, Avalon Park, Lake Nona, Southchase and Hunters Creek. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "What does an air duct cleaning appointment include?",
+        answer:
+          "The service covers your supply vents, return ducts and register cleaning, and finishes with a review of the system. When you book, the form asks how many units your home has and what is happening with your ductwork, so the technician arrives knowing your setup. Vent sanitizing and dryer vent cleaning can also be requested."
+      },
+      ductCouponFaq("Orlando"),
+      bookingFaq("Orlando", "Air Duct Cleaning")
+    ]
+  },
+  {
+    stateSlug: "nevada",
+    stateName: "Nevada",
+    stateAbbr: "NV",
+    citySlug: "las-vegas",
+    cityName: "Las Vegas",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Las Vegas, NV",
+    description:
+      "Garage door repair in Las Vegas, NV — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "A Las Vegas garage door lives in extremes. Summer heat bakes the metal, dries out lubricants and strains opener motors and logic boards; winter nights drop fast enough to stiffen springs and grease; and monsoon-season wind and dust find every gap in the seal. A door that cycles several times a day through that range wears its springs, cables and rollers faster than the same door would in a mild climate.",
+      "Home Fix Solution provides garage door repair across 48 Las Vegas ZIP codes, from Downtown and Paradise through Spring Valley and Summerlin to Centennial Hills and the northwest valley. Our technicians diagnose the actual failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "Whether your door is stuck shut, hanging crooked, grinding through every cycle or simply refusing to respond to the opener, you can book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Las Vegas",
+      "The Strip & Paradise",
+      "East Las Vegas",
+      "West Las Vegas",
+      "Spring Valley",
+      "Summerlin",
+      "Southwest Las Vegas",
+      "Southeast Las Vegas",
+      "Northwest Las Vegas",
+      "Centennial Hills",
+      "Skye Canyon",
+      "Southern Highlands",
+      "South Las Vegas",
+      "Mountains Edge",
+      "Paradise",
+      "The Lakes",
+      "Desert Shores",
+      "Sunrise Manor area"
+    ],
+    zipSummary: "48 ZIP codes across Las Vegas",
+    problemsHeading: "Garage Door Problems We Repair in Las Vegas",
+    problemsIntro:
+      "Most Las Vegas garage door failures trace back to a handful of hard-working parts. These are the problems our technicians are called to diagnose most often in Las Vegas homes:",
+    problems: [
+      {
+        title: "Broken Springs",
+        text: "Torsion and extension springs lift most of your door's weight, and desert heat cycles plus daily use wear them out. A snapped spring makes the door feel impossibly heavy or stops it moving at all — and because springs are under high tension, replacing them is a professional job, not a DIY one."
+      },
+      {
+        title: "Opener Failures",
+        text: "Extreme summer heat and monsoon-season power surges strain opener motors, logic boards and safety sensors. If your opener hums but will not lift, reverses for no reason, or ignores the remote, a technician can pinpoint whether the fault is electrical, mechanical or in the door itself."
+      },
+      {
+        title: "Frayed Cables & Worn Rollers",
+        text: "Cables work with the springs to lift the door evenly; rollers guide it along the tracks. Desert dust and dry heat wear on both, and dried-out lubrication makes the wear worse. Frayed cables or flattened rollers make doors crooked, noisy and jerky — and they overload the parts around them."
+      },
+      {
+        title: "Bent Tracks & Damaged Panels",
+        text: "A bumped track, a backed-into panel or wind-blown debris during monsoon season can bend sections out of alignment. Even a small bend makes the door bind, shake or jump its tracks, so alignment problems are best corrected before they damage the opener."
+      },
+      {
+        title: "Doors Off Track or Stuck",
+        text: "A door that has come off its tracks, is stuck open, or will not close fully is both a security problem and a safety problem — and in Las Vegas heat, a stuck-open garage quickly becomes an unusable room. Our emergency repair service covers stuck and off-track doors, broken springs and other failures that cannot wait."
+      }
+    ],
+    servicesIntro:
+      "Every Las Vegas visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Las Vegas include:",
+    services: garageServices,
+    localHeading: "Desert Heat Is the Local Failure Pattern",
+    localParagraphs: [
+      "Las Vegas is one of the hottest major metros in our network, and heat is the honest local angle for garage doors here: metal expands and contracts through a huge daily range, lubricants dry out, opener electronics bake in garages that can top 120 degrees, and dust gets into everything. Springs and openers fail here for heat reasons as often as for age.",
+      "Our Las Vegas coverage spans 48 ZIP codes across the valley — the deepest garage footprint in Nevada — from Downtown and the Strip through Summerlin and Spring Valley to Centennial Hills. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Spring Replacement",
+    faqs: [
+      {
+        question: "Which parts of Las Vegas do you cover for garage door repair?",
+        answer:
+          "We cover 48 Las Vegas ZIP codes, including Downtown, the Strip and Paradise, East and West Las Vegas, Spring Valley, Summerlin, Southwest and Southeast Las Vegas, Northwest Las Vegas, Centennial Hills, Skye Canyon, Southern Highlands and South Las Vegas. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "My garage door will not open and my car is inside. What should I do?",
+        answer:
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+      },
+      couponFaq,
+      bookingFaq("Las Vegas", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "ohio",
+    stateName: "Ohio",
+    stateAbbr: "OH",
+    citySlug: "cincinnati",
+    cityName: "Cincinnati",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Cincinnati, OH",
+    description:
+      "Garage door repair in Cincinnati, OH — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Cincinnati's garage doors work through real winters. Freeze-thaw cycles stiffen springs and grease, cold snaps snap weakened springs outright, and Ohio River valley humidity rusts cables, rollers and hardware in between. A door that cycles several times a day through that range — and through the city's many older homes with original or ageing doors — wears its springs, cables and openers faster than the same door would in a mild climate.",
+      "Home Fix Solution provides garage door repair across 48 Cincinnati ZIP codes, from Downtown and Over-the-Rhine through Hyde Park and Clifton to Westwood, Anderson Township and Colerain Township. Our technicians diagnose the actual failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "Whether your door is stuck shut, hanging crooked, grinding through every cycle or simply refusing to respond to the opener, you can book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Cincinnati",
+      "Over-the-Rhine",
+      "Hyde Park",
+      "Oakley",
+      "Mount Lookout",
+      "Clifton",
+      "Northside",
+      "Westwood",
+      "Price Hill",
+      "Walnut Hills",
+      "Avondale",
+      "Evanston",
+      "Mount Auburn & Corryville",
+      "Madisonville",
+      "Kennedy Heights",
+      "Pleasant Ridge",
+      "Mount Washington",
+      "Anderson Township",
+      "Sayler Park",
+      "Delhi Township",
+      "Monfort Heights",
+      "Colerain Township",
+      "Forest Park area"
+    ],
+    zipSummary: "48 ZIP codes across Cincinnati",
+    problemsHeading: "Garage Door Problems We Repair in Cincinnati",
+    problemsIntro:
+      "Most Cincinnati garage door failures trace back to a handful of hard-working parts. These are the problems our technicians are called to diagnose most often in Cincinnati homes:",
+    problems: [
+      {
+        title: "Broken Springs",
+        text: "Torsion and extension springs lift most of your door's weight, and Cincinnati's cold snaps are the classic spring-killer: a spring weakened by years of use often snaps on the first hard freeze of the season. A snapped spring makes the door feel impossibly heavy or stops it moving at all — and because springs are under high tension, replacing them is a professional job, not a DIY one."
+      },
+      {
+        title: "Opener Failures",
+        text: "Cold weather stiffens grease and strains opener motors, while winter power fluctuations test logic boards and safety sensors. If your opener hums but will not lift, reverses for no reason, or ignores the remote, a technician can pinpoint whether the fault is electrical, mechanical or in the door itself."
+      },
+      {
+        title: "Frayed Cables & Worn Rollers",
+        text: "Cables work with the springs to lift the door evenly; rollers guide it along the tracks. Ohio River valley humidity accelerates rust and wear on both. Frayed cables or flattened rollers make doors crooked, noisy and jerky — and they overload the parts around them."
+      },
+      {
+        title: "Bent Tracks & Damaged Panels",
+        text: "A bumped track, a backed-into panel or ice and debris in winter can bend sections out of alignment. Even a small bend makes the door bind, shake or jump its tracks, so alignment problems are best corrected before they damage the opener."
+      },
+      {
+        title: "Doors Off Track or Stuck",
+        text: "A door that has come off its tracks, is stuck open, or will not close fully is both a security problem and a safety problem — and in a Cincinnati winter, a stuck-open garage lets the cold straight into the house. Our emergency repair service covers stuck and off-track doors, broken springs and other failures that cannot wait."
+      }
+    ],
+    servicesIntro:
+      "Every Cincinnati visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Cincinnati include:",
+    services: garageServices,
+    localHeading: "Built for Cincinnati Winters — Live Before the February Snap",
+    localParagraphs: [
+      "The near-me garage door term spikes in February on cold-snap spring failures, and Cincinnati is one of the coldest major metros in our shortlist — so this page is built to be live before that spike. Older housing stock across Hyde Park, Clifton, Northside and Price Hill means many doors are ageing systems, not new ones, and winter is when their weakest part gives out.",
+      "Our Cincinnati coverage spans 48 ZIP codes across the city and its townships, the deepest garage footprint in Ohio in our network. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Emergency Garage Door Repair",
+    faqs: [
+      {
+        question: "Which parts of Cincinnati do you cover for garage door repair?",
+        answer:
+          "We cover 48 Cincinnati ZIP codes, including Downtown, Over-the-Rhine, Hyde Park, Oakley, Clifton, Northside, Westwood, Price Hill, Walnut Hills, Avondale, Madisonville, Pleasant Ridge, Mount Washington, Anderson Township, Sayler Park, Delhi Township, Monfort Heights and Colerain Township. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "My garage door will not open and my car is inside. What should I do?",
+        answer:
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+      },
+      couponFaq,
+      bookingFaq("Cincinnati", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "tampa",
+    cityName: "Tampa",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Tampa, FL",
+    description:
+      "Garage door repair in Tampa, FL — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "In most Tampa homes the garage door works harder than any other part of the house — it opens and closes several times a day, in Gulf Coast heat and humidity that quietly wear on every spring, cable and circuit board in the system, with salt air from the bay accelerating rust on every metal part. Hurricane season adds its own strain: wind-driven rain, power surges and debris that find the weakest point in the door.",
+      "Home Fix Solution provides garage door repair across 27 Tampa ZIP codes, from Downtown and Ybor City through Hyde Park and Seminole Heights to Carrollwood, Westchase and New Tampa. Our technicians diagnose the actual failure — springs, cables, rollers, tracks, panels or the opener — explain your options clearly, and repair the system so it runs safely and evenly again.",
+      "Whether your door is stuck shut, hanging crooked, grinding through every cycle or simply refusing to respond to the opener, you can book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: [
+      "Downtown Tampa",
+      "Ybor City",
+      "Hyde Park",
+      "Seminole Heights",
+      "Tampa Heights",
+      "West Tampa",
+      "South Tampa & Bayshore",
+      "Palma Ceia",
+      "Ballast Point",
+      "Sulphur Springs",
+      "East Tampa",
+      "University area & USF",
+      "Forest Hills",
+      "Temple Terrace area",
+      "Palm River",
+      "Carrollwood",
+      "Westchase",
+      "Citrus Park",
+      "Town 'n' Country",
+      "New Tampa"
+    ],
+    zipSummary: "27 ZIP codes across Tampa",
+    problemsHeading: "Garage Door Problems We Repair in Tampa",
+    problemsIntro:
+      "Most Tampa garage door failures trace back to a handful of hard-working parts. These are the problems our technicians are called to diagnose most often in Tampa homes:",
+    problems: [
+      {
+        title: "Broken Springs",
+        text: "Torsion and extension springs lift most of your door's weight, and Gulf heat cycles plus daily use wear them out. A snapped spring makes the door feel impossibly heavy or stops it moving at all — and because springs are under high tension, replacing them is a professional job, not a DIY one."
+      },
+      {
+        title: "Opener Failures",
+        text: "Afternoon thunderstorms and hurricane-season power surges strain opener motors, logic boards and safety sensors. If your opener hums but will not lift, reverses for no reason, or ignores the remote, a technician can pinpoint whether the fault is electrical, mechanical or in the door itself."
+      },
+      {
+        title: "Frayed Cables & Worn Rollers",
+        text: "Cables work with the springs to lift the door evenly; rollers guide it along the tracks. Tampa's salt air and humidity accelerate rust and wear on both — faster than inland. Frayed cables or flattened rollers make doors crooked, noisy and jerky — and they overload the parts around them."
+      },
+      {
+        title: "Bent Tracks & Damaged Panels",
+        text: "A bumped track, a backed-into panel or wind-blown debris during storm season can bend sections out of alignment. Even a small bend makes the door bind, shake or jump its tracks, so alignment problems are best corrected before they damage the opener."
+      },
+      {
+        title: "Doors Off Track or Stuck",
+        text: "A door that has come off its tracks, is stuck open, or will not close fully is both a security problem and a safety problem. Our emergency repair service covers stuck and off-track doors, broken springs and other failures that cannot wait."
+      }
+    ],
+    servicesIntro:
+      "Every Tampa visit starts with a full-system inspection, so the repair fixes the cause — not just the symptom. Garage door services available in Tampa include:",
+    services: garageServices,
+    localHeading: "Garage Door Care in a Coastal City",
+    localParagraphs: [
+      "Tampa's garage doors live with salt air, and salt air is honest about what it does to steel: springs, cables, rollers and hardware corrode faster here than they do an hour inland, and the humidity keeps everything damp between storms. That is why Tampa doors tend to fail on hardware — cables, rollers, rusted fasteners — as often as on springs.",
+      "Our Tampa coverage spans 27 ZIP codes across the city, and it pairs with our Miami garage and duct pages for a two-city Florida footprint. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Opener Installation",
+    faqs: [
+      {
+        question: "Which parts of Tampa do you cover for garage door repair?",
+        answer:
+          "We cover 27 Tampa ZIP codes, including Downtown, Ybor City, Hyde Park, Seminole Heights, West Tampa, South Tampa and Bayshore, Palma Ceia, Ballast Point, East Tampa, the University area, Forest Hills, Carrollwood, Westchase, Citrus Park, Town 'n' Country and New Tampa. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "My garage door will not open and my car is inside. What should I do?",
+        answer:
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+      },
+      couponFaq,
+      bookingFaq("Tampa", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "houston",
+    cityName: "Houston",
+    serviceSlug: "dryer-vent-cleaning",
+    serviceTitle: "Dryer Vent Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Dryer Vent Cleaning in Houston, TX",
+    description:
+      "Dryer vent cleaning in Houston, TX — lint cleared from the full vent run and exterior hood for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: dryerImage,
+    intro: [
+      "A dryer vent is easy to forget — it is hidden behind the machine and exits somewhere on a wall or roof — but it works on every load. Each cycle pushes hot, damp air and fine lint through the vent run, and lint that escapes the filter collects along the walls of that run, load after load. In Houston's humidity that damp lint settles and compacts, and the first signs are ordinary: loads that need a second cycle, a laundry room that runs hot, lint gathering around the exterior hood.",
+      "Home Fix Solution provides dryer vent cleaning across 98 Houston ZIP codes, from Downtown and the Heights out to the Energy Corridor and Alief — the same verified Houston coverage we publish for air duct cleaning and chimney cleaning. A visit clears the full vent run and the exterior hood, and finishes with an airflow review so you can feel the difference at the dryer.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how your dryer is behaving, so the visit is planned around the symptoms you have noticed."
+    ],
+    areas: [
+      "Downtown Houston",
+      "Midtown",
+      "Montrose",
+      "The Heights",
+      "River Oaks",
+      "Upper Kirby & Greenway Plaza",
+      "Uptown & the Galleria",
+      "Memorial",
+      "Energy Corridor",
+      "Spring Branch",
+      "Westchase",
+      "Alief",
+      "Sharpstown",
+      "Gulfton",
+      "Greenspoint",
+      "Acres Homes",
+      "Third Ward",
+      "The East End",
+      "Near Northside",
+      "Garden Oaks & Oak Forest",
+      "Meyerland",
+      "Texas Medical Center area",
+      "West University Place"
+    ],
+    zipSummary: "98 ZIP codes across Houston",
+    problemsHeading: "Signs Your Houston Dryer Vent Needs Cleaning",
+    problemsIntro:
+      "A restricted dryer vent announces itself through the laundry first. Houston homeowners usually call us after noticing one or more of these:",
+    problems: [
+      {
+        title: "Clothes Take Too Long to Dry",
+        text: "The classic sign. If loads that used to dry in one cycle now need two — especially heavy loads like towels and bedding — the vent run is the first place to look. Hot, damp air that cannot escape keeps clothes wet and makes the dryer work far longer than it should."
+      },
+      {
+        title: "The Dryer & Laundry Room Run Hot",
+        text: "A dryer that is hot to the touch, clothes that come out unusually hot, or a laundry room that heats up and feels humid during a cycle all point to air that is not exhausting properly. In a Houston home the humidity makes that trapped heat and moisture felt fast, and a restricted vent keeps it in the room."
+      },
+      {
+        title: "Lint Where It Should Not Be",
+        text: "Lint collecting behind the dryer, around the exterior vent hood, or a hood flap that barely opens when the dryer runs are visible signs the run is carrying more lint than it should. The lint you can see at the ends usually means there is more along the run between them."
+      },
+      {
+        title: "Long Vent Runs in Newer Homes",
+        text: "Many newer Houston homes vent the dryer through the roof or across long runs to an outside wall — more distance means more places for lint to settle and more airflow lost along the way. Long runs benefit most from a full-line clearing rather than a quick clean at the dryer end."
+      },
+      {
+        title: "The Vent Has Never Been Cleaned",
+        text: "Dryer vents are out of sight, and many homes — especially purchases and rentals with no maintenance history — have simply never had the run cleaned. If you do not know when it was last done, a cleaning resets it to a known condition, and the airflow review confirms the result."
+      }
+    ],
+    servicesIntro:
+      "A Houston dryer vent cleaning appointment follows the same scope as our main dryer vent cleaning service:",
+    services: dryerServices,
+    localHeading: "Houston Homes, Houston Vent Runs — and a Same-Visit Option",
+    localParagraphs: [
+      "Houston coverage for dryer vent cleaning spans 98 ZIP codes and matches our Houston air duct coverage exactly, which makes the same-visit combination easy: many homeowners book dryer vent cleaning together with air duct cleaning, and both can be requested in a single booking. Our Houston garage door repair page covers the same city for homeowners who need that service too.",
+      "When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed. If your dryer is showing the classic signs — long cycles, excess heat, visible lint — mention them in the form's dryer question so the technician arrives knowing what to expect."
+    ],
+    reviewService: "Dryer Vent Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Houston do you cover for dryer vent cleaning?",
+        answer:
+          "We cover 98 Houston ZIP codes, including Downtown, Midtown, Montrose, the Heights, River Oaks, Uptown and the Galleria area, Memorial, the Energy Corridor, Spring Branch, Westchase, Alief, Greenspoint, Third Ward, the East End and West University Place. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "How often should a dryer vent be cleaned?",
+        answer:
+          "It depends on how much laundry the home does and how long the vent run is. Clear signs it is due: loads needing a second cycle, the dryer or laundry room running hot, or visible lint at the exterior hood. Many homeowners schedule a cleaning about once a year, and any vent with no known cleaning history is worth doing now."
+      },
+      {
+        question: "Can I book air duct cleaning on the same visit?",
+        answer:
+          "Yes. Dryer vent cleaning and air duct cleaning share the same Houston coverage, and both can be requested when you book — mention the duct cleaning in your request and we will coordinate the two when we call to confirm your appointment."
+      },
+      bookingFaq("Houston", "Dryer Vent Cleaning")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "dallas",
+    cityName: "Dallas",
+    serviceSlug: "air-duct-cleaning",
+    serviceTitle: "Air Duct Cleaning",
+    category: "Air Duct Cleaning",
+    title: "Air Duct Cleaning in Dallas, TX",
+    description:
+      "Air duct cleaning in Dallas, TX — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+    heroImage: ductImage,
+    intro: [
+      "In Dallas, your air conditioner — and the ductwork that carries its air — runs hard for most of the year. Every hour it runs, the system pulls household dust, pollen tracked in from outside, pet dander and renovation debris through returns and along duct walls. Over the years that buildup collects where you cannot see it: inside supply runs, return ducts and behind registers.",
+      "Home Fix Solution provides air duct cleaning across the same 54 Dallas ZIP codes we cover for garage door repair and dryer vent cleaning, from Downtown and Uptown through Lakewood and Lake Highlands to Oak Cliff and Pleasant Grove. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system — so you know exactly what was cleaned and what condition it is in.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair or dryer vent cleaning in Dallas as well, you can request those services and we will coordinate them when we call to confirm."
+    ],
+    areas: [
+      "Downtown Dallas",
+      "Uptown",
+      "Deep Ellum",
+      "Highland Park",
+      "University Park",
+      "Lower Greenville & the M Streets",
+      "Lakewood",
+      "White Rock & Forest Hills",
+      "Lake Highlands",
+      "Preston Hollow",
+      "North Dallas",
+      "Oak Cliff & Bishop Arts",
+      "West Dallas",
+      "South Dallas",
+      "Red Bird",
+      "Pleasant Grove"
+    ],
+    zipSummary: "54 ZIP codes across Dallas",
+    problemsHeading: "Signs Your Dallas Home's Ducts Need Cleaning",
+    problemsIntro:
+      "Duct buildup announces itself in everyday ways. Dallas homeowners usually call us after noticing one or more of these:",
+    problems: [
+      {
+        title: "Dust That Comes Straight Back",
+        text: "If surfaces dust over again within days of cleaning, or you see dust puff from a register when the system starts, the ductwork itself is likely holding a reservoir of dust that housekeeping cannot reach."
+      },
+      {
+        title: "Weak or Uneven Airflow",
+        text: "Rooms that never quite cool down while others freeze can point to buildup restricting supply runs or returns. A cleaning visit includes a system review, so airflow problems are looked at as part of the appointment rather than guessed at."
+      },
+      {
+        title: "Musty Odours When the AC Runs",
+        text: "Dallas summers are long and the system runs hard, and ducts running through hot attics sweat and collect damp dust. A stale, musty smell that appears when the air conditioning kicks on is a common reason Dallas homeowners schedule a cleaning."
+      },
+      {
+        title: "Visible Buildup at Registers",
+        text: "Dark, fuzzy buildup around vent covers and return grilles is the visible edge of what is inside the ducts. If the registers look dirty, the runs behind them almost certainly are too."
+      },
+      {
+        title: "After Renovations or Moving In",
+        text: "Remodelling dust, drywall sanding and years of a previous owner's living all end up in ductwork. A cleaning after renovation work — or when you move into a home whose ducts have no known history — resets the system to a known-clean starting point."
+      }
+    ],
+    servicesIntro:
+      "A Dallas air duct cleaning appointment follows the same scope as our main air duct cleaning service:",
+    services: ductServices,
+    localHeading: "A Three-Page Dallas Cluster: Garage, Duct and Dryer Vent",
+    localParagraphs: [
+      "This page completes the Dallas cluster: garage door repair across the Dallas–Fort Worth metro, dryer vent cleaning across 54 Dallas ZIP codes, and now air duct cleaning on the same coverage. The three services share the same booking flow and the same same-visit option — dryer vent cleaning can be requested alongside duct cleaning in a single appointment.",
+      "Our Dallas duct coverage spans 54 ZIP codes, the same coverage we publish for Dallas dryer vent services. When you book, we ask for your ZIP and address first, and confirm coverage for your home when we call you back."
+    ],
+    reviewService: "Air Duct Cleaning",
+    faqs: [
+      {
+        question: "Which parts of Dallas do you cover for air duct cleaning?",
+        answer:
+          "We cover 54 Dallas ZIP codes, including Downtown, Uptown, Deep Ellum, Highland Park, University Park, Lower Greenville, Lakewood, White Rock, Lake Highlands, Preston Hollow, North Dallas, Oak Cliff, West Dallas, South Dallas, Red Bird and Pleasant Grove. Enter your ZIP in the booking form and we will confirm coverage for your address when we call back."
+      },
+      {
+        question: "What does an air duct cleaning appointment include?",
+        answer:
+          "The service covers your supply vents, return ducts and register cleaning, and finishes with a review of the system. When you book, the form asks how many units your home has and what is happening with your ductwork, so the technician arrives knowing your setup. Vent sanitizing and dryer vent cleaning can also be requested."
+      },
+      ductCouponFaq("Dallas"),
+      bookingFaq("Dallas", "Air Duct Cleaning")
+    ]
   }
 ];
 
