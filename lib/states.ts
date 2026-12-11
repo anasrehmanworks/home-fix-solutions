@@ -132,6 +132,66 @@ export const statePages: StatePageData[] = [
       },
       stateBookingFaq("Florida")
     ]
+  },
+  {
+    stateSlug: "ohio",
+    stateName: "Ohio",
+    stateAbbr: "OH",
+    title: "Home Services in Ohio — Garage Door, Air Duct & More",
+    description:
+      "Home services in Ohio — garage door repair across 313 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call 757-908-4102.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Ohio is one of our deepest garage door states. Home Fix Solution provides garage door repair across 313 verified Ohio ZIP codes in 107 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 157 verified ZIP codes in Cincinnati, Cleveland, Dayton, Columbus and West Chester Township. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "Ohio homes work their systems hard: lake-effect snow in the northeast, humid summers in the southwest, and long heating seasons everywhere that load ducts and chimneys. Our Ohio city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      { label: "Garage Door Repair in Ohio", text: "313 verified ZIP codes across 107 Ohio cities — deepest in Cincinnati (48 ZIP codes), Cleveland (45), Dayton (33) and Columbus (30)." },
+      { label: "Air Duct, Chimney & Dryer Vent Cleaning in Ohio", text: "157 verified ZIP codes across 5 Ohio cities: Cincinnati, Cleveland, Dayton, Columbus and West Chester Township." },
+      { label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair", text: "Covered across Ohio — book online or call and we will confirm the service path for your address." }
+    ],
+    localHeading: "Serving Ohio Homeowners, Lake Erie to the Ohio River",
+    localParagraphs: [
+      "Our Ohio footprint runs from Cleveland on Lake Erie to Cincinnati on the Ohio River, with Dayton and Columbus anchoring the west and centre of the state — 107 cities in the garage door network alone. Cincinnati is the deepest Ohio city at 48 ZIP codes, with a dedicated garage door repair page, and Cleveland follows at 45.",
+      "Cold winters make broken garage door springs and chimney cleaning seasonal certainties here, while humid summers keep air duct and dryer vent cleaning in demand. Whatever the job, booking works the same way: pick a two-hour slot online or call 757-908-4102, and we call you within 10 minutes to confirm. Current offers apply in Ohio too, including HFSREPAIR10 for garage door repairs and HFSCHIMNEY10 for chimney cleaning."
+    ],
+    faqs: [
+      { question: "Which Ohio cities do you cover?", answer: "Garage door repair covers 313 verified ZIP codes in 107 Ohio cities, including Cincinnati, Cleveland, Dayton and Columbus. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 157 verified ZIP codes in Cincinnati, Cleveland, Dayton, Columbus and West Chester Township. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
+      { question: "What home services can I book in Ohio?", answer: "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified Ohio coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro." },
+      { question: "Are there any current offers for Ohio homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
+      stateBookingFaq("Ohio")
+    ]
+  },
+  {
+    stateSlug: "california",
+    stateName: "California",
+    stateAbbr: "CA",
+    title: "Home Services in California — Garage Door, Air Duct & More",
+    description:
+      "Home services in California — garage door repair across 215 verified ZIP codes, plus air duct and chimney cleaning. Call 757-908-4102 today.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Home Fix Solution provides garage door repair across 215 verified California ZIP codes in Los Angeles, San Diego, San Francisco, San Jose, Sacramento and Fresno, and air duct cleaning, chimney cleaning and dryer vent cleaning across 196 verified ZIP codes in Los Angeles, San Diego, San Francisco, San Jose and Sacramento. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "California homes span coastal salt air, inland heat and everything between: garage door hardware corrodes near the ocean, openers strain in valley heat, and year-round living means doors cycle constantly. Our California city pages below list the exact neighbourhoods and ZIP codes we serve, with local FAQs and direct booking.",
+      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      { label: "Garage Door Repair in California", text: "215 verified ZIP codes across 6 California cities — deepest in Los Angeles (67 ZIP codes), San Diego (36), San Francisco (32), San Jose (31) and Sacramento (30)." },
+      { label: "Air Duct, Chimney & Dryer Vent Cleaning in California", text: "196 verified ZIP codes across 5 California cities: Los Angeles, San Diego, San Francisco, San Jose and Sacramento." },
+      { label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair", text: "Covered across California — book online or call and we will confirm the service path for your address." }
+    ],
+    localHeading: "Serving California Homeowners, Coast to Valley",
+    localParagraphs: [
+      "Los Angeles is our deepest California city at 67 ZIP codes, with dedicated garage door repair and air duct cleaning pages, and coverage extends to San Diego, the Bay Area, Sacramento and Fresno. Coastal doors fight salt corrosion while inland doors face heat, dust and heavy daily cycling.",
+      "Whatever the job — a snapped spring, a noisy opener, ducts due for cleaning — booking works the same way: pick a two-hour slot online or call 757-908-4102, and we call you within 10 minutes to confirm. Current offers apply in California too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
+    ],
+    faqs: [
+      { question: "Which California cities do you cover?", answer: "Garage door repair covers 215 verified ZIP codes in Los Angeles, San Diego, San Francisco, San Jose, Sacramento and Fresno. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 196 verified ZIP codes in Los Angeles, San Diego, San Francisco, San Jose and Sacramento. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
+      { question: "What home services can I book in California?", answer: "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified California coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro." },
+      { question: "Are there any current offers for California homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
+      stateBookingFaq("California")
+    ]
   }
 ];
 
