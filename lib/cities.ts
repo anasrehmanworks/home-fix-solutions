@@ -2876,6 +2876,358 @@ export const cityPages: CityPageData[] = [
       couponFaq,
       bookingFaq("Cleveland", "Garage Door Repair")
     ]
+  },
+  {
+    stateSlug: "pennsylvania",
+    stateName: "Pennsylvania",
+    stateAbbr: "PA",
+    citySlug: "pittsburgh",
+    cityName: "Pittsburgh",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Pittsburgh, PA",
+    description:
+      "Garage door repair in Pittsburgh, PA — broken springs, cables, openers and tracks fixed across 48 ZIP codes. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Pittsburgh garages sit on hillsides, tucked under houses, and at the ends of steep driveways — and the doors on them work hard. Freeze-thaw winters, road salt tracked in on tyres, and humidity rolling off the rivers all take their toll on springs, cables and rollers.",
+      "Home Fix Solution provides garage door repair across 48 Pittsburgh ZIP codes, from Lawrenceville and Shadyside to Brookline, Beechview and the North Side. Our technicians diagnose the real failure — spring, cable, track, panel or opener — explain your options in plain language, and repair the system so it runs safely again.",
+      "Whether your door is stuck shut on a frosty morning or grinding its way open, book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Pittsburgh", "Lawrenceville", "Shadyside", "Squirrel Hill", "Oakland", "Bloomfield", "Garfield", "Polish Hill", "North Side", "Allegheny West", "Brighton Heights", "Brookline", "Beechview", "Mount Washington", "South Side Flats", "Carrick", "Overbrook", "Greenfield", "Hazelwood", "East Liberty"],
+    zipSummary: "48 ZIP codes across Pittsburgh",
+    problemsHeading: "Garage Door Problems We Repair in Pittsburgh",
+    problemsIntro: "Steep driveways, older housing and four hard seasons produce the failures Pittsburgh homeowners call us about most:",
+    problems: [
+      { title: "Broken Springs on Cold Mornings", text: "Torsion springs carry most of your door's weight, and fatigued steel often snaps during a cold snap — usually with a loud bang from the garage. The door then feels impossibly heavy or will not move at all. Springs are wound under high tension, so replacement is a technician's job, not a DIY one." },
+      { title: "Salt and Rust on Cables and Hardware", text: "Winter road salt rides in on your car and settles on cables, hinges and roller stems. Frayed, rusted cables can let one side of the door drop without warning, and corroded bottom panels weaken the door where it meets the floor. Early repair beats a door hanging crooked." },
+      { title: "Doors Straining on Steep Driveways", text: "Many Pittsburgh garages open onto sloped aprons, so a door that is slightly out of balance or a track that has shifted makes the opener labour on every cycle. Testing balance, rollers and track alignment together finds why the door shudders or reverses." },
+      { title: "Opener and Sensor Faults", text: "Ageing openers, worn drive gears and misaligned safety sensors are common in older homes. If the door reverses partway, ignores the remote, or the opener hums without moving the door, we test the opener and the door separately to pinpoint the fault." },
+      { title: "Worn Seals and Draughty Gaps", text: "Flattened bottom seals and tired weatherstripping let cold air, water and pests under the door — a real issue when the garage sits beneath living space, as it often does here. New seals and panel repairs restore a snug close." }
+    ],
+    servicesIntro: "Every Pittsburgh visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Pittsburgh include:",
+    services: garageServices,
+    localHeading: "Serving Pittsburgh Homeowners, Hill to Hill",
+    localParagraphs: [
+      "Pittsburgh's neighbourhoods hold every kind of garage: narrow single doors under rowhouses in Lawrenceville and Polish Hill, detached garages behind homes in Brookline and Beechview, and larger attached garages in Squirrel Hill and Shadyside. Each setup stresses springs and openers differently, and our technicians work on all of them.",
+      "Our Pittsburgh coverage spans 48 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Pittsburgh do you cover for garage door repair?", answer: "We cover 48 Pittsburgh ZIP codes, including Lawrenceville, Shadyside, Squirrel Hill, Oakland, Bloomfield, the North Side, Brookline, Beechview, Mount Washington, the South Side, Carrick and Greenfield. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door spring snapped. Can I still open the door?", answer: "Please do not try to lift it by hand — without the spring, the door's full weight is on you, and it can come down hard. Leave it closed, keep people and pets clear, and book an appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option if your car is trapped inside." },
+      couponFaq,
+      bookingFaq("Pittsburgh", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "missouri",
+    stateName: "Missouri",
+    stateAbbr: "MO",
+    citySlug: "st-louis",
+    cityName: "St. Louis",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in St. Louis, MO",
+    description:
+      "Garage door repair in St. Louis, MO — springs, cables, openers, tracks and panels repaired across 47 ZIP codes. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "St. Louis weather swings hard — humid summers, ice storms, and spring storm season — and garage doors feel every swing. Heat expands, cold contracts, and wind-driven rain finds every weak seal and rusted hinge.",
+      "Home Fix Solution provides garage door repair across 47 St. Louis ZIP codes, from Soulard and Benton Park to Dogtown, Clifton Heights and the neighbourhoods along the river. Our technicians find the actual fault, explain your options clearly, and repair the door so it opens smoothly and closes securely.",
+      "Stuck door, snapped spring, or an opener that has given up? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown St. Louis", "Soulard", "Benton Park", "Lafayette Square", "The Hill", "Dogtown", "Clifton Heights", "Tower Grove South", "Shaw", "Central West End", "Midtown", "Old North St. Louis", "Marine Villa", "Dutchtown", "Bevo Mill", "Holly Hills", "Boulevard Heights", "St. Louis Hills", "Lindenwood Park", "Lindenwood"],
+    zipSummary: "47 ZIP codes across St. Louis",
+    problemsHeading: "Garage Door Problems We Repair in St. Louis",
+    problemsIntro: "Brick homes, alley garages and Midwest weather combine into a familiar list of failures:",
+    problems: [
+      { title: "Snapped Springs", text: "Springs do the heavy lifting every time your door moves, and years of cycling plus temperature swings eventually fatigue the steel. A broken spring leaves the door too heavy to lift safely. Replacement under tension is technician work — we match the spring to your door's weight and size." },
+      { title: "Storm and Wind Damage", text: "Spring and summer storms can dent panels, bend tracks and knock doors out of alignment. A door that rubs, shakes or hangs unevenly after a storm needs its tracks, rollers and cables checked before the damage spreads to the opener." },
+      { title: "Humidity, Rust and Frayed Cables", text: "River-city humidity rusts cables, hinges and roller stems, especially in detached alley garages that never fully dry out. A frayed cable can fail suddenly and drop one side of the door, so visible rust is worth a prompt inspection." },
+      { title: "Opener Failures", text: "Worn gears, tired motors and storm-related power surges all show up as an opener that hums, reverses or ignores the remote. We test the door's balance and the opener separately so you only replace what has actually failed." },
+      { title: "Ice, Seals and Bottom Panels", text: "Ice storms freeze bottom seals to the concrete, and forcing the door tears the seal or strains the motor. Flattened seals also let in water and cold all winter. We replace seals and repair bottom panels so the door closes snugly." }
+    ],
+    servicesIntro: "Every St. Louis visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in St. Louis include:",
+    services: garageServices,
+    localHeading: "Serving St. Louis Homeowners, Alley to Avenue",
+    localParagraphs: [
+      "From the brick alley garages of Soulard and Benton Park to attached garages in St. Louis Hills and Lindenwood Park, the city's doors range from century-old hardware to modern insulated sections. Older doors need careful balancing; newer, heavier doors demand more from springs and openers.",
+      "Our St. Louis coverage spans 47 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Spring Replacement",
+    faqs: [
+      { question: "Which parts of St. Louis do you cover for garage door repair?", answer: "We cover 47 St. Louis ZIP codes, including Soulard, Benton Park, Lafayette Square, The Hill, Dogtown, Tower Grove South, Shaw, the Central West End, Dutchtown, Bevo Mill, Holly Hills and St. Louis Hills. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "A storm bent my garage door track. Can it be repaired?", answer: "Often, yes. Minor bends and misalignment can be corrected and the rollers, cables and opener checked for knock-on damage. If a track or panel is too damaged to run safely, we will explain replacement options before doing any work. Book online or call 757-908-4102 to arrange a visit." },
+      couponFaq,
+      bookingFaq("St. Louis", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "oklahoma",
+    stateName: "Oklahoma",
+    stateAbbr: "OK",
+    citySlug: "oklahoma-city",
+    cityName: "Oklahoma City",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Oklahoma City, OK",
+    description:
+      "Garage door repair in Oklahoma City, OK — broken springs, cables and openers fixed across 46 ZIP codes. Call 757-908-4102 or book online today.",
+    heroImage: garageImage,
+    intro: [
+      "Oklahoma City garages face some of the toughest conditions in the country: severe spring storms, hail, high winds, blazing summers and sudden winter freezes. Doors here take a beating, and small faults turn into stuck doors fast.",
+      "Home Fix Solution provides garage door repair across 46 Oklahoma City ZIP codes, from the Paseo and Mesta Park to South Oklahoma City and the neighbourhoods around Lake Hefner. Our technicians diagnose springs, cables, tracks, panels and openers, explain your options, and get your door running safely again.",
+      "Door stuck, storm-damaged, or refusing to close before the next round of weather? Book a two-hour slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Oklahoma City", "Bricktown", "Mesta Park", "The Paseo", "Heritage Hills", "Crown Heights", "Nichols Hills area", "The Village area", "Lake Hefner", "Quail Creek", "Gaillardia area", "Bethany area", "Warr Acres area", "Yukon area", "Mustang area", "South Oklahoma City", "Capitol Hill", "Stockyards City", "Del City area", "Midwest City area"],
+    zipSummary: "46 ZIP codes across Oklahoma City",
+    problemsHeading: "Garage Door Problems We Repair in Oklahoma City",
+    problemsIntro: "Storm season, hail and temperature extremes drive most of the calls we take here:",
+    problems: [
+      { title: "Hail and Storm Damage", text: "Hail dents panels and storm winds can bow a door, bend tracks or tear weatherstripping loose. Even cosmetic-looking damage can throw the door out of balance, so a post-storm inspection of panels, tracks, rollers and cables is worthwhile." },
+      { title: "Broken Springs", text: "Extreme heat and cold cycles fatigue spring steel, and a snapped spring leaves the door too heavy to lift or stuck halfway. Because springs are under high tension, safe replacement needs the right tools and a spring matched to your door." },
+      { title: "Wind-Loaded Doors That Will Not Seal", text: "Oklahoma wind pushes against large door sections and finds every gap. Worn seals, bent panels and misaligned tracks let in dust, rain and cold air. We straighten, reseal and rebalance doors so they close evenly against the frame." },
+      { title: "Opener and Power-Surge Faults", text: "Storm-season surges damage opener circuit boards, and dust and heat shorten motor life. If the opener reverses, grinds or stops responding, we test door and opener separately to find the real fault." },
+      { title: "Dust, Worn Rollers and Noisy Doors", text: "Wind-blown dust works into rollers, hinges and tracks, making doors shake, squeal and wear unevenly. Worn rollers and loose hardware are simple to address during an inspection and prevent bigger failures." }
+    ],
+    servicesIntro: "Every Oklahoma City visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Oklahoma City include:",
+    services: garageServices,
+    localHeading: "Serving Oklahoma City Homeowners Through Storm Season",
+    localParagraphs: [
+      "From historic homes in Heritage Hills and Mesta Park to newer neighbourhoods around Lake Hefner and Quail Creek, Oklahoma City garages range from single detached doors to wide double doors that catch the full force of the wind. Larger doors place heavier demands on springs, cables and openers — especially in storm season.",
+      "Our Oklahoma City coverage spans 46 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Emergency Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Oklahoma City do you cover for garage door repair?", answer: "We cover 46 Oklahoma City ZIP codes, including Downtown, Bricktown, Mesta Park, the Paseo, Heritage Hills, Crown Heights, the Lake Hefner and Quail Creek areas, Capitol Hill, Stockyards City and South Oklahoma City. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "Hail dented my garage door. Does it need replacing?", answer: "Not always. If the dents are cosmetic and the door still runs true, repair or panel work may be enough. If panels are creased, tracks bent or the door is out of balance, we will explain the options and costs before any work. Book online or call 757-908-4102." },
+      couponFaq,
+      bookingFaq("Oklahoma City", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "washington",
+    stateName: "Washington",
+    stateAbbr: "WA",
+    citySlug: "seattle",
+    cityName: "Seattle",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Seattle, WA",
+    description:
+      "Garage door repair in Seattle, WA — springs, cables, openers and tracks repaired across 42 ZIP codes. Call 757-908-4102 or book online today.",
+    heroImage: garageImage,
+    intro: [
+      "Seattle's long wet season is hard on garage doors: constant moisture rusts cables and hinges, swells wooden sections, and creeps into opener electronics. Add steep driveways and tight alley garages, and doors here need proper balancing to run well.",
+      "Home Fix Solution provides garage door repair across 42 Seattle ZIP codes, from Ballard and Fremont to West Seattle, Rainier Valley and Lake City. Our technicians diagnose the actual failure, explain your options clearly, and repair the system so it runs quietly and safely.",
+      "Door stuck, noisy, or letting the rain in? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Seattle", "Ballard", "Fremont", "Wallingford", "Green Lake", "University District", "Capitol Hill", "Queen Anne", "Magnolia", "West Seattle", "Alki", "Georgetown", "Beacon Hill", "Columbia City", "Rainier Valley", "Lake City", "Northgate", "Greenwood", "Phinney Ridge", "Interbay"],
+    zipSummary: "42 ZIP codes across Seattle",
+    problemsHeading: "Garage Door Problems We Repair in Seattle",
+    problemsIntro: "Moisture, hills and older housing stock shape the failures Seattle homeowners see most:",
+    problems: [
+      { title: "Rust, Frayed Cables and Corroded Hardware", text: "Months of damp air rust cables, springs, hinges and roller stems — especially in detached and alley garages. A frayed cable can snap and drop one side of the door, so visible corrosion is a reason to book an inspection promptly." },
+      { title: "Broken Springs", text: "Springs cycle every time the door moves, and corrosion pits the steel until it snaps, often without warning. The door then will not lift or feels dangerously heavy. Safe replacement needs tension tools and a correctly matched spring." },
+      { title: "Swollen, Heavy Wooden Doors", text: "Older wooden doors absorb moisture, gain weight and drag on their tracks, straining the opener and wearing rollers. Rebalancing, hardware renewal and seal work can restore smooth running — or we will advise honestly if the door is beyond repair." },
+      { title: "Opener and Sensor Trouble", text: "Damp garages corrode sensor wiring and opener boards, causing reversals, phantom openings or a dead remote response. We test sensors, wiring, motor and door balance to find which part has actually failed." },
+      { title: "Water Ingress and Worn Seals", text: "Flattened bottom seals and tired weatherstripping let wind-driven rain under the door, soaking stored items and rusting the bottom panel. New seals and panel repairs keep the weather where it belongs." }
+    ],
+    servicesIntro: "Every Seattle visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Seattle include:",
+    services: garageServices,
+    localHeading: "Serving Seattle Homeowners, Sound to Lake",
+    localParagraphs: [
+      "Seattle garages range from alley doors behind Ballard and Wallingford craftsman homes to attached garages in West Seattle and Lake City. Narrow openings, steep aprons and damp detached structures each create their own wear patterns, and our technicians work on all of them.",
+      "Our Seattle coverage spans 42 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Opener Installation",
+    faqs: [
+      { question: "Which parts of Seattle do you cover for garage door repair?", answer: "We cover 42 Seattle ZIP codes, including Ballard, Fremont, Wallingford, Green Lake, the University District, Capitol Hill, Queen Anne, Magnolia, West Seattle, Beacon Hill, Columbia City, Rainier Valley, Lake City and Greenwood. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My wooden garage door has become very heavy. Can it be fixed?", answer: "Often, yes. Moisture-swollen sections, worn rollers and tired springs all add drag; rebalancing the door and renewing hardware can make it run smoothly again. If the wood itself has rotted or split, we will explain replacement options before any work. Book online or call 757-908-4102." },
+      couponFaq,
+      bookingFaq("Seattle", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "maryland",
+    stateName: "Maryland",
+    stateAbbr: "MD",
+    citySlug: "baltimore",
+    cityName: "Baltimore",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Baltimore, MD",
+    description:
+      "Garage door repair in Baltimore, MD — broken springs, cables, openers and tracks fixed across 41 ZIP codes. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Baltimore's rowhouses, alley garages and humid summers put garage doors through a lot: moisture rusts hardware, summer heat strains openers, and winter freezes expose worn springs and seals.",
+      "Home Fix Solution provides garage door repair across 41 Baltimore ZIP codes, from Hampden and Roland Park to Canton, Federal Hill and Lauraville. Our technicians diagnose the real fault — spring, cable, roller, track, panel or opener — and explain your options before repairing the door.",
+      "Whether your door is stuck shut, hanging crooked or grinding open, book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Baltimore", "Federal Hill", "Canton", "Fells Point", "Hampden", "Roland Park", "Mount Washington", "Charles Village", "Waverly", "Lauraville", "Hamilton", "Overlea area", "Highlandtown", "Patterson Park", "Locust Point", "Pigtown", "Bolton Hill", "Reservoir Hill", "Govans", "Belair-Edison"],
+    zipSummary: "41 ZIP codes across Baltimore",
+    problemsHeading: "Garage Door Problems We Repair in Baltimore",
+    problemsIntro: "Alley garages, humidity and older doors produce a familiar pattern of failures:",
+    problems: [
+      { title: "Broken Springs", text: "Springs carry most of the door's weight and fatigue with every cycle; humid, rust-pitted steel snaps sooner. A broken spring leaves the door too heavy to lift safely, and replacement under tension is a technician's job with the right tools." },
+      { title: "Rust and Frayed Cables", text: "Chesapeake humidity rusts cables, hinges and roller stems, especially in detached alley garages. A frayed cable can fail suddenly and drop one side of the door, so visible rust or broken strands mean it is time for an inspection." },
+      { title: "Tight Alley Doors and Bent Tracks", text: "Narrow alley openings leave little margin for error — a clipped track or shifted roller makes the door rub, shake or jam. We realign tracks, renew worn rollers and rebalance the door so it runs true in a tight space." },
+      { title: "Opener and Sensor Faults", text: "Ageing openers, worn gears and misaligned safety sensors cause reversals, grinding and dead remotes. Testing the door's balance and the opener separately shows whether repair or replacement makes sense." },
+      { title: "Worn Seals and Water Ingress", text: "Flattened bottom seals let in rain, cold air and pests — a real problem for garages used as workshops or storage. New seals and bottom-panel repairs restore a snug, even close." }
+    ],
+    servicesIntro: "Every Baltimore visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Baltimore include:",
+    services: garageServices,
+    localHeading: "Serving Baltimore Homeowners, Rowhouse to Suburb",
+    localParagraphs: [
+      "From alley garages behind Canton and Highlandtown rowhouses to attached garages in Roland Park, Mount Washington and Hamilton, Baltimore doors range from narrow single openings to wide modern sections. Each needs correct spring tension and alignment to run safely.",
+      "Our Baltimore coverage spans 41 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Cable Repair",
+    faqs: [
+      { question: "Which parts of Baltimore do you cover for garage door repair?", answer: "We cover 41 Baltimore ZIP codes, including Federal Hill, Canton, Fells Point, Hampden, Roland Park, Mount Washington, Charles Village, Waverly, Lauraville, Hamilton, Highlandtown, Patterson Park, Locust Point and Belair-Edison. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My alley garage door cable looks frayed. Is it urgent?", answer: "Yes — a frayed cable can snap without warning and drop one side of the door, which can bend tracks and panels or injure someone nearby. Avoid using the door if you can, and book an appointment on this page or call 757-908-4102." },
+      couponFaq,
+      bookingFaq("Baltimore", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "michigan",
+    stateName: "Michigan",
+    stateAbbr: "MI",
+    citySlug: "detroit",
+    cityName: "Detroit",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Detroit, MI",
+    description:
+      "Garage door repair in Detroit, MI — springs, cables, openers, tracks and panels repaired across 39 ZIP codes. Call 757-908-4102 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Detroit winters are the real test of a garage door: lake-influenced snow, deep freezes, road salt and spring thaws all attack springs, cables and seals. A door that limps through autumn often fails on the coldest morning of the year.",
+      "Home Fix Solution provides garage door repair across 39 Detroit ZIP codes, from Midtown and Corktown to Palmer Woods, East English Village and Southwest Detroit. Our technicians find the actual failure, explain your options clearly, and repair the door so it runs safely in any weather.",
+      "Door frozen shut, spring snapped, or opener straining? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Detroit", "Midtown", "Corktown", "Woodbridge", "Palmer Woods", "Sherwood Forest", "University District", "East English Village", "Morningside", "Indian Village", "Lafayette Park", "Southwest Detroit", "Mexicantown", "Springwells", "Warrendale", "Roselawn", "Bagley", "Northwest Detroit", "Rosedale Park", "Grandmont"],
+    zipSummary: "39 ZIP codes across Detroit",
+    problemsHeading: "Garage Door Problems We Repair in Detroit",
+    problemsIntro: "Hard winters and older housing stock combine into the failures Detroit homeowners know well:",
+    problems: [
+      { title: "Broken Springs in Freezing Weather", text: "Cold, fatigued spring steel is prone to snapping just when you need the car out. Without the spring the door is too heavy to lift safely, and replacement under high tension needs a technician with the right tools and a correctly matched spring." },
+      { title: "Salt, Rust and Frayed Cables", text: "Road salt tracked into the garage corrodes cables, hinges, roller stems and bottom panels. A rusted cable can let one side of the door drop, and a corroded bottom section weakens the door where it meets the floor." },
+      { title: "Doors Frozen Down", text: "Meltwater refreezing under the bottom seal can hold a door fast. Forcing it with the opener tears seals and strains motors. We free doors safely and check seals and thresholds so they close cleanly next time." },
+      { title: "Opener Strain and Sensor Trouble", text: "A stiff, icy or out-of-balance door makes the opener work far harder than it should, and cold exposes weak motors and ageing boards. Testing door and opener separately shows where the fault really lies." },
+      { title: "Worn Seals and Wind Gaps", text: "Flattened seals let winter wind and snow under the door — costly when the garage shares a wall with heated rooms. New seals and panel repairs restore a snug close and protect what is stored inside." }
+    ],
+    servicesIntro: "Every Detroit visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Detroit include:",
+    services: garageServices,
+    localHeading: "Serving Detroit Homeowners Through Michigan Winters",
+    localParagraphs: [
+      "Detroit's neighbourhoods hold everything from detached garages behind Corktown and Woodbridge homes to attached garages in Palmer Woods, Rosedale Park and East English Village. Older doors often carry decades-old hardware; larger attached doors place heavier demands on springs and openers.",
+      "Our Detroit coverage spans 39 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Installation",
+    faqs: [
+      { question: "Which parts of Detroit do you cover for garage door repair?", answer: "We cover 39 Detroit ZIP codes, including Midtown, Corktown, Woodbridge, Palmer Woods, Sherwood Forest, the University District, East English Village, Indian Village, Southwest Detroit, Warrendale, Rosedale Park and Grandmont. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen shut. What should I do?", answer: "Avoid repeatedly running the opener against a frozen door, and do not force a heavy door up by hand in case a spring or cable has failed. Clear loose snow from the base if you can do so safely, then book on this page or call 757-908-4102. Our booking form includes an Emergency Service option if your car is trapped." },
+      couponFaq,
+      bookingFaq("Detroit", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "indiana",
+    stateName: "Indiana",
+    stateAbbr: "IN",
+    citySlug: "indianapolis",
+    cityName: "Indianapolis",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Indianapolis, IN",
+    description:
+      "Garage door repair in Indianapolis, IN — broken springs, cables and openers fixed across 38 ZIP codes. Call 757-908-4102 or book online today.",
+    heroImage: garageImage,
+    intro: [
+      "Indianapolis garage doors cycle through humid summers, storm season and properly cold winters. That swing fatigues springs, rusts hardware and exposes worn rollers and seals — usually at the least convenient moment.",
+      "Home Fix Solution provides garage door repair across 38 Indianapolis ZIP codes, from Broad Ripple and Meridian-Kessler to Irvington, Fountain Square and the south side. Our technicians diagnose the real failure, explain your options, and repair the door so it runs smoothly and closes securely.",
+      "Stuck door, snapped spring, or an opener that has stopped responding? Book a two-hour slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Indianapolis", "Broad Ripple", "Meridian-Kessler", "Butler-Tarkington", "Irvington", "Fountain Square", "Bates-Hendricks", "Garfield Park", "Beech Grove area", "Southport area", "Perry Township", "Decatur Township", "Wayne Township", "Pike Township", "Washington Township", "Lawrence area", "Warren Township", "Franklin Township", "Eagle Creek", "Speedway area"],
+    zipSummary: "38 ZIP codes across Indianapolis",
+    problemsHeading: "Garage Door Problems We Repair in Indianapolis",
+    problemsIntro: "Four-season weather and busy family garages drive most repair calls here:",
+    problems: [
+      { title: "Broken Springs", text: "Springs do the heavy lifting on every cycle, and temperature swings fatigue the steel until it snaps — often on a cold morning. The door then will not lift or feels dangerously heavy. Safe replacement needs tension tools and a spring matched to your door." },
+      { title: "Storm Damage and Bent Tracks", text: "Spring storms and high winds dent panels, bend tracks and knock doors out of alignment. A door that rubs or hangs unevenly after a storm needs tracks, rollers and cables checked before the opener is damaged too." },
+      { title: "Rust and Frayed Cables", text: "Humidity and winter salt rust cables, hinges and roller stems. A frayed cable can fail suddenly and drop one side of the door, so visible rust or broken strands are a prompt to book an inspection." },
+      { title: "Opener and Sensor Faults", text: "Worn gears, tired motors and misaligned safety sensors cause reversals, grinding and dead remotes. We test the door's balance and the opener separately so you only replace what has failed." },
+      { title: "Worn Seals and Draughts", text: "Flattened bottom seals let cold air, water and pests under the door all winter. New seals and bottom-panel repairs restore a snug close and protect stored items and pipes." }
+    ],
+    servicesIntro: "Every Indianapolis visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Indianapolis include:",
+    services: garageServices,
+    localHeading: "Serving Indianapolis Homeowners, Township to Township",
+    localParagraphs: [
+      "From detached garages behind Irvington and Fountain Square homes to large attached garages across Perry, Pike and Washington townships, Indianapolis doors range from single wooden sections to wide insulated doubles. Heavier doors demand more from springs, cables and openers, especially in winter.",
+      "Our Indianapolis coverage spans 38 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Indianapolis do you cover for garage door repair?", answer: "We cover 38 Indianapolis ZIP codes, including Broad Ripple, Meridian-Kessler, Butler-Tarkington, Irvington, Fountain Square, Garfield Park, and the Perry, Decatur, Wayne, Pike, Washington, Warren and Franklin township areas. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My opener runs but the door does not move. What is wrong?", answer: "Common causes are a broken spring, a snapped cable, or a worn opener gear — and running the opener repeatedly can make the damage worse. Leave the door closed and book an appointment on this page or call 757-908-4102, and a technician will test the door and opener separately." },
+      couponFaq,
+      bookingFaq("Indianapolis", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "jacksonville",
+    cityName: "Jacksonville",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Jacksonville, FL",
+    description:
+      "Garage door repair in Jacksonville, FL — springs, cables, openers and storm-damaged doors fixed across 36 ZIP codes. Call 757-908-4102 today.",
+    heroImage: garageImage,
+    intro: [
+      "Jacksonville garages face salt air, year-round humidity, intense summer heat and Atlantic storm season. Hardware rusts faster here, seals perish in the sun, and storm winds test every panel and track.",
+      "Home Fix Solution provides garage door repair across 36 Jacksonville ZIP codes, from Riverside and San Marco to Mandarin, Arlington and the Beaches side of the city. Our technicians diagnose springs, cables, rollers, tracks, panels and openers, explain your options, and repair the door so it runs safely.",
+      "Door stuck, storm-bent, or refusing to seal against the weather? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Jacksonville", "Riverside", "Avondale", "San Marco", "San Jose", "Mandarin", "Arlington", "Southside", "Baymeadows", "Deerwood", "Intracoastal West", "Northside", "Oceanway", "Murray Hill", "Springfield", "Durkeeville", "Westside", "Ortega", "Lakeshore", "Cedar Hills"],
+    zipSummary: "36 ZIP codes across Jacksonville",
+    problemsHeading: "Garage Door Problems We Repair in Jacksonville",
+    problemsIntro: "Salt air, humidity and storm season shape the failures Jacksonville homeowners see most:",
+    problems: [
+      { title: "Rust and Corrosion from Salt Air", text: "Coastal air rusts springs, cables, hinges and roller stems far faster than inland. Corroded cables fray and can snap, dropping one side of the door, and rusted bottom panels weaken the door where it meets the floor." },
+      { title: "Broken Springs", text: "Heat, humidity and constant cycling fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Replacement under high tension is technician work, with a spring matched to your door's weight." },
+      { title: "Storm and Wind Damage", text: "Tropical storms and nor'easters dent panels, bend tracks and tear weatherstripping. A door that shakes, rubs or will not seal after a storm needs its panels, tracks, rollers and cables inspected before further damage occurs." },
+      { title: "Opener Faults and Surge Damage", text: "Storm-season power surges damage opener boards, and heat shortens motor life. If the opener reverses, grinds or ignores the remote, we test door and opener separately to find the real fault." },
+      { title: "Perished Seals and Water Ingress", text: "Sun and humidity perish bottom seals and weatherstripping, letting wind-driven rain, insects and hot air into the garage. New seals and panel repairs restore a snug, even close." }
+    ],
+    servicesIntro: "Every Jacksonville visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Jacksonville include:",
+    services: garageServices,
+    localHeading: "Serving Jacksonville Homeowners, River to Coast",
+    localParagraphs: [
+      "Jacksonville is a spread-out city: historic homes in Riverside, Avondale and Springfield, riverfront neighbourhoods in San Marco and Ortega, and newer communities across Mandarin, Southside and Arlington. Doors closer to the coast fight salt corrosion; larger suburban doors place heavier loads on springs and openers.",
+      "Our Jacksonville coverage spans 36 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Emergency Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Jacksonville do you cover for garage door repair?", answer: "We cover 36 Jacksonville ZIP codes, including Riverside, Avondale, San Marco, San Jose, Mandarin, Arlington, Southside, Baymeadows, Deerwood, Intracoastal West, Northside, Murray Hill, Springfield, Ortega and the Westside. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "Salt air has rusted my garage door hardware. What can be done?", answer: "Rusted cables, hinges, rollers and springs can be replaced individually, and the door rebalanced so it runs smoothly again. If panels themselves are corroded through, we will explain repair versus replacement options before any work. Book online or call 757-908-4102." },
+      couponFaq,
+      bookingFaq("Jacksonville", "Garage Door Repair")
+    ]
   }
 ];
 
