@@ -121,7 +121,7 @@ const customerContactCard = `
   <div style="background-color: #ffffff; border: 1px solid ${borderLight}; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); padding: 20px; margin-top: 24px; text-align: center;">
     <strong style="font-size: 16px; color: ${brandBlue}; display: block; margin-bottom: 8px;">Need Assistance?</strong>
     <p style="margin: 0 0 12px 0; font-size: 13px; color: #64748b;">If you have any questions regarding your appointment, our support team is always happy to help.</p>
-    <p style="margin: 6px 0; font-size: 14px; color: ${textDark};">📞 <b>Phone:</b> <a href="tel:+17579084102" style="color: ${brandBlue}; text-decoration: none;">+1 757-908-4102</a></p>
+    <p style="margin: 6px 0; font-size: 14px; color: ${textDark};">📞 <b>Phone:</b> <a href="tel:+17373470061" style="color: ${brandBlue}; text-decoration: none;">+1 737-347-0061</a></p>
     <p style="margin: 6px 0; font-size: 14px; color: ${textDark};">✉ <b>Email:</b> <a href="mailto:${FROM_EMAIL}" style="color: ${brandBlue}; text-decoration: none;">${FROM_EMAIL}</a></p>
     <p style="margin: 6px 0; font-size: 14px; color: ${textDark};">🌐 <b>Website:</b> <a href="https://homefixsolution.org" style="color: ${brandBlue}; text-decoration: none;">https://homefixsolution.org</a></p>
   </div>

@@ -8,7 +8,7 @@ import { createMetadata, site, statesServed } from "@/lib/site";
 export const metadata = createMetadata({
   title: "Areas We Serve — Garage Door, Air Duct & Home Services by City",
   description:
-    "Garage door repair, air duct cleaning, chimney cleaning and home services by city and state — dedicated local pages for Houston, Dallas, Miami, Charlotte and more. Call 757-908-4102.",
+    "Garage door repair, air duct cleaning, chimney cleaning and home services by city and state — dedicated local pages for Houston, Dallas, Miami, Charlotte and more. Call (737) 347-0061.",
   path: "/areas-we-serve"
 });
 
