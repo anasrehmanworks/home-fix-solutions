@@ -90,7 +90,7 @@ const garageServices = [
 const bookingFaq = (city: string, service: string): CityFaq => ({
   question: `How do I book ${service.toLowerCase()} in ${city}?`,
   answer:
-    "Call 757-908-4102 or use the booking form on this page. Choose your service, add your address and ZIP, and pick a two-hour appointment slot — we are open Monday to Saturday, 8 AM to 7 PM, and we will call you within 10 minutes to confirm your booking."
+    "Call (737) 347-0061 or use the booking form on this page. Choose your service, add your address and ZIP, and pick a two-hour appointment slot — we are open Monday to Saturday, 8 AM to 7 PM, and we will call you within 10 minutes to confirm your booking."
 });
 
 const couponFaq: CityFaq = {
@@ -123,7 +123,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Houston, TX",
     description:
-      "Garage door repair in Houston, TX — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Houston, TX — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "In most Houston homes the garage door is the real front door — it opens and closes several times a day, in Gulf heat and humidity that quietly wear on every spring, cable and circuit board in the system. When it fails, it rarely fails at a convenient moment: a snapped spring at 7 AM can trap your car and stall the whole day.",
@@ -199,7 +199,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door will not open and my car is inside. What should I do?",
         answer:
-          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
       },
       couponFaq,
       bookingFaq("Houston", "Garage Door Repair")
@@ -216,12 +216,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Dallas, TX",
     description:
-      "Garage door repair in Dallas, TX — broken springs, openers, cables, tracks and panels repaired for homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Dallas, TX — broken springs, openers, cables, tracks and panels repaired for homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Across Dallas–Fort Worth, the garage is where the day starts and ends — and North Texas weather works a garage door hard. Summer heat bakes opener electronics in uninsulated garages, and spring storm season sends wind and hail against panels and tracks. When something gives, it is usually the hardest-working part in the system: a spring, a cable or the opener.",
       "Home Fix Solution covers the Dallas–Fort Worth metro with 90 verified ZIP codes — 54 in Dallas and 36 in Fort Worth. Our technicians inspect the full system, explain what failed and what it means, and repair springs, cables, rollers, tracks, panels and openers for homeowners across the metroplex.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. If your door is stuck, off track or will not close, the booking form also offers an Emergency Service option."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. If your door is stuck, off track or will not close, the booking form also offers an Emergency Service option."
     ],
     areas: [
       "Downtown Dallas",
@@ -305,12 +305,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Miami, FL",
     description:
-      "Garage door repair in Miami, FL — storm-damaged panels, broken springs, openers and tracks repaired for homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Miami, FL — storm-damaged panels, broken springs, openers and tracks repaired for homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Miami is tough on garage doors. Salt air corrodes springs, cables and hardware faster than almost anywhere in the country, humidity works on every moving part, and hurricane season tests every panel and track with wind and flying debris. A door that was fine in spring can be grinding, rusting or hanging crooked by fall.",
       "Home Fix Solution provides garage door repair across 63 Miami ZIP codes, from Miami Beach and Brickell to Coral Gables, Doral and Kendall. Our technicians inspect the whole system — springs, cables, rollers, tracks, panels, opener and safety sensors — explain the options in plain language, and repair what's needed to get your door running safely again.",
-      "Book online in a two-hour slot or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Stuck, off-track and storm-damaged doors can be requested as Emergency Service in the booking form."
+      "Book online in a two-hour slot or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. Stuck, off-track and storm-damaged doors can be requested as Emergency Service in the booking form."
     ],
     areas: [
       "Miami Beach",
@@ -390,12 +390,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in San Antonio, TX",
     description:
-      "Garage door repair in San Antonio, TX — broken springs, openers, cables and tracks repaired for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in San Antonio, TX — broken springs, openers, cables and tracks repaired for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "San Antonio garages take a beating from the Texas sun. Months of triple-digit heat build up inside closed garages, ageing opener electronics, drying out lubricants and cycling springs through the hottest conditions in the country — and San Antonio's sprawling single-family neighbourhoods mean most homes depend on that door several times a day.",
       "Home Fix Solution provides garage door repair across 65 San Antonio ZIP codes, from Alamo Heights and Monte Vista out to Stone Oak, the Medical Center area and Leon Valley. Our technicians inspect the complete system, explain what failed in plain terms, and repair springs, cables, rollers, tracks, panels and openers.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Doors that are stuck, off track or will not close can be booked as Emergency Service."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. Doors that are stuck, off track or will not close can be booked as Emergency Service."
     ],
     areas: [
       "Downtown San Antonio",
@@ -476,12 +476,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Los Angeles, CA",
     description:
-      "Garage door repair in Los Angeles, CA — springs, openers, cables, tracks and panels repaired for homeowners across the city. Call 757-908-4102 or book online.",
+      "Garage door repair in Los Angeles, CA — springs, openers, cables, tracks and panels repaired for homeowners across the city. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Los Angeles homes carry garage doors of every era: heavy wooden doors on 1920s craftsman garages, mid-century doors in the Valley-facing neighbourhoods, modern sectional doors on hillside builds. Older doors and older openers fail in older ways — fatigued springs, stretched cables, motors that have simply run their last cycle.",
       "Home Fix Solution provides garage door repair across 67 Los Angeles ZIP codes, from Downtown and Hollywood through Silver Lake, Koreatown and Highland Park to Culver City. Our technicians inspect the entire system, explain the options honestly — repair, or replacement when a door is genuinely at the end of its life — and complete the work with a full safety check.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Stuck and off-track doors can be requested as Emergency Service."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. Stuck and off-track doors can be requested as Emergency Service."
     ],
     areas: [
       "Downtown Los Angeles",
@@ -564,12 +564,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Phoenix, AZ",
     description:
-      "Garage door repair in Phoenix, AZ — heat-worn springs, openers, cables and tracks repaired for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Phoenix, AZ — heat-worn springs, openers, cables and tracks repaired for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "A Phoenix garage in July is the hottest room in the house — and everything in it suffers. Opener circuit boards and backup batteries cook, lubricants thin and dry out, springs cycle-fatigue faster, and rubber seals bake hard. It is no surprise that Phoenix garage doors so often quit in the middle of summer, exactly when nobody wants to park outside.",
       "Home Fix Solution provides garage door repair across 51 Phoenix ZIP codes, from Downtown and Arcadia through North Phoenix and Desert Ridge to Ahwatukee and Laveen. Our technicians inspect the complete system, explain the failure and your options, and repair springs, cables, rollers, tracks, panels and openers.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Doors stuck open or shut can be booked as Emergency Service."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. Doors stuck open or shut can be booked as Emergency Service."
     ],
     areas: [
       "Downtown Phoenix",
@@ -649,12 +649,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Chicago, IL",
     description:
-      "Garage door repair in Chicago, IL — cold-snapped springs, frozen, stuck or off-track doors repaired for homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Chicago, IL — cold-snapped springs, frozen, stuck or off-track doors repaired for homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Chicago winters are a garage door's hardest season. Deep cold makes spring steel brittle, so springs snap on the coldest mornings of the year — often with a bang, and often with your car trapped inside. Doors freeze to their thresholds, road salt corrodes cables and bottom hardware, and openers strain against all of it.",
       "Home Fix Solution provides garage door repair across 64 Chicago ZIP codes, from the Loop and Lincoln Park through Logan Square and Hyde Park to Beverly and Edison Park. Our technicians inspect the full system, explain what the cold has done to it, and repair springs, cables, rollers, tracks, panels and openers.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. A door that will not open on a January morning can be requested as Emergency Service."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. A door that will not open on a January morning can be requested as Emergency Service."
     ],
     areas: [
       "The Loop & River North",
@@ -722,7 +722,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door spring broke in the cold. Can it be fixed quickly?",
         answer:
-          "Yes — a broken spring is one of the most common winter repairs, and doors that will not open can be booked as Emergency Service in our booking form or by calling 757-908-4102. Do not keep running the opener against a broken spring; it can damage the motor. Spring replacement involves high tension and is handled by a technician."
+          "Yes — a broken spring is one of the most common winter repairs, and doors that will not open can be booked as Emergency Service in our booking form or by calling (737) 347-0061. Do not keep running the opener against a broken spring; it can damage the motor. Spring replacement involves high tension and is handled by a technician."
       },
       couponFaq,
       bookingFaq("Chicago", "Garage Door Repair")
@@ -739,12 +739,12 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Air Duct Cleaning in Houston, TX",
     description:
-      "Air duct cleaning in Houston, TX — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+      "Air duct cleaning in Houston, TX — supply and return ducts, vents and registers cleaned for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: ductImage,
     intro: [
       "In Houston, your air conditioner — and the ductwork that carries its air — runs for most of the year. Every hour it runs, the system pulls household dust, pollen tracked in from outside, pet dander and renovation debris through returns and along duct walls. Over the years that buildup collects where you cannot see it: inside supply runs, return ducts and behind registers.",
       "Home Fix Solution provides air duct cleaning across the same 98 Houston ZIP codes we cover for chimney and dryer vent services, from Downtown and the Heights to the Energy Corridor and Alief. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system — so you know exactly what was cleaned and what condition it is in.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair in Houston as well, you can request both services and we will coordinate them when we call to confirm."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair in Houston as well, you can request both services and we will coordinate them when we call to confirm."
     ],
     areas: [
       "Downtown Houston",
@@ -843,12 +843,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Denver, CO",
     description:
-      "Garage door repair in Denver, CO — cold-snapped springs, hail-damaged panels, openers and tracks repaired for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Denver, CO — cold-snapped springs, hail-damaged panels, openers and tracks repaired for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Denver's weather runs a garage door through all four seasons — sometimes in the same week. Freeze-thaw cycles work on springs and hardware all winter, spring cold snaps make tired spring steel brittle, and summer hail season arrives with dents. At a mile high, intense sun and dry air age seals, panels and lubricants the rest of the year.",
       "Home Fix Solution provides garage door repair across 52 Denver ZIP codes, from Downtown and Capitol Hill through Park Hill and Washington Park to Aurora, Lakewood and Westminster. Our technicians inspect the complete system, explain what the weather has done to it, and repair springs, cables, rollers, tracks, panels and openers for homeowners across the metro.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Doors that are stuck, frozen or off track can be requested as Emergency Service in the booking form."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. Doors that are stuck, frozen or off track can be requested as Emergency Service in the booking form."
     ],
     areas: [
       "Downtown & LoDo",
@@ -935,12 +935,12 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Atlanta, GA",
     description:
-      "Garage door repair in Atlanta, GA — broken springs, storm-damaged panels, openers, cables and tracks repaired for homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Atlanta, GA — broken springs, storm-damaged panels, openers, cables and tracks repaired for homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Atlanta's garage doors work in Southern humidity and under a canopy of tall trees — a combination that rusts springs and cables, swells and strains hardware, and drops limbs on panels during the region's frequent thunderstorms. Add the heavy daily use of the suburban ring, where the garage is the main entrance for most homes, and wear arrives on a predictable schedule.",
       "Home Fix Solution provides garage door repair across 45 Atlanta ZIP codes, from Downtown and Midtown through Buckhead and Virginia-Highland to Sandy Springs, Dunwoody and East Point. Our technicians inspect the whole system — springs, cables, rollers, tracks, panels, opener and safety sensors — explain your options in plain language, and repair what is needed.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Stuck, off-track and storm-damaged doors can be requested as Emergency Service in the booking form."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. Stuck, off-track and storm-damaged doors can be requested as Emergency Service in the booking form."
     ],
     areas: [
       "Downtown Atlanta",
@@ -1025,12 +1025,12 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Air Duct Cleaning in Miami, FL",
     description:
-      "Air duct cleaning in Miami, FL — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+      "Air duct cleaning in Miami, FL — supply and return ducts, vents and registers cleaned for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: ductImage,
     intro: [
       "In Miami the air conditioner is not a seasonal appliance — it runs nearly all year, and the ductwork that carries its air runs with it. Every hour the system runs, it moves household dust, outdoor particles carried in on the coastal air, pet dander and everyday debris through returns and along duct walls. Over the years that buildup collects where you cannot see it: inside supply runs, return ducts and behind registers.",
       "Home Fix Solution provides air duct cleaning across 63 Miami ZIP codes, from Miami Beach and Brickell to Coral Gables, Doral and Kendall — the same verified coverage we publish for Miami chimney and dryer vent services. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system, so you know exactly what was cleaned and what condition it was left in.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how many units your home has and what is happening with your ductwork, so the visit is planned around your setup."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how many units your home has and what is happening with your ductwork, so the visit is planned around your setup."
     ],
     areas: [
       "Miami Beach",
@@ -1110,12 +1110,12 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Air Duct Cleaning in Charlotte, NC",
     description:
-      "Air duct cleaning in Charlotte, NC — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+      "Air duct cleaning in Charlotte, NC — supply and return ducts, vents and registers cleaned for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: ductImage,
     intro: [
       "Charlotte homes run their heating and cooling hard in both directions — humid summers push the air conditioning for months, and winter heating keeps the same ductwork working through the cold. Every hour the system runs, in either mode, it pulls household dust, spring pollen tracked in from outside, pet dander and everyday debris through returns and along duct walls, where it builds up out of sight.",
       "Home Fix Solution provides air duct cleaning across 33 Charlotte ZIP codes, from Uptown and Dilworth through Plaza Midwood and University City to Steele Creek and Ballantyne — the same verified coverage we publish for Charlotte chimney and dryer vent services. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. Charlotte homeowners can also book our local garage door repair and chimney cleaning pages — all three services cover the same Charlotte neighbourhoods."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. Charlotte homeowners can also book our local garage door repair and chimney cleaning pages — all three services cover the same Charlotte neighbourhoods."
     ],
     areas: [
       "Uptown Charlotte",
@@ -1197,12 +1197,12 @@ export const cityPages: CityPageData[] = [
     category: "Chimney Cleaning",
     title: "Chimney Cleaning in Charlotte, NC",
     description:
-      "Chimney cleaning in Charlotte, NC — sweeping, soot and creosote removal and fireplace care for local homeowners. Call 757-908-4102 or book online.",
+      "Chimney cleaning in Charlotte, NC — sweeping, soot and creosote removal and fireplace care for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: chimneyImage,
     intro: [
       "Charlotte's heating season is long enough to matter: from the first cold nights of autumn through the last frosts of spring, fireplaces and wood stoves across the city are in regular use. Every fire leaves soot and creosote behind in the flue, and that buildup grows quietly, season after season, until it affects how the fireplace draws — and how cleanly it burns.",
       "Home Fix Solution provides chimney cleaning across 33 Charlotte ZIP codes, from Uptown and Dilworth through Plaza Midwood and University City to Steele Creek and Ballantyne — the same verified coverage we publish for Charlotte air duct and dryer vent services. A visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and finishes with clear notes on the condition of your chimney.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept, so the visit is planned around your fireplace's history."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept, so the visit is planned around your fireplace's history."
     ],
     areas: [
       "Uptown Charlotte",
@@ -1284,12 +1284,12 @@ export const cityPages: CityPageData[] = [
     category: "Chimney Cleaning",
     title: "Chimney Cleaning in Memphis, TN",
     description:
-      "Chimney cleaning in Memphis, TN — sweeping, soot and creosote removal and fireplace care for local homeowners, including older homes. Call 757-908-4102.",
+      "Chimney cleaning in Memphis, TN — sweeping, soot and creosote removal and fireplace care for local homeowners, including older homes. Call (737) 347-0061.",
     heroImage: chimneyImage,
     intro: [
       "Memphis has some of the oldest housing stock in our network — Midtown bungalows, East Memphis ranches and generations of homes where the fireplace or wood stove is a real part of how the house is heated through a Tennessee winter. Older chimneys work hard, and many of them have no recent service history: flues carry years of soot and creosote, firebox mortar has weathered decades of fires, and caps have come and gone.",
       "Home Fix Solution provides chimney cleaning across 31 Memphis ZIP codes, from Downtown and Midtown through Whitehaven and Hickory Hill to Germantown and Bartlett — verified coverage from our chimney and duct network. A visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and finishes with clear notes on the condition of your chimney.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept — for many Memphis homes the honest answer is 'never, or not that we know of', and that is a perfectly good reason to book."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept — for many Memphis homes the honest answer is 'never, or not that we know of', and that is a perfectly good reason to book."
     ],
     areas: [
       "Downtown Memphis",
@@ -1368,12 +1368,12 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Dryer Vent Cleaning in Dallas, TX",
     description:
-      "Dryer vent cleaning in Dallas, TX — lint cleared from the full vent run and exterior hood for local homeowners. Call 757-908-4102 or book online.",
+      "Dryer vent cleaning in Dallas, TX — lint cleared from the full vent run and exterior hood for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: dryerImage,
     intro: [
       "A dryer vent is easy to forget — it is hidden behind the machine and exits somewhere on a wall or roof — but it works on every load. Each cycle pushes hot, damp air and fine lint through the vent run, and lint that escapes the filter collects along the walls of that run, load after load. The first signs are ordinary: loads that need a second cycle, a laundry room that runs hot, lint gathering around the exterior hood.",
       "Home Fix Solution provides dryer vent cleaning across 54 Dallas ZIP codes, from Downtown and Uptown through Lakewood and Lake Highlands to Oak Cliff and Pleasant Grove — the same verified Dallas coverage we publish for air duct cleaning. A visit clears the full vent run and the exterior hood, and finishes with an airflow review so you can feel the difference at the dryer.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how your dryer is behaving, so the visit is planned around the symptoms you have noticed."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how your dryer is behaving, so the visit is planned around the symptoms you have noticed."
     ],
     areas: [
       "Downtown Dallas",
@@ -1458,12 +1458,12 @@ export const cityPages: CityPageData[] = [
     category: "Chimney Cleaning",
     title: "Chimney Cleaning in Brooklyn, NY",
     description:
-      "Chimney cleaning in Brooklyn, NY — sweeping, soot and creosote removal and fireplace care for brownstones and family homes. Call 757-908-4102.",
+      "Chimney cleaning in Brooklyn, NY — sweeping, soot and creosote removal and fireplace care for brownstones and family homes. Call (737) 347-0061.",
     heroImage: chimneyImage,
     intro: [
       "Brooklyn is a borough of working fireplaces. Brownstones in Park Slope and Brooklyn Heights, brick rowhouses in Bay Ridge and Bensonhurst, and family homes across Flatbush and Midwood all carry chimneys that were built to be used — and in a New York winter, they are. But a chimney that burns regularly collects soot and creosote in the flue with every fire, and many Brooklyn flues have no recent service history at all.",
       "Home Fix Solution provides chimney cleaning across 44 Brooklyn ZIP codes, from Brooklyn Heights and Park Slope through Bay Ridge and Bensonhurst to Flatbush, Sheepshead Bay and Canarsie — verified coverage from our chimney and duct network. A visit covers sweeping of the flue, soot and creosote removal, firebox care and draft observations, and finishes with clear notes on the condition of your chimney.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept — for many Brooklyn homes the honest answer is 'never, or not that we know of', and that is a perfectly good reason to book."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks when your chimney was last swept — for many Brooklyn homes the honest answer is 'never, or not that we know of', and that is a perfectly good reason to book."
     ],
     areas: [
       "Brooklyn Heights & Downtown Brooklyn",
@@ -1550,7 +1550,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Orlando, FL",
     description:
-      "Garage door repair in Orlando, FL — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Orlando, FL — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "In most Orlando homes the garage door works harder than any other part of the house — it opens and closes several times a day, in Central Florida heat and humidity that quietly wear on every spring, cable and circuit board in the system. Afternoon storms add their own strain: wind-blown rain, power surges and debris that find the weakest point in the door.",
@@ -1624,7 +1624,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door will not open and my car is inside. What should I do?",
         answer:
-          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
       },
       couponFaq,
       bookingFaq("Orlando", "Garage Door Repair")
@@ -1641,12 +1641,12 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Air Duct Cleaning in Orlando, FL",
     description:
-      "Air duct cleaning in Orlando, FL — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+      "Air duct cleaning in Orlando, FL — supply and return ducts, vents and registers cleaned for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: ductImage,
     intro: [
       "In Orlando, your air conditioner — and the ductwork that carries its air — runs for most of the year. Every hour it runs, the system pulls household dust, pollen tracked in from outside, pet dander and renovation debris through returns and along duct walls. Over the years that buildup collects where you cannot see it: inside supply runs, return ducts and behind registers.",
       "Home Fix Solution provides air duct cleaning across the same 32 Orlando ZIP codes we cover for garage door repair, from Downtown and College Park to Dr. Phillips and MetroWest, Lake Nona and Avalon Park. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system — so you know exactly what was cleaned and what condition it is in.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair in Orlando as well, you can request both services and we will coordinate them when we call to confirm."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair in Orlando as well, you can request both services and we will coordinate them when we call to confirm."
     ],
     areas: [
       "Downtown Orlando",
@@ -1732,7 +1732,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Las Vegas, NV",
     description:
-      "Garage door repair in Las Vegas, NV — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Las Vegas, NV — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "A Las Vegas garage door lives in extremes. Summer heat bakes the metal, dries out lubricants and strains opener motors and logic boards; winter nights drop fast enough to stiffen springs and grease; and monsoon-season wind and dust find every gap in the seal. A door that cycles several times a day through that range wears its springs, cables and rollers faster than the same door would in a mild climate.",
@@ -1803,7 +1803,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door will not open and my car is inside. What should I do?",
         answer:
-          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
       },
       couponFaq,
       bookingFaq("Las Vegas", "Garage Door Repair")
@@ -1820,7 +1820,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Cincinnati, OH",
     description:
-      "Garage door repair in Cincinnati, OH — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Cincinnati, OH — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Cincinnati's garage doors work through real winters. Freeze-thaw cycles stiffen springs and grease, cold snaps snap weakened springs outright, and Ohio River valley humidity rusts cables, rollers and hardware in between. A door that cycles several times a day through that range — and through the city's many older homes with original or ageing doors — wears its springs, cables and openers faster than the same door would in a mild climate.",
@@ -1896,7 +1896,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door will not open and my car is inside. What should I do?",
         answer:
-          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
       },
       couponFaq,
       bookingFaq("Cincinnati", "Garage Door Repair")
@@ -1913,7 +1913,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Tampa, FL",
     description:
-      "Garage door repair in Tampa, FL — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Tampa, FL — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "In most Tampa homes the garage door works harder than any other part of the house — it opens and closes several times a day, in Gulf Coast heat and humidity that quietly wear on every spring, cable and circuit board in the system, with salt air from the bay accelerating rust on every metal part. Hurricane season adds its own strain: wind-driven rain, power surges and debris that find the weakest point in the door.",
@@ -1986,7 +1986,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door will not open and my car is inside. What should I do?",
         answer:
-          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+          "Do not try to force the door or lift it by hand — a broken spring or cable is the most likely cause, and both are under tension. Book an emergency appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
       },
       couponFaq,
       bookingFaq("Tampa", "Garage Door Repair")
@@ -2003,12 +2003,12 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Dryer Vent Cleaning in Houston, TX",
     description:
-      "Dryer vent cleaning in Houston, TX — lint cleared from the full vent run and exterior hood for local homeowners. Call 757-908-4102 or book online.",
+      "Dryer vent cleaning in Houston, TX — lint cleared from the full vent run and exterior hood for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: dryerImage,
     intro: [
       "A dryer vent is easy to forget — it is hidden behind the machine and exits somewhere on a wall or roof — but it works on every load. Each cycle pushes hot, damp air and fine lint through the vent run, and lint that escapes the filter collects along the walls of that run, load after load. In Houston's humidity that damp lint settles and compacts, and the first signs are ordinary: loads that need a second cycle, a laundry room that runs hot, lint gathering around the exterior hood.",
       "Home Fix Solution provides dryer vent cleaning across 98 Houston ZIP codes, from Downtown and the Heights out to the Energy Corridor and Alief — the same verified Houston coverage we publish for air duct cleaning and chimney cleaning. A visit clears the full vent run and the exterior hood, and finishes with an airflow review so you can feel the difference at the dryer.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how your dryer is behaving, so the visit is planned around the symptoms you have noticed."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, the form asks how your dryer is behaving, so the visit is planned around the symptoms you have noticed."
     ],
     areas: [
       "Downtown Houston",
@@ -2100,12 +2100,12 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Air Duct Cleaning in Dallas, TX",
     description:
-      "Air duct cleaning in Dallas, TX — supply and return ducts, vents and registers cleaned for local homeowners. Call 757-908-4102 or book online.",
+      "Air duct cleaning in Dallas, TX — supply and return ducts, vents and registers cleaned for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: ductImage,
     intro: [
       "In Dallas, your air conditioner — and the ductwork that carries its air — runs hard for most of the year. Every hour it runs, the system pulls household dust, pollen tracked in from outside, pet dander and renovation debris through returns and along duct walls. Over the years that buildup collects where you cannot see it: inside supply runs, return ducts and behind registers.",
       "Home Fix Solution provides air duct cleaning across the same 54 Dallas ZIP codes we cover for garage door repair and dryer vent cleaning, from Downtown and Uptown through Lakewood and Lake Highlands to Oak Cliff and Pleasant Grove. A visit covers your supply vents, return ducts and registers, and finishes with a review of the system — so you know exactly what was cleaned and what condition it is in.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair or dryer vent cleaning in Dallas as well, you can request those services and we will coordinate them when we call to confirm."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. If you are booking garage door repair or dryer vent cleaning in Dallas as well, you can request those services and we will coordinate them when we call to confirm."
     ],
     areas: [
       "Downtown Dallas",
@@ -2186,7 +2186,7 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Air Duct Cleaning in Los Angeles, CA",
     description:
-      "Air duct cleaning in Los Angeles, CA — dust, pollen and smoke residue cleared from supply and return ducts for local homeowners. Call 757-908-4102 or book online.",
+      "Air duct cleaning in Los Angeles, CA — dust, pollen and smoke residue cleared from supply and return ducts for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: ductImage,
     intro: [
       "Los Angeles air has a way of getting indoors. Santa Ana winds push dry desert dust across the basin, freeway corridors shed fine road grime year-round, and during wildfire season smoke can settle into a home even with the windows shut. Once that material reaches your ductwork, every heating and cooling cycle can stir some of it back into the rooms you live in.",
@@ -2274,7 +2274,7 @@ export const cityPages: CityPageData[] = [
     category: "Air Duct Cleaning",
     title: "Air Duct Cleaning in San Antonio, TX",
     description:
-      "Air duct cleaning in San Antonio, TX — cedar and oak pollen, dust and pet dander cleared from supply and return ducts. Call 757-908-4102 or book online.",
+      "Air duct cleaning in San Antonio, TX — cedar and oak pollen, dust and pet dander cleared from supply and return ducts. Call (737) 347-0061 or book online.",
     heroImage: ductImage,
     intro: [
       "San Antonio homeowners know the calendar by what is in the air: mountain cedar pollen in winter, oak pollen in spring, and a long, hot cooling season that keeps air conditioners — and the ducts feeding every room — working for months at a stretch. Whatever gets drawn into the return side of that system has plenty of chances to be blown back out.",
@@ -2361,7 +2361,7 @@ export const cityPages: CityPageData[] = [
     category: "Chimney Cleaning",
     title: "Chimney Cleaning in Chicago, IL",
     description:
-      "Chimney cleaning in Chicago, IL — soot and creosote swept from flues and fireboxes before the long heating season. Call 757-908-4102 or book online.",
+      "Chimney cleaning in Chicago, IL — soot and creosote swept from flues and fireboxes before the long heating season. Call (737) 347-0061 or book online.",
     heroImage: chimneyImage,
     intro: [
       "A Chicago fireplace earns its keep. From the first cold snap off the lake to the last stubborn freeze in spring, wood fires run for months in brick two-flats, bungalows and single-family homes across the city — and every fire leaves soot and creosote behind in the flue. Left to build up, that coating is the fuel for chimney fires and a common cause of smoke backing into the room.",
@@ -2448,7 +2448,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Kansas City, MO",
     description:
-      "Garage door repair in Kansas City, MO — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Kansas City, MO — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Kansas City weather puts garage doors through every season at full strength: ice storms and bitter cold snaps in winter, humid heat in summer, and storm season in between. Springs, cables and opener electronics all feel those swings, and a door that worked fine in October can refuse to move on the coldest morning of January.",
@@ -2519,7 +2519,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door will not open on a freezing morning. What should I do?",
         answer:
-          "First check whether ice is sealing the bottom of the door to the driveway, but do not force the door or keep running the opener against it — a broken spring or cable is just as likely in cold weather, and both are under tension. Book an emergency appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
+          "First check whether ice is sealing the bottom of the door to the driveway, but do not force the door or keep running the opener against it — a broken spring or cable is just as likely in cold weather, and both are under tension. Book an emergency appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option for doors that are stuck, off track or will not close."
       },
       couponFaq,
       bookingFaq("Kansas City", "Garage Door Repair")
@@ -2536,7 +2536,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Minneapolis, MN",
     description:
-      "Garage door repair in Minneapolis, MN — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Minneapolis, MN — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "A Minneapolis garage door earns its keep in winter. It has to lift through sub-zero mornings, seal out blowing snow, and keep working when meltwater refreezes along the bottom edge overnight. That cold is hard on metal and electronics alike: springs grow brittle, lubricant thickens, and a door that ran fine in October can groan, shudder or stop dead in January.",
@@ -2607,7 +2607,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage door will not open on a freezing morning. Should I keep trying the opener?",
         answer:
-          "No — repeated attempts can burn out the opener or damage the door if the cause is a broken spring or a door frozen to the slab. Look for a visible gap in the spring above the door and check whether ice is holding the bottom seal, but do not try to lift a heavy door by hand. Book an appointment on this page or call 757-908-4102, and use the Emergency Service option if your car is trapped inside."
+          "No — repeated attempts can burn out the opener or damage the door if the cause is a broken spring or a door frozen to the slab. Look for a visible gap in the spring above the door and check whether ice is holding the bottom seal, but do not try to lift a heavy door by hand. Book an appointment on this page or call (737) 347-0061, and use the Emergency Service option if your car is trapped inside."
       },
       couponFaq,
       bookingFaq("Minneapolis", "Garage Door Repair")
@@ -2624,7 +2624,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Philadelphia, PA",
     description:
-      "Garage door repair in Philadelphia, PA — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Philadelphia, PA — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Philadelphia garages come in every shape the city's history could produce: rear garages opening onto narrow alleys behind rowhouses in South Philadelphia and Fishtown, attached garages in the Northeast, and larger doors on the twin and single homes of Roxborough and Chestnut Hill. Many of those doors and their hardware have been in service for decades, through humid summers and freeze-thaw winters.",
@@ -2695,7 +2695,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My garage opens onto a narrow alley and the door is old. Can it still be repaired?",
         answer:
-          "In many cases, yes. Springs, cables, rollers, tracks and openers on older doors can often be repaired or replaced individually, and a technician will inspect the whole system before recommending anything. If a panel or section is beyond sensible repair, they will explain the options so you can decide. Book online or call 757-908-4102 to arrange a visit."
+          "In many cases, yes. Springs, cables, rollers, tracks and openers on older doors can often be repaired or replaced individually, and a technician will inspect the whole system before recommending anything. If a panel or section is beyond sensible repair, they will explain the options so you can decide. Book online or call (737) 347-0061 to arrange a visit."
       },
       couponFaq,
       bookingFaq("Philadelphia", "Garage Door Repair")
@@ -2712,7 +2712,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Austin, TX",
     description:
-      "Garage door repair in Austin, TX — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Austin, TX — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Austin heat is the quiet enemy of the garage door. Long stretches of intense sun bake the door's outer skin, dry out seals and lubricant, and turn the garage itself into the hottest room of the house — right where the opener motor and its circuit board live. Add a fast-growing city where many doors cycle several times a day, and wear builds up quickly.",
@@ -2783,7 +2783,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "My opener stopped working during a heat wave. Does it need replacing?",
         answer:
-          "Not necessarily. Heat and power surges can damage an opener's motor or logic board, but a door with a broken spring or worn rollers can also overwhelm a healthy opener. A technician will test the door's balance and the opener separately, then explain whether repair or replacement makes sense. Book online or call 757-908-4102 to arrange a visit."
+          "Not necessarily. Heat and power surges can damage an opener's motor or logic board, but a door with a broken spring or worn rollers can also overwhelm a healthy opener. A technician will test the door's balance and the opener separately, then explain whether repair or replacement makes sense. Book online or call (737) 347-0061 to arrange a visit."
       },
       couponFaq,
       bookingFaq("Austin", "Garage Door Repair")
@@ -2800,7 +2800,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Cleveland, OH",
     description:
-      "Garage door repair in Cleveland, OH — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call 757-908-4102 or book online.",
+      "Garage door repair in Cleveland, OH — broken springs, cables, openers, tracks and panels fixed for local homeowners. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Cleveland garage doors work against Lake Erie weather for much of the year: lake-effect snow piling against the bottom panel, wind driving moisture into every seam, and repeated freeze-thaw cycles that swell, shrink and rust the hardware. A door that seals poorly or runs rough in autumn rarely improves once the snow bands start rolling in.",
@@ -2871,7 +2871,7 @@ export const cityPages: CityPageData[] = [
       {
         question: "Snow and ice have frozen my garage door shut. What should I do?",
         answer:
-          "Avoid repeatedly running the opener against a frozen door, as that can damage the seal, panels or motor, and do not try to force a heavy door up by hand in case a spring or cable has failed. Clear loose snow from the base if you can do so safely, then book an appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option if your car is trapped inside."
+          "Avoid repeatedly running the opener against a frozen door, as that can damage the seal, panels or motor, and do not try to force a heavy door up by hand in case a spring or cable has failed. Clear loose snow from the base if you can do so safely, then book an appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option if your car is trapped inside."
       },
       couponFaq,
       bookingFaq("Cleveland", "Garage Door Repair")
@@ -2888,7 +2888,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Pittsburgh, PA",
     description:
-      "Garage door repair in Pittsburgh, PA — broken springs, cables, openers and tracks fixed across 48 ZIP codes. Call 757-908-4102 or book online.",
+      "Garage door repair in Pittsburgh, PA — broken springs, cables, openers and tracks fixed across 48 ZIP codes. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Pittsburgh garages sit on hillsides, tucked under houses, and at the ends of steep driveways — and the doors on them work hard. Freeze-thaw winters, road salt tracked in on tyres, and humidity rolling off the rivers all take their toll on springs, cables and rollers.",
@@ -2916,7 +2916,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Garage Door Repair",
     faqs: [
       { question: "Which parts of Pittsburgh do you cover for garage door repair?", answer: "We cover 48 Pittsburgh ZIP codes, including Lawrenceville, Shadyside, Squirrel Hill, Oakland, Bloomfield, the North Side, Brookline, Beechview, Mount Washington, the South Side, Carrick and Greenfield. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "My garage door spring snapped. Can I still open the door?", answer: "Please do not try to lift it by hand — without the spring, the door's full weight is on you, and it can come down hard. Leave it closed, keep people and pets clear, and book an appointment on this page or call 757-908-4102. Our booking form includes an Emergency Service option if your car is trapped inside." },
+      { question: "My garage door spring snapped. Can I still open the door?", answer: "Please do not try to lift it by hand — without the spring, the door's full weight is on you, and it can come down hard. Leave it closed, keep people and pets clear, and book an appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option if your car is trapped inside." },
       couponFaq,
       bookingFaq("Pittsburgh", "Garage Door Repair")
     ]
@@ -2932,7 +2932,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in St. Louis, MO",
     description:
-      "Garage door repair in St. Louis, MO — springs, cables, openers, tracks and panels repaired across 47 ZIP codes. Call 757-908-4102 or book online.",
+      "Garage door repair in St. Louis, MO — springs, cables, openers, tracks and panels repaired across 47 ZIP codes. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "St. Louis weather swings hard — humid summers, ice storms, and spring storm season — and garage doors feel every swing. Heat expands, cold contracts, and wind-driven rain finds every weak seal and rusted hinge.",
@@ -2960,7 +2960,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Garage Door Spring Replacement",
     faqs: [
       { question: "Which parts of St. Louis do you cover for garage door repair?", answer: "We cover 47 St. Louis ZIP codes, including Soulard, Benton Park, Lafayette Square, The Hill, Dogtown, Tower Grove South, Shaw, the Central West End, Dutchtown, Bevo Mill, Holly Hills and St. Louis Hills. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "A storm bent my garage door track. Can it be repaired?", answer: "Often, yes. Minor bends and misalignment can be corrected and the rollers, cables and opener checked for knock-on damage. If a track or panel is too damaged to run safely, we will explain replacement options before doing any work. Book online or call 757-908-4102 to arrange a visit." },
+      { question: "A storm bent my garage door track. Can it be repaired?", answer: "Often, yes. Minor bends and misalignment can be corrected and the rollers, cables and opener checked for knock-on damage. If a track or panel is too damaged to run safely, we will explain replacement options before doing any work. Book online or call (737) 347-0061 to arrange a visit." },
       couponFaq,
       bookingFaq("St. Louis", "Garage Door Repair")
     ]
@@ -2976,7 +2976,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Oklahoma City, OK",
     description:
-      "Garage door repair in Oklahoma City, OK — broken springs, cables and openers fixed across 46 ZIP codes. Call 757-908-4102 or book online today.",
+      "Garage door repair in Oklahoma City, OK — broken springs, cables and openers fixed across 46 ZIP codes. Call (737) 347-0061 or book online today.",
     heroImage: garageImage,
     intro: [
       "Oklahoma City garages face some of the toughest conditions in the country: severe spring storms, hail, high winds, blazing summers and sudden winter freezes. Doors here take a beating, and small faults turn into stuck doors fast.",
@@ -3004,7 +3004,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Emergency Garage Door Repair",
     faqs: [
       { question: "Which parts of Oklahoma City do you cover for garage door repair?", answer: "We cover 46 Oklahoma City ZIP codes, including Downtown, Bricktown, Mesta Park, the Paseo, Heritage Hills, Crown Heights, the Lake Hefner and Quail Creek areas, Capitol Hill, Stockyards City and South Oklahoma City. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "Hail dented my garage door. Does it need replacing?", answer: "Not always. If the dents are cosmetic and the door still runs true, repair or panel work may be enough. If panels are creased, tracks bent or the door is out of balance, we will explain the options and costs before any work. Book online or call 757-908-4102." },
+      { question: "Hail dented my garage door. Does it need replacing?", answer: "Not always. If the dents are cosmetic and the door still runs true, repair or panel work may be enough. If panels are creased, tracks bent or the door is out of balance, we will explain the options and costs before any work. Book online or call (737) 347-0061." },
       couponFaq,
       bookingFaq("Oklahoma City", "Garage Door Repair")
     ]
@@ -3020,7 +3020,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Seattle, WA",
     description:
-      "Garage door repair in Seattle, WA — springs, cables, openers and tracks repaired across 42 ZIP codes. Call 757-908-4102 or book online today.",
+      "Garage door repair in Seattle, WA — springs, cables, openers and tracks repaired across 42 ZIP codes. Call (737) 347-0061 or book online today.",
     heroImage: garageImage,
     intro: [
       "Seattle's long wet season is hard on garage doors: constant moisture rusts cables and hinges, swells wooden sections, and creeps into opener electronics. Add steep driveways and tight alley garages, and doors here need proper balancing to run well.",
@@ -3048,7 +3048,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Garage Door Opener Installation",
     faqs: [
       { question: "Which parts of Seattle do you cover for garage door repair?", answer: "We cover 42 Seattle ZIP codes, including Ballard, Fremont, Wallingford, Green Lake, the University District, Capitol Hill, Queen Anne, Magnolia, West Seattle, Beacon Hill, Columbia City, Rainier Valley, Lake City and Greenwood. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "My wooden garage door has become very heavy. Can it be fixed?", answer: "Often, yes. Moisture-swollen sections, worn rollers and tired springs all add drag; rebalancing the door and renewing hardware can make it run smoothly again. If the wood itself has rotted or split, we will explain replacement options before any work. Book online or call 757-908-4102." },
+      { question: "My wooden garage door has become very heavy. Can it be fixed?", answer: "Often, yes. Moisture-swollen sections, worn rollers and tired springs all add drag; rebalancing the door and renewing hardware can make it run smoothly again. If the wood itself has rotted or split, we will explain replacement options before any work. Book online or call (737) 347-0061." },
       couponFaq,
       bookingFaq("Seattle", "Garage Door Repair")
     ]
@@ -3064,7 +3064,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Baltimore, MD",
     description:
-      "Garage door repair in Baltimore, MD — broken springs, cables, openers and tracks fixed across 41 ZIP codes. Call 757-908-4102 or book online.",
+      "Garage door repair in Baltimore, MD — broken springs, cables, openers and tracks fixed across 41 ZIP codes. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Baltimore's rowhouses, alley garages and humid summers put garage doors through a lot: moisture rusts hardware, summer heat strains openers, and winter freezes expose worn springs and seals.",
@@ -3092,7 +3092,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Garage Door Cable Repair",
     faqs: [
       { question: "Which parts of Baltimore do you cover for garage door repair?", answer: "We cover 41 Baltimore ZIP codes, including Federal Hill, Canton, Fells Point, Hampden, Roland Park, Mount Washington, Charles Village, Waverly, Lauraville, Hamilton, Highlandtown, Patterson Park, Locust Point and Belair-Edison. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "My alley garage door cable looks frayed. Is it urgent?", answer: "Yes — a frayed cable can snap without warning and drop one side of the door, which can bend tracks and panels or injure someone nearby. Avoid using the door if you can, and book an appointment on this page or call 757-908-4102." },
+      { question: "My alley garage door cable looks frayed. Is it urgent?", answer: "Yes — a frayed cable can snap without warning and drop one side of the door, which can bend tracks and panels or injure someone nearby. Avoid using the door if you can, and book an appointment on this page or call (737) 347-0061." },
       couponFaq,
       bookingFaq("Baltimore", "Garage Door Repair")
     ]
@@ -3108,7 +3108,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Detroit, MI",
     description:
-      "Garage door repair in Detroit, MI — springs, cables, openers, tracks and panels repaired across 39 ZIP codes. Call 757-908-4102 or book online.",
+      "Garage door repair in Detroit, MI — springs, cables, openers, tracks and panels repaired across 39 ZIP codes. Call (737) 347-0061 or book online.",
     heroImage: garageImage,
     intro: [
       "Detroit winters are the real test of a garage door: lake-influenced snow, deep freezes, road salt and spring thaws all attack springs, cables and seals. A door that limps through autumn often fails on the coldest morning of the year.",
@@ -3136,7 +3136,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Garage Door Installation",
     faqs: [
       { question: "Which parts of Detroit do you cover for garage door repair?", answer: "We cover 39 Detroit ZIP codes, including Midtown, Corktown, Woodbridge, Palmer Woods, Sherwood Forest, the University District, East English Village, Indian Village, Southwest Detroit, Warrendale, Rosedale Park and Grandmont. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "My garage door is frozen shut. What should I do?", answer: "Avoid repeatedly running the opener against a frozen door, and do not force a heavy door up by hand in case a spring or cable has failed. Clear loose snow from the base if you can do so safely, then book on this page or call 757-908-4102. Our booking form includes an Emergency Service option if your car is trapped." },
+      { question: "My garage door is frozen shut. What should I do?", answer: "Avoid repeatedly running the opener against a frozen door, and do not force a heavy door up by hand in case a spring or cable has failed. Clear loose snow from the base if you can do so safely, then book on this page or call (737) 347-0061. Our booking form includes an Emergency Service option if your car is trapped." },
       couponFaq,
       bookingFaq("Detroit", "Garage Door Repair")
     ]
@@ -3152,7 +3152,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Indianapolis, IN",
     description:
-      "Garage door repair in Indianapolis, IN — broken springs, cables and openers fixed across 38 ZIP codes. Call 757-908-4102 or book online today.",
+      "Garage door repair in Indianapolis, IN — broken springs, cables and openers fixed across 38 ZIP codes. Call (737) 347-0061 or book online today.",
     heroImage: garageImage,
     intro: [
       "Indianapolis garage doors cycle through humid summers, storm season and properly cold winters. That swing fatigues springs, rusts hardware and exposes worn rollers and seals — usually at the least convenient moment.",
@@ -3180,7 +3180,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Garage Door Repair",
     faqs: [
       { question: "Which parts of Indianapolis do you cover for garage door repair?", answer: "We cover 38 Indianapolis ZIP codes, including Broad Ripple, Meridian-Kessler, Butler-Tarkington, Irvington, Fountain Square, Garfield Park, and the Perry, Decatur, Wayne, Pike, Washington, Warren and Franklin township areas. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "My opener runs but the door does not move. What is wrong?", answer: "Common causes are a broken spring, a snapped cable, or a worn opener gear — and running the opener repeatedly can make the damage worse. Leave the door closed and book an appointment on this page or call 757-908-4102, and a technician will test the door and opener separately." },
+      { question: "My opener runs but the door does not move. What is wrong?", answer: "Common causes are a broken spring, a snapped cable, or a worn opener gear — and running the opener repeatedly can make the damage worse. Leave the door closed and book an appointment on this page or call (737) 347-0061, and a technician will test the door and opener separately." },
       couponFaq,
       bookingFaq("Indianapolis", "Garage Door Repair")
     ]
@@ -3196,7 +3196,7 @@ export const cityPages: CityPageData[] = [
     category: "Garage Door",
     title: "Garage Door Repair in Jacksonville, FL",
     description:
-      "Garage door repair in Jacksonville, FL — springs, cables, openers and storm-damaged doors fixed across 36 ZIP codes. Call 757-908-4102 today.",
+      "Garage door repair in Jacksonville, FL — springs, cables, openers and storm-damaged doors fixed across 36 ZIP codes. Call (737) 347-0061 today.",
     heroImage: garageImage,
     intro: [
       "Jacksonville garages face salt air, year-round humidity, intense summer heat and Atlantic storm season. Hardware rusts faster here, seals perish in the sun, and storm winds test every panel and track.",
@@ -3224,7 +3224,7 @@ export const cityPages: CityPageData[] = [
     reviewService: "Emergency Garage Door Repair",
     faqs: [
       { question: "Which parts of Jacksonville do you cover for garage door repair?", answer: "We cover 36 Jacksonville ZIP codes, including Riverside, Avondale, San Marco, San Jose, Mandarin, Arlington, Southside, Baymeadows, Deerwood, Intracoastal West, Northside, Murray Hill, Springfield, Ortega and the Westside. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
-      { question: "Salt air has rusted my garage door hardware. What can be done?", answer: "Rusted cables, hinges, rollers and springs can be replaced individually, and the door rebalanced so it runs smoothly again. If panels themselves are corroded through, we will explain repair versus replacement options before any work. Book online or call 757-908-4102." },
+      { question: "Salt air has rusted my garage door hardware. What can be done?", answer: "Rusted cables, hinges, rollers and springs can be replaced individually, and the door rebalanced so it runs smoothly again. If panels themselves are corroded through, we will explain repair versus replacement options before any work. Book online or call (737) 347-0061." },
       couponFaq,
       bookingFaq("Jacksonville", "Garage Door Repair")
     ]

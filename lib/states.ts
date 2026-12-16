@@ -27,7 +27,7 @@ export type StatePageData = {
 const stateBookingFaq = (state: string): StateFaq => ({
   question: `How do I book a home service in ${state}?`,
   answer:
-    "Call 757-908-4102 or use the booking form on this page. Choose your service, add your address and ZIP, and pick a two-hour appointment slot — we are open Monday to Saturday, 8 AM to 7 PM, and we will call you within 10 minutes to confirm your booking and coverage for your exact address."
+    "Call (737) 347-0061 or use the booking form on this page. Choose your service, add your address and ZIP, and pick a two-hour appointment slot — we are open Monday to Saturday, 8 AM to 7 PM, and we will call you within 10 minutes to confirm your booking and coverage for your exact address."
 });
 
 export const statePages: StatePageData[] = [
@@ -37,12 +37,12 @@ export const statePages: StatePageData[] = [
     stateAbbr: "TX",
     title: "Home Services in Texas — Garage Door, Air Duct & More",
     description:
-      "Home services in Texas — garage door repair across 442 verified ZIP codes, plus air duct, chimney and dryer vent cleaning, HVAC, plumbing and more. Call 757-908-4102.",
+      "Home services in Texas — garage door repair across 442 verified ZIP codes, plus air duct, chimney and dryer vent cleaning, HVAC, plumbing and more. Call (737) 347-0061.",
     heroImage: "/site-images/garage-door-repair.jpg",
     intro: [
       "Texas is one of our deepest coverage states. Home Fix Solution provides garage door repair across 442 verified Texas ZIP codes in 72 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 300 verified ZIP codes in Houston, San Antonio, Dallas, Austin and Fort Worth. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
       "Texas homes put their systems through a lot: Gulf humidity on the coast, long air-conditioning seasons that load ductwork with dust, hail and storm seasons in North Texas, and garage doors cycling several times a day in single-family neighbourhoods from Houston to El Paso. Our Texas city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
     ],
     coverageFacts: [
       {
@@ -88,12 +88,12 @@ export const statePages: StatePageData[] = [
     stateAbbr: "FL",
     title: "Home Services in Florida — Garage Door, Air Duct & More",
     description:
-      "Home services in Florida — garage door repair across 651 verified ZIP codes, plus air duct, chimney and dryer vent cleaning, HVAC, plumbing and more. Call 757-908-4102.",
+      "Home services in Florida — garage door repair across 651 verified ZIP codes, plus air duct, chimney and dryer vent cleaning, HVAC, plumbing and more. Call (737) 347-0061.",
     heroImage: "/site-images/garage-door-repair.jpg",
     intro: [
       "Florida is our deepest garage door state. Home Fix Solution provides garage door repair across 651 verified Florida ZIP codes in 175 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 292 verified ZIP codes in 18 cities including Miami, Jacksonville, Orlando, Fort Lauderdale and Tampa. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
       "Florida homes run their systems year-round: air conditioning that rarely rests, salt air and humidity working on garage door hardware, and storm seasons that test panels, tracks and openers. Our Florida city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
     ],
     coverageFacts: [
       {
@@ -112,7 +112,7 @@ export const statePages: StatePageData[] = [
     localHeading: "Serving Florida Homeowners, Coast to Coast",
     localParagraphs: [
       "Our Florida coverage reaches from Miami and Fort Lauderdale on the Atlantic side to Tampa and St. Petersburg on the Gulf, with Orlando and Jacksonville anchoring Central and North Florida — 175 cities in the garage door network alone. Miami is the deepest Florida city at 63 ZIP codes, with dedicated garage door and air duct cleaning pages.",
-      "Year-round air conditioning makes duct cleaning a non-seasonal need here, and storm-season wear makes garage door springs, cables and openers a steady source of calls. Whatever the job, booking works the same way: pick a two-hour slot online or call 757-908-4102, and we call you within 10 minutes to confirm. Current offers apply in Florida too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
+      "Year-round air conditioning makes duct cleaning a non-seasonal need here, and storm-season wear makes garage door springs, cables and openers a steady source of calls. Whatever the job, booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in Florida too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
     ],
     faqs: [
       {
@@ -139,12 +139,12 @@ export const statePages: StatePageData[] = [
     stateAbbr: "OH",
     title: "Home Services in Ohio — Garage Door, Air Duct & More",
     description:
-      "Home services in Ohio — garage door repair across 313 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call 757-908-4102.",
+      "Home services in Ohio — garage door repair across 313 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call (737) 347-0061.",
     heroImage: "/site-images/garage-door-repair.jpg",
     intro: [
       "Ohio is one of our deepest garage door states. Home Fix Solution provides garage door repair across 313 verified Ohio ZIP codes in 107 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 157 verified ZIP codes in Cincinnati, Cleveland, Dayton, Columbus and West Chester Township. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
       "Ohio homes work their systems hard: lake-effect snow in the northeast, humid summers in the southwest, and long heating seasons everywhere that load ducts and chimneys. Our Ohio city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
     ],
     coverageFacts: [
       { label: "Garage Door Repair in Ohio", text: "313 verified ZIP codes across 107 Ohio cities — deepest in Cincinnati (48 ZIP codes), Cleveland (45), Dayton (33) and Columbus (30)." },
@@ -154,7 +154,7 @@ export const statePages: StatePageData[] = [
     localHeading: "Serving Ohio Homeowners, Lake Erie to the Ohio River",
     localParagraphs: [
       "Our Ohio footprint runs from Cleveland on Lake Erie to Cincinnati on the Ohio River, with Dayton and Columbus anchoring the west and centre of the state — 107 cities in the garage door network alone. Cincinnati is the deepest Ohio city at 48 ZIP codes, with a dedicated garage door repair page, and Cleveland follows at 45.",
-      "Cold winters make broken garage door springs and chimney cleaning seasonal certainties here, while humid summers keep air duct and dryer vent cleaning in demand. Whatever the job, booking works the same way: pick a two-hour slot online or call 757-908-4102, and we call you within 10 minutes to confirm. Current offers apply in Ohio too, including HFSREPAIR10 for garage door repairs and HFSCHIMNEY10 for chimney cleaning."
+      "Cold winters make broken garage door springs and chimney cleaning seasonal certainties here, while humid summers keep air duct and dryer vent cleaning in demand. Whatever the job, booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in Ohio too, including HFSREPAIR10 for garage door repairs and HFSCHIMNEY10 for chimney cleaning."
     ],
     faqs: [
       { question: "Which Ohio cities do you cover?", answer: "Garage door repair covers 313 verified ZIP codes in 107 Ohio cities, including Cincinnati, Cleveland, Dayton and Columbus. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 157 verified ZIP codes in Cincinnati, Cleveland, Dayton, Columbus and West Chester Township. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
@@ -169,12 +169,12 @@ export const statePages: StatePageData[] = [
     stateAbbr: "CA",
     title: "Home Services in California — Garage Door, Air Duct & More",
     description:
-      "Home services in California — garage door repair across 215 verified ZIP codes, plus air duct and chimney cleaning. Call 757-908-4102 today.",
+      "Home services in California — garage door repair across 215 verified ZIP codes, plus air duct and chimney cleaning. Call (737) 347-0061 today.",
     heroImage: "/site-images/garage-door-repair.jpg",
     intro: [
       "Home Fix Solution provides garage door repair across 215 verified California ZIP codes in Los Angeles, San Diego, San Francisco, San Jose, Sacramento and Fresno, and air duct cleaning, chimney cleaning and dryer vent cleaning across 196 verified ZIP codes in Los Angeles, San Diego, San Francisco, San Jose and Sacramento. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
       "California homes span coastal salt air, inland heat and everything between: garage door hardware corrodes near the ocean, openers strain in valley heat, and year-round living means doors cycle constantly. Our California city pages below list the exact neighbourhoods and ZIP codes we serve, with local FAQs and direct booking.",
-      "Book a two-hour appointment slot online or call 757-908-4102, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
     ],
     coverageFacts: [
       { label: "Garage Door Repair in California", text: "215 verified ZIP codes across 6 California cities — deepest in Los Angeles (67 ZIP codes), San Diego (36), San Francisco (32), San Jose (31) and Sacramento (30)." },
@@ -184,7 +184,7 @@ export const statePages: StatePageData[] = [
     localHeading: "Serving California Homeowners, Coast to Valley",
     localParagraphs: [
       "Los Angeles is our deepest California city at 67 ZIP codes, with dedicated garage door repair and air duct cleaning pages, and coverage extends to San Diego, the Bay Area, Sacramento and Fresno. Coastal doors fight salt corrosion while inland doors face heat, dust and heavy daily cycling.",
-      "Whatever the job — a snapped spring, a noisy opener, ducts due for cleaning — booking works the same way: pick a two-hour slot online or call 757-908-4102, and we call you within 10 minutes to confirm. Current offers apply in California too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
+      "Whatever the job — a snapped spring, a noisy opener, ducts due for cleaning — booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in California too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
     ],
     faqs: [
       { question: "Which California cities do you cover?", answer: "Garage door repair covers 215 verified ZIP codes in Los Angeles, San Diego, San Francisco, San Jose, Sacramento and Fresno. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 196 verified ZIP codes in Los Angeles, San Diego, San Francisco, San Jose and Sacramento. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
