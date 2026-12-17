@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "How do I request appliance repair?",
     answer:
-      "Use the booking form or call 757-908-4102 with the appliance type, what you have noticed, your address, and a preferred date and time slot."
+      "Use the booking form or call (737) 347-0061 with the appliance type, what you have noticed, your address, and a preferred date and time slot."
   },
   {
     question: "What should I prepare before the visit?",

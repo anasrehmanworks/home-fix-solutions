@@ -24,7 +24,7 @@ const pagePath = "/areas-we-serve/charlotte/garage-door-repair/";
 const pageTitle = "Garage Door Repair in Charlotte, NC";
 
 const pageDescription =
-  "Garage door repair in Charlotte, NC — broken springs, cables, openers, tracks and panels repaired for local homeowners. Call 757-908-4102 or book online.";
+  "Garage door repair in Charlotte, NC — broken springs, cables, openers, tracks and panels repaired for local homeowners. Call (737) 347-0061 or book online.";
 
 export const metadata: Metadata = createMetadata({
   title: pageTitle,
@@ -106,7 +106,7 @@ const faqs = [
   {
     question: "How can I schedule Garage Door Repair in Charlotte?",
     answer:
-      "You can call 757-908-4102 to schedule professional garage door service with Home Fix Solution in Charlotte, NC."
+      "You can call (737) 347-0061 to schedule professional garage door service with Home Fix Solution in Charlotte, NC."
   }
 ];
 
