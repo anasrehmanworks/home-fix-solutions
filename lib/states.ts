@@ -192,7 +192,68 @@ export const statePages: StatePageData[] = [
       { question: "Are there any current offers for California homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
       stateBookingFaq("California")
     ]
-  }
+  },
+  {
+    stateSlug: "new-york",
+    stateName: "New York",
+    stateAbbr: "NY",
+    title: "Home Services in New York — Garage Door, Chimney & More",
+    description:
+      "Home services in New York — garage door repair across 300 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call (737) 347-0061.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "New York is one of our deepest garage door states. Home Fix Solution provides garage door repair across 300 verified New York ZIP codes in 59 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 203 verified ZIP codes in Albany, Brooklyn, Buffalo, Hempstead, Hicksville, Huntington, New York City and Syracuse. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "New York homes work their systems hard: lake-effect snow around Buffalo and Syracuse, hard freezes upstate, and long heating seasons that load chimneys and ducts. Our New York city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking — including our live Brooklyn chimney cleaning page.",
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      { label: "Garage Door Repair in New York", text: "300 verified ZIP codes across 59 New York cities — deepest in New York City (101 ZIP codes), Brooklyn (44), Buffalo (27), Rochester (23) and Syracuse (15)." },
+      { label: "Air Duct, Chimney & Dryer Vent Cleaning in New York", text: "203 verified ZIP codes across 8 New York cities: Albany, Brooklyn, Buffalo, Hempstead, Hicksville, Huntington, New York City and Syracuse." },
+      { label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair", text: "Covered across New York — book online or call and we will confirm the service path for your address." }
+    ],
+    localHeading: "Serving New York Homeowners, City to Lake Country",
+    localParagraphs: [
+      "Our New York footprint runs from Brooklyn and the wider city — where our Brooklyn chimney cleaning page is already live — through Albany and Syracuse to Buffalo and Rochester on the lakes. Garage door coverage alone spans 59 cities, and chimney, air duct and dryer vent cleaning cover 203 verified ZIP codes across 8 cities.",
+      "Cold winters make broken garage door springs and chimney cleaning seasonal certainties here, while humid summers keep air duct and dryer vent cleaning in demand. Whatever the job, booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in New York too, including HFSREPAIR10 for garage door repairs and HFSCHIMNEY10 for chimney cleaning."
+    ],
+    faqs: [
+      { question: "Which New York cities do you cover?", answer: "Garage door repair covers 300 verified ZIP codes in 59 New York cities, including Brooklyn, Buffalo, Rochester, Syracuse and Albany. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 203 verified ZIP codes in Albany, Brooklyn, Buffalo, Hempstead, Hicksville, Huntington, New York City and Syracuse. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
+      { question: "What home services can I book in New York?", answer: "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified New York coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro." },
+      { question: "Are there any current offers for New York homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
+      stateBookingFaq("New York")
+    ]
+  },
+  {
+    stateSlug: "arizona",
+    stateName: "Arizona",
+    stateAbbr: "AZ",
+    title: "Home Services in Arizona — Garage Door, Air Duct & More",
+    description:
+      "Home services in Arizona — garage door repair across 166 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call (737) 347-0061.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Home Fix Solution provides garage door repair across 166 verified Arizona ZIP codes in 17 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 97 verified ZIP codes in Phoenix, Scottsdale and Tucson. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "Arizona homes face desert conditions year-round: intense sun that perishes seals, garage heat that cooks opener electronics, monsoon storms, and dust that loads ducts and dryer vents. Our Arizona city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking.",
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      { label: "Garage Door Repair in Arizona", text: "166 verified ZIP codes across 17 Arizona cities — deepest in Phoenix (51 ZIP codes), Tucson (31), Scottsdale (15) and Mesa (13)." },
+      { label: "Air Duct, Chimney & Dryer Vent Cleaning in Arizona", text: "97 verified ZIP codes across 3 Arizona cities: Phoenix, Scottsdale and Tucson." },
+      { label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair", text: "Covered across Arizona — book online or call and we will confirm the service path for your address." }
+    ],
+    localHeading: "Serving Arizona Homeowners, Valley to Desert South",
+    localParagraphs: [
+      "Phoenix is our deepest Arizona city at 51 ZIP codes, with Tucson at 31 and Scottsdale and Mesa close behind — 17 cities in the garage door network in total. Sun-facing doors age fastest here, while dust and monsoon season keep air duct and dryer vent cleaning in steady demand.",
+      "Whatever the job — a snapped spring, a heat-strained opener, ducts due for cleaning — booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in Arizona too, including HFSREPAIR10 for garage door repairs and HFSDUCT10 for air duct cleaning."
+    ],
+    faqs: [
+      { question: "Which Arizona cities do you cover?", answer: "Garage door repair covers 166 verified ZIP codes in 17 Arizona cities, including Phoenix, Tucson, Scottsdale and Mesa. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 97 verified ZIP codes in Phoenix, Scottsdale and Tucson. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
+      { question: "What home services can I book in Arizona?", answer: "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified Arizona coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro." },
+      { question: "Are there any current offers for Arizona homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
+      stateBookingFaq("Arizona")
+    ]
+  },
+
 ];
 
 export function getStatePage(state: string) {

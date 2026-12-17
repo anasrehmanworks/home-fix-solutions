@@ -3228,7 +3228,360 @@ export const cityPages: CityPageData[] = [
       couponFaq,
       bookingFaq("Jacksonville", "Garage Door Repair")
     ]
-  }
+  },
+  {
+    stateSlug: "california",
+    stateName: "California",
+    stateAbbr: "CA",
+    citySlug: "san-diego",
+    cityName: "San Diego",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in San Diego, CA",
+    description:
+      "Garage door repair in San Diego, CA — springs, cables, openers and tracks fixed across 36 ZIP codes. Call (737) 347-0061 or book online today.",
+    heroImage: garageImage,
+    intro: [
+      "San Diego's mild climate is kind to people and quietly hard on garage doors. Salt air off the Pacific, morning marine layer, and strong afternoon sun corrode cables, dry out seals and fade panels, while doors cycle several times a day for surfboards, bikes and the school run.",
+      "Home Fix Solution provides garage door repair across 36 San Diego ZIP codes, from La Jolla and Pacific Beach to Mira Mesa, Scripps Ranch and North Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door stuck before a beach day or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown San Diego", "La Jolla", "Pacific Beach", "Ocean Beach", "Point Loma", "Clairemont", "Mira Mesa", "Rancho Bernardo", "Scripps Ranch", "Carmel Valley", "North Park", "South Park", "Hillcrest", "University Heights", "Normal Heights", "Kensington", "College Area", "Mission Valley", "Linda Vista", "Serra Mesa"],
+    zipSummary: "36 ZIP codes across San Diego",
+    problemsHeading: "Garage Door Problems We Repair in San Diego",
+    problemsIntro: "Coastal air, sun and year-round daily use produce the failures San Diego homeowners mention most:",
+    problems: [
+      { title: "Salt-Air Corrosion on Cables and Springs", text: "Homes near the coast see cables, springs and hinge pins rust well before inland doors do. Pitted spring steel snaps without much warning, and a frayed cable can let one side of the door drop. Visible rust on moving hardware is worth an inspection before it fails." },
+      { title: "Broken Torsion Springs", text: "A spring carries most of the door's weight on every cycle, so thousands of openings eventually fatigue the steel. When it breaks, the door feels impossibly heavy or will not move at all. Because springs are wound under high tension, replacement belongs to a technician with the right tools." },
+      { title: "Sun-Perished Seals and Weatherstripping", text: "Strong sun cracks bottom seals and side weatherstripping, letting in dust, insects and marine-layer damp. A flattened seal also leaves a visible gap of light under the door. New seals restore a snug close and help keep the garage cleaner." },
+      { title: "Opener and Sensor Faults", text: "Worn drive gears, ageing motors and knocked safety sensors cause reversals, grinding or a door that ignores the remote control. We test the door's balance separately from the opener, so you only repair or replace the part that has actually failed." },
+      { title: "Noisy Rollers and Worn Hinges", text: "Dry, worn rollers and loose hinges make a door rattle and shudder, especially on older sections in North Park, Kensington and the College Area. Renewing rollers and hardware during a visit quiets the door and reduces strain on the opener." }
+    ],
+    servicesIntro: "Every San Diego visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in San Diego include:",
+    services: garageServices,
+    localHeading: "Serving San Diego Homeowners, Coast to Canyon",
+    localParagraphs: [
+      "San Diego garages range from narrow beach-cottage doors in Pacific Beach and Ocean Beach to wide double doors in Mira Mesa, Rancho Bernardo and Carmel Valley. Coastal doors fight corrosion; larger suburban doors put heavier loads on springs, cables and openers, and both need correct balance to run safely.",
+      "Our San Diego coverage spans 36 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of San Diego do you cover for garage door repair?", answer: "We cover 36 San Diego ZIP codes, including La Jolla, Pacific Beach, Ocean Beach, Point Loma, Clairemont, Mira Mesa, Rancho Bernardo, Scripps Ranch, Carmel Valley, North Park, Hillcrest, Kensington, the College Area, Mission Valley and Serra Mesa. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "Salt air has rusted my garage door cables. Should I keep using the door?", answer: "If strands are broken or the cable looks frayed, avoid using the door if you can — a failing cable can snap and drop one side, bending tracks and panels. Book an appointment on this page or call (737) 347-0061 and a technician will inspect the cables, springs and rollers together." },
+      couponFaq,
+      bookingFaq("San Diego", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "oregon",
+    stateName: "Oregon",
+    stateAbbr: "OR",
+    citySlug: "portland",
+    cityName: "Portland",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Portland, OR",
+    description:
+      "Garage door repair in Portland, OR — broken springs, cables, openers and tracks fixed across 36 ZIP codes. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Portland's long rainy season soaks everything it touches, garage doors included. Months of damp rust cables and hinges, swell older wooden sections, and creep into opener wiring, while the east side's older homes carry hardware that has cycled for decades.",
+      "Home Fix Solution provides garage door repair across 36 Portland ZIP codes, from St. Johns and Kenton to Sellwood-Moreland, Laurelhurst and the Alberta Arts District. Our technicians find the real failure, explain your options clearly, and repair the system so it runs quietly and safely.",
+      "Door dragging, dripping or refusing to close against the rain? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Portland", "Pearl District", "Northwest District", "St. Johns", "Kenton", "University Park", "Overlook", "Arbor Lodge", "Piedmont", "Woodlawn", "Concordia", "Cully", "Rose City Park", "Laurelhurst", "Mt. Tabor", "Richmond", "Hosford-Abernethy", "Brooklyn", "Sellwood-Moreland", "Eastmoreland"],
+    zipSummary: "36 ZIP codes across Portland",
+    problemsHeading: "Garage Door Problems We Repair in Portland",
+    problemsIntro: "Damp winters, older housing and alley garages shape the failures Portland homeowners see most:",
+    problems: [
+      { title: "Rust and Frayed Cables", text: "Persistent moisture rusts cables, springs and roller stems, especially in detached garages that never fully dry out. A frayed cable can fail suddenly and drop one side of the door, so broken strands or heavy rust mean it is time for an inspection." },
+      { title: "Swollen, Heavy Wooden Doors", text: "Older wooden sections absorb rain-season moisture, gain weight and drag on their tracks, straining springs and openers. Rebalancing the door and renewing rollers and hardware can restore smooth running, or we will advise honestly if sections have rotted beyond repair." },
+      { title: "Broken Springs", text: "Corrosion pits spring steel while every cycle fatigues it, until the spring snaps — often with a bang that carries through the house. Without it the door is too heavy to lift safely, and replacement under tension needs a technician and a correctly matched spring." },
+      { title: "Water Under the Door", text: "Flattened bottom seals and tired weatherstripping let wind-driven rain sheet under the door, soaking stored boxes and rusting the bottom panel. New seals and panel repairs keep Portland weather on the outside where it belongs." },
+      { title: "Opener and Sensor Trouble in Damp Garages", text: "Moisture corrodes safety-sensor wiring and opener circuit boards, causing reversals, phantom stops or a dead response to the remote control. We test sensors, wiring, motor and door balance to pinpoint which part has failed." }
+    ],
+    servicesIntro: "Every Portland visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Portland include:",
+    services: garageServices,
+    localHeading: "Serving Portland Homeowners, River to Rose City",
+    localParagraphs: [
+      "Portland garages range from alley doors behind Richmond and Hosford-Abernethy bungalows to attached garages in Rose City Park, Cully and Sellwood-Moreland. Narrow openings, damp detached structures and heavier modern sections each wear springs and openers in their own way, and our technicians work on all of them.",
+      "Our Portland coverage spans 36 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Spring Replacement",
+    faqs: [
+      { question: "Which parts of Portland do you cover for garage door repair?", answer: "We cover 36 Portland ZIP codes, including St. Johns, Kenton, Overlook, Arbor Lodge, Piedmont, Woodlawn, Concordia, Cully, Rose City Park, Laurelhurst, Mt. Tabor, Richmond, Brooklyn, Sellwood-Moreland and Eastmoreland. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "Rain keeps getting under my garage door. Can that be fixed?", answer: "Usually, yes. A flattened or torn bottom seal, worn weatherstripping or a door that closes unevenly are the common causes, and all can be addressed during a visit. If the bottom panel itself has rusted or rotted, we will explain the repair options before any work. Book online or call (737) 347-0061." },
+      couponFaq,
+      bookingFaq("Portland", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "fort-worth",
+    cityName: "Fort Worth",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Fort Worth, TX",
+    description:
+      "Garage door repair in Fort Worth, TX — springs, cables, openers and storm-damaged doors fixed across 36 ZIP codes. Call (737) 347-0061 today.",
+    heroImage: garageImage,
+    intro: [
+      "Fort Worth garages bake through long Texas summers, then take spring storm season head-on — hail, high wind and driving rain, followed by the occasional hard winter freeze. Doors here cycle constantly and the hardware feels every extreme.",
+      "Home Fix Solution provides garage door repair across 36 Fort Worth ZIP codes, from the Near Southside and Fairmount to Arlington Heights, Ridglea Hills and Meadowbrook. Our technicians diagnose springs, cables, tracks, panels and openers, explain your options, and get the door running safely again.",
+      "Door stuck in the heat, storm-bent, or refusing to seal? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Fort Worth", "Near Southside", "Fairmount", "Mistletoe Heights", "Ryan Place", "Berkeley Place", "Arlington Heights", "Cultural District", "West 7th", "Camp Bowie", "Ridglea Hills", "Ridgmar", "Wedgwood", "South Hills", "Meadowbrook", "Eastern Hills", "Woodhaven", "Handley", "Polytechnic Heights", "Diamond Hill"],
+    zipSummary: "36 ZIP codes across Fort Worth",
+    problemsHeading: "Garage Door Problems We Repair in Fort Worth",
+    problemsIntro: "Heat, hail and storm season drive most of the repair calls we take in Fort Worth:",
+    problems: [
+      { title: "Heat-Strained Openers", text: "A garage that sits above 100 degrees all afternoon is hard on opener motors, belts and circuit boards. An opener that hums, reverses or stops responding in summer may be failing — or straining against a door that is out of balance. We test both separately to find the truth." },
+      { title: "Broken Springs", text: "Years of cycling plus sharp temperature swings fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Hail and Storm Damage", text: "Spring storms dent panels, bend tracks and tear weatherstripping loose. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Dust, Worn Rollers and Noisy Doors", text: "Wind-blown dust works into rollers, hinges and tracks, making doors shake, squeal and wear unevenly. Worn rollers and loose hardware are straightforward to renew during an inspection and prevent bigger failures later." },
+      { title: "Seals That Let the Weather In", text: "Sun and heat perish bottom seals, letting hot air, dust, insects and storm rain under the door. New seals and bottom-panel repairs restore a snug, even close and make the garage noticeably more comfortable." }
+    ],
+    servicesIntro: "Every Fort Worth visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Fort Worth include:",
+    services: garageServices,
+    localHeading: "Serving Fort Worth Homeowners, Stockyards to South Hills",
+    localParagraphs: [
+      "From historic homes in Fairmount, Ryan Place and Mistletoe Heights to wide double doors in Ridglea Hills, Wedgwood and Woodhaven, Fort Worth garages range from narrow single openings to large sections that catch the full force of storm winds. Bigger doors demand more from springs, cables and openers, especially in summer heat.",
+      "Our Fort Worth coverage spans 36 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Emergency Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Fort Worth do you cover for garage door repair?", answer: "We cover 36 Fort Worth ZIP codes, including the Near Southside, Fairmount, Mistletoe Heights, Ryan Place, Arlington Heights, the Cultural District, West 7th, Camp Bowie, Ridglea Hills, Ridgmar, Wedgwood, South Hills, Meadowbrook, Eastern Hills, Woodhaven and Handley. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "Hail dented my garage door panels. Does the whole door need replacing?", answer: "Not always. If the dents are cosmetic and the door still runs true, panel repair or replacement of individual sections may be enough. If sections are creased or tracks are bent, we will explain the options before any work. Book online or call (737) 347-0061 to arrange an inspection." },
+      couponFaq,
+      bookingFaq("Fort Worth", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "ohio",
+    stateName: "Ohio",
+    stateAbbr: "OH",
+    citySlug: "dayton",
+    cityName: "Dayton",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Dayton, OH",
+    description:
+      "Garage door repair in Dayton, OH — broken springs, cables, openers and tracks fixed across 33 ZIP codes. Call (737) 347-0061 or book online today.",
+    heroImage: garageImage,
+    intro: [
+      "Dayton garage doors work through humid Miami Valley summers, storm season, and winters that freeze hard enough to snap tired springs. Road salt tracked in on tyres rusts hardware from the bottom up, and older neighbourhoods carry doors with decades of cycles on them.",
+      "Home Fix Solution provides garage door repair across 33 Dayton ZIP codes, from the Oregon District and South Park to Belmont, Walnut Hills and Five Oaks. Our technicians identify the actual failure — spring, cable, track, panel or opener — explain your options, and repair the door so it runs safely.",
+      "Door frozen shut, hanging crooked, or grinding open? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Dayton", "Oregon District", "Webster Station", "South Park", "Walnut Hills", "Belmont", "Twin Towers", "Huffman", "St. Anne's Hill", "McPherson", "Grafton Hill", "Five Oaks", "Dayton View", "College Hill", "Old North Dayton", "Riverdale", "DeWeese", "Fairview", "Santa Clara", "Patterson Park"],
+    zipSummary: "33 ZIP codes across Dayton",
+    problemsHeading: "Garage Door Problems We Repair in Dayton",
+    problemsIntro: "Freeze-thaw winters, salt and older housing produce the failures Dayton homeowners call about most:",
+    problems: [
+      { title: "Springs That Snap in a Cold Snap", text: "Fatigued spring steel often lets go during the first hard freeze, usually with a loud bang from the garage. Without the spring, the door's full weight is on whoever lifts it, so leave it closed and book a technician to replace the spring safely." },
+      { title: "Salt Rust on Cables and Bottom Panels", text: "Winter salt rides in on your car and settles on cables, hinges and the bottom section. Frayed, rusted cables can drop one side of the door without warning, and a corroded bottom panel weakens the door where it meets the concrete." },
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezing under the bottom seal can hold a door fast on a January morning. Repeatedly running the opener against it tears seals and strains the motor. We free doors safely and check the seal and threshold so it closes cleanly next time." },
+      { title: "Opener Strain and Sensor Faults", text: "A stiff, icy or out-of-balance door makes the opener labour on every cycle, and cold exposes weak motors and ageing boards. Testing the door's balance and the opener separately shows where the fault really lies." },
+      { title: "Draughts and Worn Seals", text: "Flattened seals let winter wind under the door — costly when the garage shares a wall with heated rooms, as many Dayton homes do. New seals and panel repairs restore a snug close and protect what is stored inside." }
+    ],
+    servicesIntro: "Every Dayton visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Dayton include:",
+    services: garageServices,
+    localHeading: "Serving Dayton Homeowners, District to District",
+    localParagraphs: [
+      "Dayton's neighbourhoods hold every kind of garage: detached doors behind Oregon District and St. Anne's Hill homes, alley garages in South Park and Huffman, and larger attached garages in Belmont and Walnut Hills. Each setup stresses springs and openers differently, and our technicians work on all of them.",
+      "Our Dayton coverage spans 33 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Opener Installation",
+    faqs: [
+      { question: "Which parts of Dayton do you cover for garage door repair?", answer: "We cover 33 Dayton ZIP codes, including the Oregon District, Webster Station, South Park, Walnut Hills, Belmont, Twin Towers, Huffman, St. Anne's Hill, Grafton Hill, Five Oaks, Dayton View, College Hill, Old North Dayton and Patterson Park. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen shut. What should I do?", answer: "Avoid repeatedly running the opener against a frozen door, and do not force a heavy door up by hand in case a spring or cable has failed. Clear loose snow from the base if you can do so safely, then book on this page or call (737) 347-0061. Our booking form includes an Emergency Service option if your car is trapped inside." },
+      couponFaq,
+      bookingFaq("Dayton", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "california",
+    stateName: "California",
+    stateAbbr: "CA",
+    citySlug: "san-francisco",
+    cityName: "San Francisco",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in San Francisco, CA",
+    description:
+      "Garage door repair in San Francisco, CA — springs, cables, openers and tracks fixed across 32 ZIP codes. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "San Francisco garages sit under houses, at the bottom of steep driveways, and in some of the tightest openings in the country. Fog and salt air corrode hardware, hills strain openers, and many doors share space with storage, laundry and everything else city living squeezes in.",
+      "Home Fix Solution provides garage door repair across 32 San Francisco ZIP codes, from the Mission and Noe Valley to the Sunset, Richmond and West Portal. Our technicians diagnose the real fault, explain your options clearly, and repair the door so it runs safely in a tight space.",
+      "Door stuck on a hill, grinding, or letting the fog in? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Mission District", "Noe Valley", "Bernal Heights", "Glen Park", "Diamond Heights", "Twin Peaks", "Forest Hill", "West Portal", "Parkside", "Sunset District", "Richmond District", "Marina District", "Cow Hollow", "Pacific Heights", "Hayes Valley", "Castro", "Cole Valley", "Lakeshore", "St. Francis Wood", "Miraloma Park"],
+    zipSummary: "32 ZIP codes across San Francisco",
+    problemsHeading: "Garage Door Problems We Repair in San Francisco",
+    problemsIntro: "Hills, fog and tight city garages combine into a familiar list of failures:",
+    problems: [
+      { title: "Doors Straining on Steep Driveways", text: "Many San Francisco garages open onto sloped aprons, so a door that is slightly out of balance makes the opener labour on every cycle and can roll or reverse unexpectedly. Testing balance, rollers and track alignment together finds why the door shudders or strains." },
+      { title: "Fog and Salt-Air Corrosion", text: "Coastal fog rusts cables, springs, hinges and roller stems, particularly in the Sunset, Richmond and Marina. A frayed cable can snap and drop one side of the door, so visible corrosion on moving hardware deserves prompt attention." },
+      { title: "Broken Springs in Tight Garages", text: "Springs fatigue with every cycle and eventually snap, leaving the door too heavy to lift — a serious problem in a low, narrow garage under the house. Replacement under high tension is technician work, with a spring matched to the door." },
+      { title: "Opener and Sensor Faults", text: "Ageing openers, worn gears and misaligned safety sensors cause reversals and dead remote-control response. In cramped garages, sensors get knocked by storage and bikes more often than anywhere. We test door and opener separately to pinpoint the fault." },
+      { title: "Worn Seals and Draughty Gaps", text: "Flattened bottom seals let fog, cold air and street dust under the door — noticeable when living space sits directly above the garage. New seals and panel repairs restore a snug, even close." }
+    ],
+    servicesIntro: "Every San Francisco visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in San Francisco include:",
+    services: garageServices,
+    localHeading: "Serving San Francisco Homeowners, Hill to Fog Line",
+    localParagraphs: [
+      "From under-house garages in Noe Valley, Bernal Heights and the Castro to row-house doors across the Sunset and Richmond, San Francisco openings are narrow, steep and heavily used. Correct spring tension and track alignment matter more here than almost anywhere, and our technicians work on all of these setups.",
+      "Our San Francisco coverage spans 32 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Cable Repair",
+    faqs: [
+      { question: "Which parts of San Francisco do you cover for garage door repair?", answer: "We cover 32 San Francisco ZIP codes, including the Mission, Noe Valley, Bernal Heights, Glen Park, Diamond Heights, Twin Peaks, Forest Hill, West Portal, Parkside, the Sunset and Richmond districts, the Marina, Cow Hollow, Pacific Heights, Hayes Valley, the Castro and Cole Valley. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage opens onto a steep driveway and the door strains. Can that be improved?", answer: "Often, yes. A door that is out of balance, running on worn rollers or tracking slightly crooked makes the opener work far harder on a slope. An inspection of balance, rollers, cables and tracks usually finds the cause. Book online or call (737) 347-0061 to arrange a visit." },
+      couponFaq,
+      bookingFaq("San Francisco", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "massachusetts",
+    stateName: "Massachusetts",
+    stateAbbr: "MA",
+    citySlug: "boston",
+    cityName: "Boston",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Boston, MA",
+    description:
+      "Garage door repair in Boston, MA — broken springs, cables, openers and tracks fixed across 32 ZIP codes. Call (737) 347-0061 or book online today.",
+    heroImage: garageImage,
+    intro: [
+      "Boston winters test garage doors properly: nor'easters, deep freezes, road salt and spring thaws, followed by humid summers. Triple-deckers, brick rowhouses and narrow alley garages mean many doors are old, tight and worked hard.",
+      "Home Fix Solution provides garage door repair across 32 Boston ZIP codes, from Dorchester and Jamaica Plain to Roslindale, West Roxbury, Brighton and Charlestown. Our technicians find the actual failure, explain your options clearly, and repair the door so it runs safely in any weather.",
+      "Door frozen shut, spring snapped, or opener straining? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Back Bay", "South End", "South Boston", "Dorchester", "Jamaica Plain", "Roslindale", "West Roxbury", "Hyde Park", "Mattapan", "Roxbury", "Fenway", "Allston", "Brighton", "Charlestown", "East Boston", "North End", "Beacon Hill", "Mission Hill", "Readville", "Lower Mills"],
+    zipSummary: "32 ZIP codes across Boston",
+    problemsHeading: "Garage Door Problems We Repair in Boston",
+    problemsIntro: "Hard winters, salt and older housing stock drive most repair calls in Boston:",
+    problems: [
+      { title: "Broken Springs in Freezing Weather", text: "Cold, fatigued spring steel is prone to snapping just when you need the car out for work. Without the spring the door is too heavy to lift safely, and replacement under high tension needs a technician with the right tools and a correctly matched spring." },
+      { title: "Salt, Rust and Frayed Cables", text: "Road salt tracked into the garage corrodes cables, hinges, roller stems and bottom panels. A rusted cable can let one side of the door drop, and a corroded bottom section weakens the door where it meets the floor." },
+      { title: "Doors Frozen Down After a Storm", text: "Meltwater refreezing under the bottom seal can hold a door fast after a nor'easter. Forcing it with the opener tears seals and strains motors. We free doors safely and check seals and thresholds so they close cleanly next time." },
+      { title: "Tight Alley Doors and Bent Tracks", text: "Narrow alley and carriage-house openings in Dorchester, Jamaica Plain and Charlestown leave little margin for error — a clipped track or shifted roller makes the door rub, shake or jam. We realign tracks, renew rollers and rebalance the door." },
+      { title: "Opener Strain and Worn Seals", text: "A stiff, icy door makes the opener work far harder than it should, while flattened seals let winter wind under the door. Testing door and opener separately, and renewing seals, restores a snug close and an easier cycle." }
+    ],
+    servicesIntro: "Every Boston visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Boston include:",
+    services: garageServices,
+    localHeading: "Serving Boston Homeowners, Neighbourhood to Neighbourhood",
+    localParagraphs: [
+      "Boston garages range from carriage-house doors in Jamaica Plain and Roslindale to attached garages in West Roxbury, Hyde Park and Brighton, and tight alley doors across Dorchester and South Boston. Older hardware and larger modern sections each need correct spring tension and alignment to run safely.",
+      "Our Boston coverage spans 32 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Installation",
+    faqs: [
+      { question: "Which parts of Boston do you cover for garage door repair?", answer: "We cover 32 Boston ZIP codes, including the Back Bay, South End, South Boston, Dorchester, Jamaica Plain, Roslindale, West Roxbury, Hyde Park, Mattapan, Roxbury, the Fenway, Allston, Brighton, Charlestown, East Boston and Mission Hill. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door spring snapped in the cold. Can I lift the door by hand?", answer: "Please do not try — without the spring, the door's full weight is on you and it can come down hard. Leave it closed, keep people and pets clear, and book an appointment on this page or call (737) 347-0061. Our booking form includes an Emergency Service option if your car is trapped inside." },
+      couponFaq,
+      bookingFaq("Boston", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "arizona",
+    stateName: "Arizona",
+    stateAbbr: "AZ",
+    citySlug: "tucson",
+    cityName: "Tucson",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Tucson, AZ",
+    description:
+      "Garage door repair in Tucson, AZ — springs, cables, openers and sun-worn doors repaired across 31 ZIP codes. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Tucson garages endure some of the most intense sun and heat in the country, plus monsoon storms that arrive fast and hard. Seals bake and crack, opener electronics cook, and dust works into every roller and track.",
+      "Home Fix Solution provides garage door repair across 31 Tucson ZIP codes, from Armory Park and Sam Hughes to Rita Ranch, Tanque Verde and the Catalina Foothills side of the city. Our technicians diagnose the real fault, explain your options, and repair the door so it runs safely in desert conditions.",
+      "Door stuck in the heat, monsoon-bent, or letting dust in? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Tucson", "Barrio Viejo", "Armory Park", "Sam Hughes", "Blenman-Elm", "Palo Verde", "Midtown Tucson", "Tanque Verde", "Rita Ranch", "Civano", "Menlo Park", "Barrio Hollywood", "Dunbar Spring", "West University", "Iron Horse", "Broadmoor-Broadway Village", "Colonia Solana", "El Encanto", "Julia Keen", "Peter Howell"],
+    zipSummary: "31 ZIP codes across Tucson",
+    problemsHeading: "Garage Door Problems We Repair in Tucson",
+    problemsIntro: "Desert heat, sun and monsoon season shape the failures Tucson homeowners see most:",
+    problems: [
+      { title: "Heat-Cooked Openers", text: "A garage that bakes all afternoon is brutal on opener motors, belts and circuit boards. An opener that hums, reverses or stops responding in summer may be failing, or straining against an out-of-balance door. We test door and opener separately to find the real fault." },
+      { title: "Sun-Perished Seals and Weatherstripping", text: "Intense sun cracks bottom seals and side weatherstripping, letting in dust, hot air and monsoon rain — and desert critters looking for shade. New seals restore a snug close and help keep the garage cleaner and cooler." },
+      { title: "Broken Springs", text: "Years of cycling plus wide day-to-night temperature swings fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Replacement under high tension is technician work, with a spring matched to your door's weight." },
+      { title: "Monsoon Wind and Storm Damage", text: "Monsoon gusts dent panels, bend tracks and tear weatherstripping, and wind-blown debris jams rollers. A door that shakes, rubs or will not seal after a storm needs panels, tracks, rollers and cables checked before further damage occurs." },
+      { title: "Dust, Worn Rollers and Noisy Doors", text: "Desert dust works into rollers, hinges and tracks, making doors grind, shake and wear unevenly. Worn rollers and loose hardware are straightforward to renew during an inspection, and a balanced door is far kinder to the opener." }
+    ],
+    servicesIntro: "Every Tucson visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Tucson include:",
+    services: garageServices,
+    localHeading: "Serving Tucson Homeowners, Barrio to Foothills",
+    localParagraphs: [
+      "From adobe-era homes in Barrio Viejo and Armory Park to wide double doors in Rita Ranch, Civano and Tanque Verde, Tucson garages range from narrow single openings to large sections facing full desert sun. Sun-facing doors age fastest, and larger doors place heavier demands on springs and openers.",
+      "Our Tucson coverage spans 31 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Tucson do you cover for garage door repair?", answer: "We cover 31 Tucson ZIP codes, including Downtown, Barrio Viejo, Armory Park, Sam Hughes, Blenman-Elm, Palo Verde, Midtown, Tanque Verde, Rita Ranch, Civano, Menlo Park, Barrio Hollywood, Dunbar Spring and West University. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "The sun has cracked my garage door seals and dust gets in. Can that be fixed?", answer: "Yes — perished bottom seals and weatherstripping can be replaced, and the door checked for even closing so the new seals meet the floor properly. If the bottom panel itself is damaged, we will explain the options before any work. Book online or call (737) 347-0061." },
+      couponFaq,
+      bookingFaq("Tucson", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "california",
+    stateName: "California",
+    stateAbbr: "CA",
+    citySlug: "san-jose",
+    cityName: "San Jose",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in San Jose, CA",
+    description:
+      "Garage door repair in San Jose, CA — broken springs, cables, openers and tracks fixed across 31 ZIP codes. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "San Jose garages are working spaces: commuter cars in and out twice a day, bikes, storage and home-gym gear all sharing the floor. Warm valley summers, cool winter mornings and constant cycling wear springs, rollers and openers faster than homeowners expect.",
+      "Home Fix Solution provides garage door repair across 31 San Jose ZIP codes, from Willow Glen and the Rose Garden to Almaden Valley, Evergreen and Berryessa. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options, and repair the door so it runs safely.",
+      "Door stuck before the commute or an opener that has given up? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown San Jose", "Willow Glen", "Rose Garden", "Japantown", "Naglee Park", "Burbank", "Winchester", "West San Jose", "Cambrian Park", "Almaden Valley", "Blossom Hill", "Santa Teresa", "Evergreen", "Silver Creek", "Alum Rock", "Berryessa", "North San Jose", "Alviso", "Edenvale", "Seven Trees"],
+    zipSummary: "31 ZIP codes across San Jose",
+    problemsHeading: "Garage Door Problems We Repair in San Jose",
+    problemsIntro: "Heavy daily cycling and valley weather drive most repair calls in San Jose:",
+    problems: [
+      { title: "Broken Springs from Constant Cycling", text: "A door opened four or more times a day racks up cycles quickly, and spring steel eventually fatigues and snaps — often on a cool morning. Without the spring the door is too heavy to lift safely, and replacement under tension is a technician's job." },
+      { title: "Worn Rollers and Noisy Doors", text: "Dry, worn rollers and loose hinges make doors rattle and shudder, a common complaint in older Willow Glen, Naglee Park and Burbank homes. Renewing rollers and hardware quiets the door and reduces strain on the opener." },
+      { title: "Opener and Sensor Faults", text: "Worn drive gears, ageing motors and knocked safety sensors cause reversals, grinding or a door that ignores the remote control. We test the door's balance separately from the opener, so you only repair or replace what has actually failed." },
+      { title: "Cables That Fray and Rust", text: "Winter damp rusts cables and hinge pins, and frayed strands are an early warning of failure. A snapped cable drops one side of the door and can bend tracks and panels, so visible fraying is worth a prompt inspection." },
+      { title: "Seals, Dust and Draughts", text: "Flattened bottom seals let in dust, cold morning air and insects, and leave a gap of light under the door. New seals and bottom-panel repairs restore a snug, even close across the full width of the opening." }
+    ],
+    servicesIntro: "Every San Jose visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in San Jose include:",
+    services: garageServices,
+    localHeading: "Serving San Jose Homeowners, Valley Floor to Foothills",
+    localParagraphs: [
+      "From craftsman homes in Willow Glen and Naglee Park to large attached garages in Almaden Valley, Evergreen and Silver Creek, San Jose doors range from narrow single openings to wide insulated doubles. Heavier doors and heavy daily use place real demands on springs, cables and openers.",
+      "Our San Jose coverage spans 31 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Spring Replacement",
+    faqs: [
+      { question: "Which parts of San Jose do you cover for garage door repair?", answer: "We cover 31 San Jose ZIP codes, including Willow Glen, the Rose Garden, Japantown, Naglee Park, Burbank, Winchester, West San Jose, Cambrian Park, Almaden Valley, Blossom Hill, Santa Teresa, Evergreen, Silver Creek, Alum Rock, Berryessa, North San Jose and Alviso. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door has become very noisy. Is that a sign of a bigger problem?", answer: "It can be. Worn rollers, loose hinges, dry bearings and a door drifting out of balance all start as noise and end as strain on the opener and springs. An inspection finds which parts are worn before they fail. Book online or call (737) 347-0061 to arrange a visit." },
+      couponFaq,
+      bookingFaq("San Jose", "Garage Door Repair")
+    ]
+  },
+
 ];
 
 export function getCityPage(state: string, city: string, service: string) {
