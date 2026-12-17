@@ -254,6 +254,37 @@ export const statePages: StatePageData[] = [
     ]
   },
 
+  {
+    stateSlug: "pennsylvania",
+    stateName: "Pennsylvania",
+    stateAbbr: "PA",
+    title: "Home Services in Pennsylvania — Garage Door, Air Duct & More",
+    description:
+      "Home services in Pennsylvania — garage door repair across 139 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call (737) 347-0061.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Home Fix Solution provides garage door repair across 139 verified Pennsylvania ZIP codes in 29 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 98 verified ZIP codes in Philadelphia and Pittsburgh. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "Pennsylvania homes work their systems hard: lake-effect snow around Erie, hard freezes across the state, humid summers in the southeast, and long heating seasons that load chimneys and ducts. Our Pennsylvania city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking — including our live Philadelphia and Pittsburgh garage door repair pages.",
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      { label: "Garage Door Repair in Pennsylvania", text: "139 verified ZIP codes across 29 Pennsylvania cities — deepest in Philadelphia (50 ZIP codes), Pittsburgh (48) and Allentown (7)." },
+      { label: "Air Duct, Chimney & Dryer Vent Cleaning in Pennsylvania", text: "98 verified ZIP codes across 2 Pennsylvania cities: Philadelphia (50) and Pittsburgh (48)." },
+      { label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair", text: "Covered across Pennsylvania — book online or call and we will confirm the service path for your address." }
+    ],
+    localHeading: "Serving Pennsylvania Homeowners, Philly to Pittsburgh",
+    localParagraphs: [
+      "Our Pennsylvania footprint runs from Philadelphia and the southeast — where our Philadelphia garage door repair page is already live — through Allentown and the Lehigh Valley to Pittsburgh in the west, with 29 cities in the garage door network in total. Cold winters make broken garage door springs and chimney cleaning seasonal certainties here, while humid summers keep air duct and dryer vent cleaning in demand.",
+      "Whatever the job — a snapped spring, a frozen door, ducts due for cleaning — booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in Pennsylvania too, including HFSREPAIR10 for garage door repairs, HFSDUCT10 for air duct cleaning and HFSCHIMNEY10 for chimney cleaning."
+    ],
+    faqs: [
+      { question: "Which Pennsylvania cities do you cover?", answer: "Garage door repair covers 139 verified ZIP codes in 29 Pennsylvania cities, including Philadelphia, Pittsburgh and Allentown. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 98 verified ZIP codes in Philadelphia and Pittsburgh. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
+      { question: "What home services can I book in Pennsylvania?", answer: "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified Pennsylvania coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro." },
+      { question: "Are there any current offers for Pennsylvania homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
+      stateBookingFaq("Pennsylvania")
+    ]
+  },
+
 ];
 
 export function getStatePage(state: string) {
