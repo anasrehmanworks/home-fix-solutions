@@ -285,6 +285,66 @@ export const statePages: StatePageData[] = [
     ]
   },
 
+  {
+    stateSlug: "illinois",
+    stateName: "Illinois",
+    stateAbbr: "IL",
+    title: "Home Services in Illinois — Garage Door, Air Duct & More",
+    description:
+      "Home services in Illinois — garage door repair across 97 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call (737) 347-0061.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Home Fix Solution provides garage door repair across 97 verified Illinois ZIP codes in 7 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across 75 verified ZIP codes in Chicago, Rockford and Wheaton. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "Illinois homes work their systems hard: lake-effect snow and hard freezes around Chicago, humid summers across the state, and long heating seasons that load chimneys and ducts. Our Illinois city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking — including our live Chicago garage door repair, air duct cleaning and chimney cleaning pages.",
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      { label: "Garage Door Repair in Illinois", text: "97 verified ZIP codes across 7 Illinois cities — deepest in Chicago (64 ZIP codes), Peoria (11) and Rockford (9)." },
+      { label: "Air Duct, Chimney & Dryer Vent Cleaning in Illinois", text: "75 verified ZIP codes across 3 Illinois cities: Chicago (64), Rockford (9) and Wheaton (2)." },
+      { label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair", text: "Covered across Illinois — book online or call and we will confirm the service path for your address." }
+    ],
+    localHeading: "Serving Illinois Homeowners, Chicago to Peoria",
+    localParagraphs: [
+      "Our Illinois footprint runs from Chicago and the metro — where our Chicago garage door repair, air duct cleaning and chimney cleaning pages are already live — through Rockford and Peoria to Aurora, Decatur, Bloomington and Sterling, with 7 cities in the garage door network in total. Cold winters make broken garage door springs and chimney cleaning seasonal certainties here, while humid summers keep air duct and dryer vent cleaning in demand.",
+      "Whatever the job — a snapped spring, a frozen door, ducts due for cleaning — booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in Illinois too, including HFSREPAIR10 for garage door repairs, HFSDUCT10 for air duct cleaning and HFSCHIMNEY10 for chimney cleaning."
+    ],
+    faqs: [
+      { question: "Which Illinois cities do you cover?", answer: "Garage door repair covers 97 verified ZIP codes in 7 Illinois cities, including Chicago, Peoria and Rockford. Air duct cleaning, chimney cleaning and dryer vent cleaning cover 75 verified ZIP codes in Chicago, Rockford and Wheaton. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
+      { question: "What home services can I book in Illinois?", answer: "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified Illinois coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro." },
+      { question: "Are there any current offers for Illinois homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
+      stateBookingFaq("Illinois")
+    ]
+  },
+  {
+    stateSlug: "colorado",
+    stateName: "Colorado",
+    stateAbbr: "CO",
+    title: "Home Services in Colorado — Garage Door, Air Duct & More",
+    description:
+      "Home services in Colorado — garage door repair across 83 verified ZIP codes, plus air duct, chimney and dryer vent cleaning. Call (737) 347-0061.",
+    heroImage: "/site-images/garage-door-repair.jpg",
+    intro: [
+      "Home Fix Solution provides garage door repair across 83 verified Colorado ZIP codes in 2 cities, and air duct cleaning, chimney cleaning and dryer vent cleaning across the same 83 verified ZIP codes in Denver and Colorado Springs. HVAC, plumbing, electrical, locksmith, roofing and appliance repair requests are covered across the state.",
+      "Colorado homes work their systems hard: heavy snow and hard freezes along the Front Range, hail season every spring and summer, and long heating seasons that load chimneys and ducts. Our Colorado city pages below list the exact neighbourhoods and ZIP codes we serve in each metro, with local FAQs and direct booking — including our live Denver and Colorado Springs garage door repair pages and our live Denver air duct cleaning page.",
+      "Book a two-hour appointment slot online or call (737) 347-0061, Monday to Saturday, 8 AM to 7 PM. When you book, we ask for your ZIP first and confirm coverage for your exact address when we call you back."
+    ],
+    coverageFacts: [
+      { label: "Garage Door Repair in Colorado", text: "83 verified ZIP codes across 2 Colorado cities — Denver (52 ZIP codes) and Colorado Springs (31)." },
+      { label: "Air Duct, Chimney & Dryer Vent Cleaning in Colorado", text: "83 verified ZIP codes across 2 Colorado cities: Denver (52) and Colorado Springs (31)." },
+      { label: "HVAC, Plumbing, Electrical, Locksmith, Roofing & Appliance Repair", text: "Covered across Colorado — book online or call and we will confirm the service path for your address." }
+    ],
+    localHeading: "Serving Colorado Homeowners, Denver to Colorado Springs",
+    localParagraphs: [
+      "Our Colorado footprint runs from Denver — where our Denver garage door repair and air duct cleaning pages are already live — to Colorado Springs, with 2 cities in the garage door network in total. Heavy snow makes broken garage door springs and chimney cleaning seasonal certainties here, while hail season and dry summers keep air duct and dryer vent cleaning in demand.",
+      "Whatever the job — a snapped spring, a frozen door, ducts due for cleaning — booking works the same way: pick a two-hour slot online or call (737) 347-0061, and we call you within 10 minutes to confirm. Current offers apply in Colorado too, including HFSREPAIR10 for garage door repairs, HFSDUCT10 for air duct cleaning and HFSCHIMNEY10 for chimney cleaning."
+    ],
+    faqs: [
+      { question: "Which Colorado cities do you cover?", answer: "Garage door repair covers 83 verified ZIP codes in 2 Colorado cities: Denver (52) and Colorado Springs (31). Air duct cleaning, chimney cleaning and dryer vent cleaning cover the same 83 verified ZIP codes in Denver and Colorado Springs. Enter your ZIP in the booking form and we will confirm coverage for your exact address when we call back." },
+      { question: "What home services can I book in Colorado?", answer: "Garage door repair, air duct cleaning, chimney cleaning and dryer vent cleaning in our verified Colorado coverage areas, plus HVAC, plumbing, electrical, locksmith, roofing and appliance repair across the state. Each city page below lists the services and ZIP codes covered in that metro." },
+      { question: "Are there any current offers for Colorado homeowners?", answer: "Yes. Mention code HFSREPAIR10 to save $10 on garage door repairs up to $150, HFSDUCT10 to save $10 on air duct cleaning, or HFSCHIMNEY10 to save $10 on chimney cleaning. Full offer details are on our coupons page." },
+      stateBookingFaq("Colorado")
+    ]
+  },
 ];
 
 export function getStatePage(state: string) {
