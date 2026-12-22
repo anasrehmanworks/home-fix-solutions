@@ -10171,6 +10171,1766 @@ export const cityPages: CityPageData[] = [
       bookingFaq("Aurora", "Garage Door Repair")
     ]
   },
+  {
+    stateSlug: "indiana",
+    stateName: "Indiana",
+    stateAbbr: "IN",
+    citySlug: "anderson",
+    cityName: "Anderson",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Anderson, IN",
+    description:
+      "Garage door repair in Anderson, IN — springs, cables, openers and ice-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Anderson garages take a central Indiana year: lake-effect snow and deep cold off the Great Lakes, road salt tracked into the garage, spring storms rolling up the White River, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Anderson ZIP codes, from Downtown Anderson and Meridian Street to Scatterfield Road, Edgewood, Anderson University and Mounds State Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Anderson", "Meridian Street", "Scatterfield Road", "53rd Street", "Main Street", "Broadway Street", "Nichol Avenue", "Madison Avenue", "Raible Avenue", "Edgewood", "Anderson University", "White River", "Shadyside Park", "Mounds State Park", "Chesterfield", "Pendleton Pike", "East 8th Street", "West 8th Street", "Columbus Avenue", "Rangeline Road"],
+    zipSummary: "5 ZIP codes across Anderson",
+    problemsHeading: "Garage Door Problems We Repair in Anderson",
+    problemsIntro: "Deep snow, ice, road salt and freeze-thaw cycles shape the failures Anderson homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Ageing Hardware in Older Homes", text: "Many Anderson garages still run their original springs, cables and openers, and decades of freeze-thaw cycles wear them out. A yearly inspection of the lifting hardware catches rust and fatigue before a cable or spring snaps without warning." }
+    ],
+    servicesIntro: "Every Anderson visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Anderson include:",
+    services: garageServices,
+    localHeading: "Serving Anderson Homeowners, Downtown to Mounds State Park",
+    localParagraphs: [
+      "Anderson garages range from older doors behind Downtown, Edgewood and Shadyside Park homes to attached garages along Scatterfield Road, 53rd Street and Pendleton Pike. Older doors fight ice and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Anderson coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Anderson do you cover for garage door repair?", answer: "We cover 5 Anderson ZIP codes, including Downtown Anderson, Meridian Street, Scatterfield Road, 53rd Street, Main Street, Broadway Street, Nichol Avenue, Madison Avenue, Raible Avenue, Edgewood, Anderson University, White River, Shadyside Park, Mounds State Park, Chesterfield, Pendleton Pike, East 8th Street, West 8th Street, Columbus Avenue and Rangeline Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Anderson", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "massachusetts",
+    stateName: "Massachusetts",
+    stateAbbr: "MA",
+    citySlug: "new-bedford",
+    cityName: "New Bedford",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in New Bedford, MA",
+    description:
+      "Garage door repair in New Bedford, MA — springs, cables, openers and salt-air doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "New Bedford garages sit on the South Coast in humid Atlantic air: salt air off Buzzards Bay, nor'easters every winter, heavy rain, and humid summers that swell timber doors. Doors here fight corrosion, storm debris and freeze-thaw cycles, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 New Bedford ZIP codes, from Downtown New Bedford and the Wharf to County Street, Acushnet Avenue, Buttonwood Park and Fort Taber Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by a nor'easter, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown New Bedford", "New Bedford Wharf", "County Street", "Purchase Street", "Acushnet Avenue", "Kempton Street", "North End", "South End", "West End", "Buttonwood Park", "Fort Taber Park", "Rockdale Avenue", "Church Street", "Union Street", "Cove Street", "Hathaway Road", "Dartmouth Street", "Nash Road", "River Road", "Riverside"],
+    zipSummary: "5 ZIP codes across New Bedford",
+    problemsHeading: "Garage Door Problems We Repair in New Bedford",
+    problemsIntro: "Salt air, nor'easters, humidity and heavy rain shape the failures New Bedford homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from Buzzards Bay corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Nor'easter-Dented Panels", text: "Nor'easters bring wind-blown debris that dents panels and bends tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Storm-Bent Tracks", text: "Sudden coastal storms bring wind-blown branches that bend tracks and dent panels, so a door that worked fine yesterday drags or jams today. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." }
+    ],
+    servicesIntro: "Every New Bedford visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in New Bedford include:",
+    services: garageServices,
+    localHeading: "Serving New Bedford Homeowners, Downtown to Fort Taber",
+    localParagraphs: [
+      "New Bedford garages range from older doors behind the North End, South End and West End homes to attached garages along County Street, Acushnet Avenue and Kempton Street. Older doors fight salt air and nor'easters; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our New Bedford coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of New Bedford do you cover for garage door repair?", answer: "We cover 5 New Bedford ZIP codes, including Downtown New Bedford, New Bedford Wharf, County Street, Purchase Street, Acushnet Avenue, Kempton Street, North End, South End, West End, Buttonwood Park, Fort Taber Park, Rockdale Avenue, Church Street, Union Street, Cove Street, Hathaway Road, Dartmouth Street, Nash Road, River Road and Riverside. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is rusting from the ocean air. What should I do?", answer: "Do not wait — a rusted spring or cable can snap without warning. Book an appointment or call (737) 347-0061 and a technician will inspect the lifting hardware, replace rusted parts, and explain how to protect the door from salt spray before any work starts." },
+      couponFaq,
+      bookingFaq("New Bedford", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "michigan",
+    stateName: "Michigan",
+    stateAbbr: "MI",
+    citySlug: "ann-arbor",
+    cityName: "Ann Arbor",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Ann Arbor, MI",
+    description:
+      "Garage door repair in Ann Arbor, MI — springs, cables, openers and snow-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Ann Arbor garages take a hard southeast Michigan winter: lake-effect snow, months of freezing temperatures, road salt tracked into the garage, and spring thaws that flood tracks and seals. Doors here cycle between deep cold and humid summer every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Ann Arbor ZIP codes, from Downtown Ann Arbor and the University of Michigan to Kerrytown, Burns Park, the Old West Side and North Campus. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Ann Arbor", "University of Michigan", "Main Street", "State Street", "Washtenaw Avenue", "Plymouth Road", "Huron Street", "Liberty Street", "Ann Arbor-Saline Road", "Jackson Avenue", "Kerrytown", "Burns Park", "Old West Side", "North Campus", "Packard Street", "Stadium Boulevard", "Eisenhower Parkway", "Briarwood", "Geddes Avenue", "Huron River"],
+    zipSummary: "5 ZIP codes across Ann Arbor",
+    problemsHeading: "Garage Door Problems We Repair in Ann Arbor",
+    problemsIntro: "Lake-effect snow, ice, road salt and freeze-thaw cycles shape the failures Ann Arbor homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Cold-Weather Opener Strain", text: "A sharp winter cold snap stiffens lubricant and contracts metal, so rollers bind and openers strain. A door that groans or stops halfway on a cold morning may only need a service — or it may be a spring about to fail. We test both separately to find the truth." }
+    ],
+    servicesIntro: "Every Ann Arbor visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Ann Arbor include:",
+    services: garageServices,
+    localHeading: "Serving Ann Arbor Homeowners, Downtown to North Campus",
+    localParagraphs: [
+      "Ann Arbor garages range from older doors behind the Old West Side, Burns Park and Kerrytown homes to attached garages along Washtenaw Avenue, Plymouth Road and Jackson Avenue. Older doors fight ice and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Ann Arbor coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Ann Arbor do you cover for garage door repair?", answer: "We cover 5 Ann Arbor ZIP codes, including Downtown Ann Arbor, University of Michigan, Main Street, State Street, Washtenaw Avenue, Plymouth Road, Huron Street, Liberty Street, Ann Arbor-Saline Road, Jackson Avenue, Kerrytown, Burns Park, Old West Side, North Campus, Packard Street, Stadium Boulevard, Eisenhower Parkway, Briarwood, Geddes Avenue and Huron River. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Ann Arbor", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "michigan",
+    stateName: "Michigan",
+    stateAbbr: "MI",
+    citySlug: "muskegon",
+    cityName: "Muskegon",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Muskegon, MI",
+    description:
+      "Garage door repair in Muskegon, MI — springs, cables, openers and lake-snow doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Muskegon garages sit on the Lake Michigan shore, where lake-effect snow buries driveways for months, cold snaps freeze doors to the floor, and road salt eats at springs and cables all winter. Doors here fight the heaviest snow in the state, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Muskegon ZIP codes, from Downtown Muskegon and Muskegon Lake to Lakeside, Muskegon Heights, Norton Shores and Pere Marquette Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door buried in lake-effect snow, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Muskegon", "Muskegon Lake", "Lake Michigan", "Western Avenue", "Sherman Boulevard", "Laketon Avenue", "Apple Avenue", "Henry Street", "Grand Haven Road", "Seaway Drive", "Muskegon Heights", "Lakeside", "Beachwood Park", "Pere Marquette Park", "Getty Street", "Hackley Avenue", "Terrace Street", "Norton Shores", "Roosevelt Park", "Whitehall Road"],
+    zipSummary: "5 ZIP codes across Muskegon",
+    problemsHeading: "Garage Door Problems We Repair in Muskegon",
+    problemsIntro: "Lake-effect snow, deep cold, road salt and lake humidity shape the failures Muskegon homeowners see most:",
+    problems: [
+      { title: "Lake-Effect Snow Build-Up", text: "Snow piled against the door and ice forming in the tracks bends rails and strains rollers, and meltwater refreezing overnight can seal the door to the floor. A door stuck in lake-effect snow should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Humidity and Rust on Lakeside Doors", text: "Lake humidity feeds rust on steel hardware and swells wooden doors, so a lakeside door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Muskegon visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Muskegon include:",
+    services: garageServices,
+    localHeading: "Serving Muskegon Homeowners, Downtown to Pere Marquette Park",
+    localParagraphs: [
+      "Muskegon garages range from older doors behind Downtown, Lakeside and Muskegon Heights homes to attached garages in Norton Shores, Roosevelt Park and along Sherman Boulevard. Older doors fight lake-effect snow and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Muskegon coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Muskegon do you cover for garage door repair?", answer: "We cover 5 Muskegon ZIP codes, including Downtown Muskegon, Muskegon Lake, Lake Michigan, Western Avenue, Sherman Boulevard, Laketon Avenue, Apple Avenue, Henry Street, Grand Haven Road, Seaway Drive, Muskegon Heights, Lakeside, Beachwood Park, Pere Marquette Park, Getty Street, Hackley Avenue, Terrace Street, Norton Shores, Roosevelt Park and Whitehall Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is buried in lake-effect snow. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Muskegon", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "michigan",
+    stateName: "Michigan",
+    stateAbbr: "MI",
+    citySlug: "warren",
+    cityName: "Warren",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Warren, MI",
+    description:
+      "Garage door repair in Warren, MI — springs, cables, openers and ice-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Warren garages take a hard southeast Michigan winter: lake-effect snow, months of freezing temperatures, road salt tracked into the garage, and spring thaws that flood tracks and seals. Doors here cycle between deep cold and humid summer every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Warren ZIP codes, from Warren City Square and the General Motors Technical Center to Van Dyke Avenue, Hoover Road, Mound Road and Center Line. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Van Dyke Avenue", "Hoover Road", "12 Mile Road", "13 Mile Road", "14 Mile Road", "Mound Road", "Ryan Road", "Schoenherr Road", "Dequindre Road", "Center Line", "Warren City Square", "General Motors Technical Center", "Groesbeck Highway", "Chicago Road", "Toepfer Drive", "Martin Road", "Stephens Road", "Frazho Road", "Bunert Road", "Warren Civic Center"],
+    zipSummary: "5 ZIP codes across Warren",
+    problemsHeading: "Garage Door Problems We Repair in Warren",
+    problemsIntro: "Lake-effect snow, ice, road salt and freeze-thaw cycles shape the failures Warren homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Cold-Weather Opener Strain", text: "A sharp winter cold snap stiffens lubricant and contracts metal, so rollers bind and openers strain. A door that groans or stops halfway on a cold morning may only need a service — or it may be a spring about to fail. We test both separately to find the truth." }
+    ],
+    servicesIntro: "Every Warren visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Warren include:",
+    services: garageServices,
+    localHeading: "Serving Warren Homeowners, Van Dyke Avenue to Center Line",
+    localParagraphs: [
+      "Warren garages range from older doors behind Center Line and Chicago Road homes to large attached garages along Van Dyke Avenue, Hoover Road and Mound Road. Older doors fight ice and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Warren coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Warren do you cover for garage door repair?", answer: "We cover 5 Warren ZIP codes, including Van Dyke Avenue, Hoover Road, 12 Mile Road, 13 Mile Road, 14 Mile Road, Mound Road, Ryan Road, Schoenherr Road, Dequindre Road, Center Line, Warren City Square, General Motors Technical Center, Groesbeck Highway, Chicago Road, Toepfer Drive, Martin Road, Stephens Road, Frazho Road, Bunert Road and Warren Civic Center. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Warren", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "ohio",
+    stateName: "Ohio",
+    stateAbbr: "OH",
+    citySlug: "springfield",
+    cityName: "Springfield",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Springfield, OH",
+    description:
+      "Garage door repair in Springfield, OH — springs, cables, openers and freeze-thaw doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Springfield garages take a west-central Ohio year: freeze-thaw winters with snow and ice off Buck Creek, spring storms rolling in off the plains, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Springfield ZIP codes, from Downtown Springfield and Wittenberg University to Bechtle Avenue, Snyder Park, Southgate and Ferncliff. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door sticking after a freeze, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Springfield", "Wittenberg University", "Main Street", "High Street", "Bechtle Avenue", "Columbus Avenue", "Limestone Street", "Fountain Avenue", "North Street", "East Street", "Snyder Park", "Buck Creek State Park", "Clark State College", "Upper Valley Mall area", "Ridgewood", "Southgate", "Sunset Avenue", "Ferncliff", "State Route 72", "Leffel Lane"],
+    zipSummary: "5 ZIP codes across Springfield",
+    problemsHeading: "Garage Door Problems We Repair in Springfield",
+    problemsIntro: "Freeze-thaw winters, snow, clay soil and spring storms shape the failures Springfield homeowners see most:",
+    problems: [
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Springs Snapped by Cold Snaps", text: "Sharp swings between mild days and freezing nights fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Snow and Ice Build-Up", text: "Snow piled against the door and ice forming in the tracks bends rails and strains rollers, and meltwater refreezing overnight can seal the door to the floor. A door stuck in ice should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Ageing Hardware in Older Homes", text: "Many Springfield garages still run their original springs, cables and openers, and decades of freeze-thaw cycles wear them out. A yearly inspection of the lifting hardware catches rust and fatigue before a cable or spring snaps without warning." }
+    ],
+    servicesIntro: "Every Springfield visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Springfield include:",
+    services: garageServices,
+    localHeading: "Serving Springfield Homeowners, Downtown to Snyder Park",
+    localParagraphs: [
+      "Springfield garages range from older doors behind Downtown, Southgate and Ferncliff homes to attached garages along Bechtle Avenue, Columbus Avenue and Limestone Street. Older doors fight freeze-thaw cycles and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Springfield coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Springfield do you cover for garage door repair?", answer: "We cover 5 Springfield ZIP codes, including Downtown Springfield, Wittenberg University, Main Street, High Street, Bechtle Avenue, Columbus Avenue, Limestone Street, Fountain Avenue, North Street, East Street, Snyder Park, Buck Creek State Park, Clark State College, Upper Valley Mall area, Ridgewood, Southgate, Sunset Avenue, Ferncliff, State Route 72 and Leffel Lane. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is sticking after a freeze. What should I do?", answer: "Do not force it — ice in the tracks or a bent rail can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Springfield", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "ohio",
+    stateName: "Ohio",
+    stateAbbr: "OH",
+    citySlug: "trotwood",
+    cityName: "Trotwood",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Trotwood, OH",
+    description:
+      "Garage door repair in Trotwood, OH — springs, cables, openers and ice-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Trotwood garages take a Dayton-area Ohio year: freeze-thaw winters with snow and ice, spring storms rolling up Wolf Creek, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Trotwood ZIP codes, from Salem Avenue and Main Street to Shiloh Springs Road, Westbrook Road, Olive Road and Wolf Creek Pike. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door sticking after a freeze, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Trotwood", "Salem Avenue", "Main Street", "Westbrook Road", "Olive Road", "Shiloh Springs Road", "Free Pike", "Union Road", "Wolf Creek Pike", "Little Richmond Road", "Gettysburg Avenue", "Trotwood-Madison High School", "Englewood", "Clayton", "Hoke Road", "Denlinger Road", "Old Salem Road", "Brookville", "Sycamore Woods", "Madison Township"],
+    zipSummary: "5 ZIP codes across Trotwood",
+    problemsHeading: "Garage Door Problems We Repair in Trotwood",
+    problemsIntro: "Freeze-thaw winters, snow, road salt and spring storms shape the failures Trotwood homeowners see most:",
+    problems: [
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Cold Snaps", text: "Sharp swings between mild days and freezing nights fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Storm-Dented Panels", text: "Spring storms bring wind-blown branches that dent panels and bend tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." }
+    ],
+    servicesIntro: "Every Trotwood visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Trotwood include:",
+    services: garageServices,
+    localHeading: "Serving Trotwood Homeowners, Salem Avenue to Wolf Creek",
+    localParagraphs: [
+      "Trotwood garages range from older doors behind Salem Avenue and Main Street homes to attached garages along Shiloh Springs Road, Westbrook Road and Olive Road. Older doors fight freeze-thaw cycles and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Trotwood coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Trotwood do you cover for garage door repair?", answer: "We cover 5 Trotwood ZIP codes, including Trotwood, Salem Avenue, Main Street, Westbrook Road, Olive Road, Shiloh Springs Road, Free Pike, Union Road, Wolf Creek Pike, Little Richmond Road, Gettysburg Avenue, Trotwood-Madison High School, Englewood, Clayton, Hoke Road, Denlinger Road, Old Salem Road, Brookville, Sycamore Woods and Madison Township. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is sticking after a freeze. What should I do?", answer: "Do not force it — ice in the tracks or a bent rail can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Trotwood", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "oklahoma",
+    stateName: "Oklahoma",
+    stateAbbr: "OK",
+    citySlug: "edmond",
+    cityName: "Edmond",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Edmond, OK",
+    description:
+      "Garage door repair in Edmond, OK — springs, cables, openers and hail-damaged doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Edmond garages take the full Oklahoma year: triple-digit summer heat, spring hail and tornado season, and winter ice storms that seize springs and rollers overnight. Doors here cycle hard between seasons, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Edmond ZIP codes, from Downtown Edmond and the University of Central Oklahoma to Danforth Road, Kelly Avenue, Santa Fe Avenue and Arcadia Lake. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the summer heat, a panel dented by hail, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Edmond", "University of Central Oklahoma", "Broadway Avenue", "Danforth Road", "2nd Street", "Kelly Avenue", "Santa Fe Avenue", "Boulevard", "Edmond Road", "Chisholm Creek", "Mitch Park", "Hafer Park", "Spring Creek", "Covell Road", "Coffee Creek Road", "Bryant Avenue", "Coltrane Road", "Waterloo Road", "I-35", "Arcadia Lake"],
+    zipSummary: "5 ZIP codes across Edmond",
+    problemsHeading: "Garage Door Problems We Repair in Edmond",
+    problemsIntro: "Oklahoma heat, hail, tornado-season storms and winter ice shape the failures Edmond homeowners see most:",
+    problems: [
+      { title: "Hail-Dented Panels", text: "Spring hailstorms dent steel panels and knock tracks out of alignment across Edmond. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Heat-Strained Springs", text: "Long stretches above 100 degrees bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Tornado-Season Storm Damage", text: "Severe spring storms bring wind-blown branches that bend tracks and dent panels, so a door that worked fine yesterday drags or jams today. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Ice-Storm Seizures", text: "A winter ice storm coats springs, cables and rollers in ice, so the door groans or stops halfway on a freezing morning. A door stuck in ice should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Opener Sensor Faults", text: "Dust and heat play havoc with opener safety sensors, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." }
+    ],
+    servicesIntro: "Every Edmond visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Edmond include:",
+    services: garageServices,
+    localHeading: "Serving Edmond Homeowners, Downtown to Arcadia Lake",
+    localParagraphs: [
+      "Edmond garages range from older doors behind Downtown and Boulevard homes to large attached garages in Chisholm Creek, Spring Creek and along Danforth Road. Older doors fight heat and hail; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Edmond coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Edmond do you cover for garage door repair?", answer: "We cover 5 Edmond ZIP codes, including Downtown Edmond, University of Central Oklahoma, Broadway Avenue, Danforth Road, 2nd Street, Kelly Avenue, Santa Fe Avenue, Boulevard, Edmond Road, Chisholm Creek, Mitch Park, Hafer Park, Spring Creek, Covell Road, Coffee Creek Road, Bryant Avenue, Coltrane Road, Waterloo Road, I-35 and Arcadia Lake. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is stuck after a hailstorm. What should I do?", answer: "Do not force it — a hail-dented panel or bent track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will inspect the panels, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Edmond", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "rhode-island",
+    stateName: "Rhode Island",
+    stateAbbr: "RI",
+    citySlug: "cranston",
+    cityName: "Cranston",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Cranston, RI",
+    description:
+      "Garage door repair in Cranston, RI — springs, cables, openers and salt-air doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Cranston garages sit in Rhode Island coastal air: salt air off Narragansett Bay, nor'easters every winter, heavy rain, and humid summers that swell timber doors. Doors here fight corrosion, storm debris and freeze-thaw cycles, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Cranston ZIP codes, from Park Avenue and Cranston Street to Garden City, Edgewood, Oaklawn and Pawtuxet Village. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by a nor'easter, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Cranston", "Park Avenue", "Cranston Street", "Reservoir Avenue", "Pontiac Avenue", "Broad Street", "Warwick Avenue", "Garden City", "Edgewood", "Meshanticut Park", "Cranston East", "Cranston West", "Oaklawn", "Auburn", "Knightsville", "Rolfe Square", "Pawtuxet Village", "Phenix Avenue", "Atwood Avenue", "Dyer Avenue"],
+    zipSummary: "5 ZIP codes across Cranston",
+    problemsHeading: "Garage Door Problems We Repair in Cranston",
+    problemsIntro: "Salt air, nor'easters, humidity and freeze-thaw cycles shape the failures Cranston homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from Narragansett Bay corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Nor'easter-Dented Panels", text: "Nor'easters bring wind-blown debris that dents panels and bends tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Cranston visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Cranston include:",
+    services: garageServices,
+    localHeading: "Serving Cranston Homeowners, Garden City to Pawtuxet Village",
+    localParagraphs: [
+      "Cranston garages range from older doors behind Edgewood, Auburn and Knightsville homes to attached garages in Garden City, Oaklawn and along Park Avenue. Older doors fight salt air and nor'easters; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Cranston coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Cranston do you cover for garage door repair?", answer: "We cover 5 Cranston ZIP codes, including Cranston, Park Avenue, Cranston Street, Reservoir Avenue, Pontiac Avenue, Broad Street, Warwick Avenue, Garden City, Edgewood, Meshanticut Park, Cranston East, Cranston West, Oaklawn, Auburn, Knightsville, Rolfe Square, Pawtuxet Village, Phenix Avenue, Atwood Avenue and Dyer Avenue. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is rusting from the ocean air. What should I do?", answer: "Do not wait — a rusted spring or cable can snap without warning. Book an appointment or call (737) 347-0061 and a technician will inspect the lifting hardware, replace rusted parts, and explain how to protect the door from salt spray before any work starts." },
+      couponFaq,
+      bookingFaq("Cranston", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "south-carolina",
+    stateName: "South Carolina",
+    stateAbbr: "SC",
+    citySlug: "myrtle-beach",
+    cityName: "Myrtle Beach",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Myrtle Beach, SC",
+    description:
+      "Garage door repair in Myrtle Beach, SC — springs, cables, openers and salt-air doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Myrtle Beach garages sit on the Grand Strand in humid Atlantic air: salt air, summer downpours, sandy soil, and hurricane season every year. Doors here fight corrosion, humidity and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Myrtle Beach ZIP codes, from the Boardwalk and Ocean Boulevard to Market Common, Carolina Forest, Grande Dunes and Socastee. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Myrtle Beach Boardwalk", "Ocean Boulevard", "Kings Highway", "Coastal Grand Mall", "Market Common", "Carolina Forest", "Grande Dunes", "North Myrtle Beach", "Surfside Beach", "Broadway at the Beach", "Seaboard Street", "Robert Grissom Parkway", "Highway 501", "Highway 17 Bypass", "Socastee", "Forestbrook", "Palmetto Pointe", "Barefoot Landing", "Myrtle Beach State Park", "Myrtle Square"],
+    zipSummary: "5 ZIP codes across Myrtle Beach",
+    problemsHeading: "Garage Door Problems We Repair in Myrtle Beach",
+    problemsIntro: "Salt air, humidity, hurricanes and sandy soil shape the failures Myrtle Beach homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from the coast corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Hurricane-Dented Panels", text: "Hurricanes and tropical storms bring wind-blown debris that dents panels and bends tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Sandy-Soil Track Shift", text: "Myrtle Beach's sandy soil shifts under garage floors and foundations, and a track that drifts even slightly makes the door drag, rattle or jam. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy summer downpours flood garage floors and leave tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." }
+    ],
+    servicesIntro: "Every Myrtle Beach visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Myrtle Beach include:",
+    services: garageServices,
+    localHeading: "Serving Myrtle Beach Homeowners, the Boardwalk to Carolina Forest",
+    localParagraphs: [
+      "Myrtle Beach garages range from older doors behind Ocean Boulevard and Seaboard Street homes to attached garages in Carolina Forest, Grande Dunes and Socastee. Older doors fight salt air and humidity; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Myrtle Beach coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Myrtle Beach do you cover for garage door repair?", answer: "We cover 5 Myrtle Beach ZIP codes, including Myrtle Beach Boardwalk, Ocean Boulevard, Kings Highway, Coastal Grand Mall, Market Common, Carolina Forest, Grande Dunes, North Myrtle Beach, Surfside Beach, Broadway at the Beach, Seaboard Street, Robert Grissom Parkway, Highway 501, Highway 17 Bypass, Socastee, Forestbrook, Palmetto Pointe, Barefoot Landing, Myrtle Beach State Park and Myrtle Square. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door was hit by storm debris. What should I do?", answer: "Do not force it — a dented panel or bent track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will inspect the panels, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Myrtle Beach", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "humble",
+    cityName: "Humble",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Humble, TX",
+    description:
+      "Garage door repair in Humble, TX — springs, cables, openers and heat-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Humble garages take the full Houston-area year: triple-digit summer heat and Gulf humidity, spring hail, and heavy rain that floods garage floors. Doors here cycle hard between heat and storms, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Humble ZIP codes, from Downtown Humble and Main Street to FM 1960, Will Clayton Parkway, Kingwood and Lake Houston. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the summer heat, a panel dented by hail, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Humble", "Main Street", "Atascocita Road", "Will Clayton Parkway", "FM 1960", "Wilson Road", "Deerbrook Mall area", "Humble Parkway", "Aldine-Bender Road", "Rankin Road", "Hirsch Road", "Eastex Freeway", "Lake Houston", "Lake Houston Parkway", "Kingwood", "Fall Creek", "Elm Grove", "Timber Forest Drive", "Kenswick", "Bens Branch"],
+    zipSummary: "5 ZIP codes across Humble",
+    problemsHeading: "Garage Door Problems We Repair in Humble",
+    problemsIntro: "Houston-area heat, Gulf humidity, hail and flooding shape the failures Humble homeowners see most:",
+    problems: [
+      { title: "Heat-Strained Springs", text: "Long stretches above 100 degrees bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Hail-Dented Panels", text: "Spring hailstorms dent steel panels and knock tracks out of alignment across Humble. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid Gulf summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Flood-Damaged Hardware", text: "Heavy rain floods garage floors and leaves tracks and bottom brackets sitting in water, which rusts rollers and weakens the door. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Opener Sensor Faults", text: "Dust and heat play havoc with opener safety sensors, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." }
+    ],
+    servicesIntro: "Every Humble visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Humble include:",
+    services: garageServices,
+    localHeading: "Serving Humble Homeowners, Downtown to Kingwood",
+    localParagraphs: [
+      "Humble garages range from older doors behind Downtown and Main Street homes to large attached garages in Kingwood, Fall Creek and along FM 1960. Older doors fight heat and hail; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Humble coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Humble do you cover for garage door repair?", answer: "We cover 5 Humble ZIP codes, including Downtown Humble, Main Street, Atascocita Road, Will Clayton Parkway, FM 1960, Wilson Road, Deerbrook Mall area, Humble Parkway, Aldine-Bender Road, Rankin Road, Hirsch Road, Eastex Freeway, Lake Houston, Lake Houston Parkway, Kingwood, Fall Creek, Elm Grove, Timber Forest Drive, Kenswick and Bens Branch. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging after a hailstorm. What should I do?", answer: "Do not force it — a hail-dented panel or bent track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will inspect the panels, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Humble", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "texas",
+    stateName: "Texas",
+    stateAbbr: "TX",
+    citySlug: "mesquite",
+    cityName: "Mesquite",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Mesquite, TX",
+    description:
+      "Garage door repair in Mesquite, TX — springs, cables, openers and hail-damaged doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Mesquite garages take the full North Texas year: triple-digit summer heat, spring hail and sudden severe storms, and winter nights cold enough to stiffen springs and seize rollers. Doors here cycle hard between seasons, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Mesquite ZIP codes, from Downtown Mesquite and Town East Mall to Gus Thomasson Road, Galloway Avenue, the Mesquite Rodeo and Interstate 635. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the summer heat, a panel dented by hail, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Mesquite", "Town East Mall", "Gus Thomasson Road", "Galloway Avenue", "US Highway 80", "Belt Line Road", "Military Parkway", "Oates Drive", "Skyline Drive", "Peachtree Road", "Pioneer Road", "Faithon P Lucas Boulevard", "Lawson Road", "Mesquite Rodeo", "Mesquite Arena", "IH-30", "LBJ Freeway", "Interstate 635", "Kearney Street", "Gross Road"],
+    zipSummary: "5 ZIP codes across Mesquite",
+    problemsHeading: "Garage Door Problems We Repair in Mesquite",
+    problemsIntro: "North Texas heat, hail, storms and winter cold snaps shape the failures Mesquite homeowners see most:",
+    problems: [
+      { title: "Hail-Dented Panels", text: "Spring hailstorms dent steel panels and knock tracks out of alignment across Mesquite. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Heat-Strained Springs", text: "Long stretches above 100 degrees bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Storm-Bent Tracks", text: "Sudden severe storms bring wind-blown branches that bend tracks and dent panels, so a door that worked fine yesterday drags or jams today. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Cold-Snap Seizures", text: "A sharp winter cold snap stiffens lubricant and contracts metal, so rollers bind and openers strain. A door that groans or stops halfway on a cold morning may only need a service — or it may be a spring about to fail. We test both separately to find the truth." },
+      { title: "Clay-Soil Track Shift", text: "Mesquite's shifting clay soil moves foundations and garage floors over time, and a track that drifts even slightly makes the door drag, rattle or jam. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Mesquite visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Mesquite include:",
+    services: garageServices,
+    localHeading: "Serving Mesquite Homeowners, Downtown to Town East",
+    localParagraphs: [
+      "Mesquite garages range from older doors behind Downtown and Military Parkway homes to large attached garages near Town East Mall, the Mesquite Rodeo and along Gus Thomasson Road. Older doors fight heat and hail; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Mesquite coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Mesquite do you cover for garage door repair?", answer: "We cover 5 Mesquite ZIP codes, including Downtown Mesquite, Town East Mall, Gus Thomasson Road, Galloway Avenue, US Highway 80, Belt Line Road, Military Parkway, Oates Drive, Skyline Drive, Peachtree Road, Pioneer Road, Faithon P Lucas Boulevard, Lawson Road, Mesquite Rodeo, Mesquite Arena, IH-30, LBJ Freeway, Interstate 635, Kearney Street and Gross Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging after a hailstorm. What should I do?", answer: "Do not force it — a hail-dented panel or bent track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will inspect the panels, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Mesquite", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "virginia",
+    stateName: "Virginia",
+    stateAbbr: "VA",
+    citySlug: "charlottesville",
+    cityName: "Charlottesville",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Charlottesville, VA",
+    description:
+      "Garage door repair in Charlottesville, VA — springs, cables, openers and rain-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Charlottesville garages sit in the Blue Ridge foothills, where heavy rain, mountain humidity and steep streets shape every door. Summer downpours soak timber and hardware, spring pollen coats tracks and rollers, and cold snaps in the valleys stiffen springs. Doors here cycle between wet and cold every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Charlottesville ZIP codes, from Downtown Charlottesville and the University of Virginia to The Corner, Barracks Road, Pantops and Rio Road. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging after heavy rain, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Charlottesville", "University of Virginia", "The Corner", "Barracks Road", "Emmet Street", "Ivy Road", "Rio Road", "Pantops", "Preston Avenue", "West Main Street", "East High Street", "Fontaine Avenue", "Hydraulic Road", "Fifth Street", "Free Bridge", "Rivanna River", "McIntire Park", "Biscuit Run", "Fry's Spring", "Lewis Mountain"],
+    zipSummary: "5 ZIP codes across Charlottesville",
+    problemsHeading: "Garage Door Problems We Repair in Charlottesville",
+    problemsIntro: "Foothill rain, humidity, steep streets and cold snaps shape the failures Charlottesville homeowners see most:",
+    problems: [
+      { title: "Rain-Swollen Doors", text: "Heavy foothill rain swells wooden doors and corrodes steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Pollen and Debris in Tracks", text: "Spring pollen and leaves from Charlottesville's tree canopy collect in tracks and around rollers, grinding hardware down faster than in open suburbs. A yearly clean-and-lubricate service keeps rollers and tracks clear and the door running quietly." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Springs Snapped by Cold Snaps", text: "Sharp swings between mild foothill days and freezing valley nights fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Ice and Snow Build-Up", text: "Snow piled against the door and ice forming in the tracks bends rails and strains rollers, and meltwater refreezing overnight can seal the door to the floor. A door stuck in ice should never be forced — we free it safely and check the seal, tracks and opener before it runs again." }
+    ],
+    servicesIntro: "Every Charlottesville visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Charlottesville include:",
+    services: garageServices,
+    localHeading: "Serving Charlottesville Homeowners, Downtown to Pantops",
+    localParagraphs: [
+      "Charlottesville garages range from older doors behind The Corner, Fry's Spring and Lewis Mountain homes to attached garages in Pantops, Biscuit Run and along Barracks Road. Older doors fight rain and humidity; steep-street doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Charlottesville coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Charlottesville do you cover for garage door repair?", answer: "We cover 5 Charlottesville ZIP codes, including Downtown Charlottesville, University of Virginia, The Corner, Barracks Road, Emmet Street, Ivy Road, Rio Road, Pantops, Preston Avenue, West Main Street, East High Street, Fontaine Avenue, Hydraulic Road, Fifth Street, Free Bridge, Rivanna River, McIntire Park, Biscuit Run, Fry's Spring and Lewis Mountain. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging after heavy foothill rain. What should I do?", answer: "Do not force it — a rain-swollen door or debris in the tracks can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Charlottesville", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "washington",
+    stateName: "Washington",
+    stateAbbr: "WA",
+    citySlug: "everett",
+    cityName: "Everett",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Everett, WA",
+    description:
+      "Garage door repair in Everett, WA — springs, cables, openers and rain-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Everett garages live in Pacific Northwest rain: months of drizzle off Puget Sound, damp mild winters, and moss and mould growing on anything left unsealed. Doors here fight moisture, rust and swollen timber every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Everett ZIP codes, from Downtown Everett and the Port of Everett to Colby Avenue, Evergreen Way, Silver Lake and Everett Mall. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the damp, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Everett", "Port of Everett", "Everett Mall", "Colby Avenue", "Broadway Avenue", "Evergreen Way", "Casino Road", "Mukilteo Boulevard", "Rucker Avenue", "Hewitt Avenue", "Marine View Drive", "Everett Avenue", "112th Street", "Silver Lake", "Lowell", "Riverside", "South Everett", "Port Gardner Bay", "Forest Park", "Everett Station"],
+    zipSummary: "5 ZIP codes across Everett",
+    problemsHeading: "Garage Door Problems We Repair in Everett",
+    problemsIntro: "Steady rain, damp winters and Puget Sound moisture shape the failures Everett homeowners see most:",
+    problems: [
+      { title: "Rain-Swollen Doors", text: "Months of drizzle swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rust and Corrosion", text: "Constant damp eats at springs, cables and hinges faster than in dry climates. A rusted cable or spring is a safety risk — it can snap without warning — so a yearly inspection of the lifting hardware is worth doing before winter." },
+      { title: "Moss and Mould Build-Up", text: "Moss grows on door seals, tracks and opener housings through the wet season, and mould on a wooden door traps moisture against the timber. Cleaning the seals and tracks and resealing timber keeps the door running freely and the garage dry." },
+      { title: "Springs Snapped by Cold Snaps", text: "Sharp swings between mild damp and freezing nights fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Opener Sensor Faults", text: "Damp and condensation play havoc with opener safety sensors, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." }
+    ],
+    servicesIntro: "Every Everett visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Everett include:",
+    services: garageServices,
+    localHeading: "Serving Everett Homeowners, Downtown to Silver Lake",
+    localParagraphs: [
+      "Everett garages range from older doors behind Downtown, Lowell and Riverside homes to attached garages in Silver Lake, South Everett and along Evergreen Way. Older doors fight rain and rust; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Everett coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Everett do you cover for garage door repair?", answer: "We cover 5 Everett ZIP codes, including Downtown Everett, Port of Everett, Everett Mall, Colby Avenue, Broadway Avenue, Evergreen Way, Casino Road, Mukilteo Boulevard, Rucker Avenue, Hewitt Avenue, Marine View Drive, Everett Avenue, 112th Street, Silver Lake, Lowell, Riverside, South Everett, Port Gardner Bay, Forest Park and Everett Station. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the rain. What should I do?", answer: "Do not force it — a rain-swollen door or rusted roller can jam the tracks and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Everett", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "washington",
+    stateName: "Washington",
+    stateAbbr: "WA",
+    citySlug: "lakewood",
+    cityName: "Lakewood",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Lakewood, WA",
+    description:
+      "Garage door repair in Lakewood, WA — springs, cables, openers and rain-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Lakewood garages live in Pacific Northwest rain: months of drizzle around American Lake and Gravelly Lake, damp mild winters, and moss and mould growing on anything left unsealed. Doors here fight moisture, rust and swollen timber every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Lakewood ZIP codes, from Lakewood Towne Center and Gravelly Lake Drive to Bridgeport Way, Steilacoom Boulevard, Tillicum and Fort Steilacoom Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the damp, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Lakewood Towne Center", "Gravelly Lake Drive", "Bridgeport Way", "Steilacoom Boulevard", "112th Street", "Custer Road", "100th Street", "American Lake", "Fort Steilacoom Park", "Waughop Lake", "Lake City", "Tillicum", "Woodbrook", "South Tacoma Way", "Pacific Highway", "108th Street", "Lakewood Playhouse", "Chambers Creek Road", "Phillips Road", "Military Road"],
+    zipSummary: "5 ZIP codes across Lakewood",
+    problemsHeading: "Garage Door Problems We Repair in Lakewood",
+    problemsIntro: "Steady rain, damp winters and lake moisture shape the failures Lakewood homeowners see most:",
+    problems: [
+      { title: "Rain-Swollen Doors", text: "Months of drizzle swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rust and Corrosion", text: "Constant damp eats at springs, cables and hinges faster than in dry climates. A rusted cable or spring is a safety risk — it can snap without warning — so a yearly inspection of the lifting hardware is worth doing before winter." },
+      { title: "Moss and Mould Build-Up", text: "Moss grows on door seals, tracks and opener housings through the wet season, and mould on a wooden door traps moisture against the timber. Cleaning the seals and tracks and resealing timber keeps the door running freely and the garage dry." },
+      { title: "Cold-Snap Spring Failures", text: "Sharp swings between mild damp and freezing nights fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Opener Sensor Faults", text: "Damp and condensation play havoc with opener safety sensors, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." }
+    ],
+    servicesIntro: "Every Lakewood visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Lakewood include:",
+    services: garageServices,
+    localHeading: "Serving Lakewood Homeowners, Towne Center to Tillicum",
+    localParagraphs: [
+      "Lakewood garages range from older doors behind Tillicum, Woodbrook and Lake City homes to attached garages around American Lake, Gravelly Lake Drive and Steilacoom Boulevard. Older doors fight rain and rust; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Lakewood coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Lakewood do you cover for garage door repair?", answer: "We cover 5 Lakewood ZIP codes, including Lakewood Towne Center, Gravelly Lake Drive, Bridgeport Way, Steilacoom Boulevard, 112th Street, Custer Road, 100th Street, American Lake, Fort Steilacoom Park, Waughop Lake, Lake City, Tillicum, Woodbrook, South Tacoma Way, Pacific Highway, 108th Street, Lakewood Playhouse, Chambers Creek Road, Phillips Road and Military Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the rain. What should I do?", answer: "Do not force it — a rain-swollen door or rusted roller can jam the tracks and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Lakewood", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "washington",
+    stateName: "Washington",
+    stateAbbr: "WA",
+    citySlug: "puyallup",
+    cityName: "Puyallup",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Puyallup, WA",
+    description:
+      "Garage door repair in Puyallup, WA — springs, cables, openers and rain-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Puyallup garages live in Pacific Northwest rain: months of drizzle down the Puyallup River valley, damp mild winters, and moss and mould growing on anything left unsealed. Doors here fight moisture, rust and swollen timber every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Puyallup ZIP codes, from Downtown Puyallup and the Washington State Fairgrounds to Meridian Avenue, South Hill, Pioneer Avenue and Bradley Lake Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the damp, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Puyallup", "Washington State Fairgrounds", "Meridian Avenue", "Pioneer Avenue", "River Road", "9th Avenue", "Valley Avenue", "South Hill", "North Puyallup", "Bradley Lake Park", "Puyallup River", "Canyon Road", "Shaw Road", "Fruitland", "Pioneer Park", "7th Avenue", "3rd Street", "5th Street", "Sunrise Boulevard", "Stewart Avenue"],
+    zipSummary: "5 ZIP codes across Puyallup",
+    problemsHeading: "Garage Door Problems We Repair in Puyallup",
+    problemsIntro: "Steady rain, damp winters and river-valley moisture shape the failures Puyallup homeowners see most:",
+    problems: [
+      { title: "Rain-Swollen Doors", text: "Months of drizzle swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rust and Corrosion", text: "Constant damp eats at springs, cables and hinges faster than in dry climates. A rusted cable or spring is a safety risk — it can snap without warning — so a yearly inspection of the lifting hardware is worth doing before winter." },
+      { title: "Moss and Mould Build-Up", text: "Moss grows on door seals, tracks and opener housings through the wet season, and mould on a wooden door traps moisture against the timber. Cleaning the seals and tracks and resealing timber keeps the door running freely and the garage dry." },
+      { title: "River-Valley Flooding", text: "Heavy rain floods garage floors along the Puyallup River valley and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Opener Sensor Faults", text: "Damp and condensation play havoc with opener safety sensors, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." }
+    ],
+    servicesIntro: "Every Puyallup visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Puyallup include:",
+    services: garageServices,
+    localHeading: "Serving Puyallup Homeowners, Downtown to South Hill",
+    localParagraphs: [
+      "Puyallup garages range from older doors behind Downtown, Fruitland and North Puyallup homes to attached garages in South Hill, Sunrise and along Meridian Avenue. Older doors fight rain and rust; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Puyallup coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Puyallup do you cover for garage door repair?", answer: "We cover 5 Puyallup ZIP codes, including Downtown Puyallup, Washington State Fairgrounds, Meridian Avenue, Pioneer Avenue, River Road, 9th Avenue, Valley Avenue, South Hill, North Puyallup, Bradley Lake Park, Puyallup River, Canyon Road, Shaw Road, Fruitland, Pioneer Park, 7th Avenue, 3rd Street, 5th Street, Sunrise Boulevard and Stewart Avenue. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the rain. What should I do?", answer: "Do not force it — a rain-swollen door or rusted roller can jam the tracks and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Puyallup", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "washington",
+    stateName: "Washington",
+    stateAbbr: "WA",
+    citySlug: "renton",
+    cityName: "Renton",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Renton, WA",
+    description:
+      "Garage door repair in Renton, WA — springs, cables, openers and rain-worn doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Renton garages live in Pacific Northwest rain: months of drizzle off Lake Washington and the Cedar River, damp mild winters, and moss and mould growing on anything left unsealed. Doors here fight moisture, rust and swollen timber every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Renton ZIP codes, from Downtown Renton and Renton Landing to Rainier Avenue, Benson Road, the Highlands and Kennydale. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the damp, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Renton", "Renton Landing", "Rainier Avenue", "Benson Road", "Talbot Road", "Lind Avenue", "Grady Way", "Sunset Boulevard", "Northeast 4th Street", "The Highlands", "Kennydale", "Fairwood", "Lake Washington", "Cedar River", "Gene Coulon Park", "Liberty Park", "Maple Valley Highway", "Jones Avenue", "Park Avenue North", "Boeing Renton"],
+    zipSummary: "5 ZIP codes across Renton",
+    problemsHeading: "Garage Door Problems We Repair in Renton",
+    problemsIntro: "Steady rain, damp winters and lake moisture shape the failures Renton homeowners see most:",
+    problems: [
+      { title: "Rain-Swollen Doors", text: "Months of drizzle swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rust and Corrosion", text: "Constant damp eats at springs, cables and hinges faster than in dry climates. A rusted cable or spring is a safety risk — it can snap without warning — so a yearly inspection of the lifting hardware is worth doing before winter." },
+      { title: "Moss and Mould Build-Up", text: "Moss grows on door seals, tracks and opener housings through the wet season, and mould on a wooden door traps moisture against the timber. Cleaning the seals and tracks and resealing timber keeps the door running freely and the garage dry." },
+      { title: "Cold-Snap Spring Failures", text: "Sharp swings between mild damp and freezing nights fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Opener Sensor Faults", text: "Damp and condensation play havoc with opener safety sensors, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." }
+    ],
+    servicesIntro: "Every Renton visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Renton include:",
+    services: garageServices,
+    localHeading: "Serving Renton Homeowners, Downtown to Fairwood",
+    localParagraphs: [
+      "Renton garages range from older doors behind Downtown, Kennydale and Liberty Park homes to attached garages in the Highlands, Fairwood and along Benson Road. Older doors fight rain and rust; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Renton coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Renton do you cover for garage door repair?", answer: "We cover 5 Renton ZIP codes, including Downtown Renton, Renton Landing, Rainier Avenue, Benson Road, Talbot Road, Lind Avenue, Grady Way, Sunset Boulevard, Northeast 4th Street, The Highlands, Kennydale, Fairwood, Lake Washington, Cedar River, Gene Coulon Park, Liberty Park, Maple Valley Highway, Jones Avenue, Park Avenue North and Boeing Renton. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the rain. What should I do?", answer: "Do not force it — a rain-swollen door or rusted roller can jam the tracks and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Renton", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "wisconsin",
+    stateName: "Wisconsin",
+    stateAbbr: "WI",
+    citySlug: "kenosha",
+    cityName: "Kenosha",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Kenosha, WI",
+    description:
+      "Garage door repair in Kenosha, WI — springs, cables, openers and lake-snow doors fixed across 5 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Kenosha garages sit on the Lake Michigan shore, where lake-effect snow buries driveways for months, cold snaps freeze doors to the floor, and road salt eats at springs and cables all winter. Doors here fight the heaviest snow in the state, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 5 Kenosha ZIP codes, from Downtown Kenosha and Kenosha Harbor to HarborPark, Simmons Island, Carthage College and the University of Wisconsin-Parkside. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door buried in lake-effect snow, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Kenosha", "Kenosha Harbor", "Sheridan Road", "52nd Street", "Green Bay Road", "Washington Road", "75th Street", "Roosevelt Road", "HarborPark", "Simmons Island", "Carthage College", "University of Wisconsin-Parkside", "22nd Avenue", "39th Avenue", "60th Street", "80th Street", "Pershing Boulevard", "Wilson Road", "Lakeshore", "Library Park"],
+    zipSummary: "5 ZIP codes across Kenosha",
+    problemsHeading: "Garage Door Problems We Repair in Kenosha",
+    problemsIntro: "Lake-effect snow, deep cold, road salt and lake humidity shape the failures Kenosha homeowners see most:",
+    problems: [
+      { title: "Lake-Effect Snow Build-Up", text: "Snow piled against the door and ice forming in the tracks bends rails and strains rollers, and meltwater refreezing overnight can seal the door to the floor. A door stuck in lake-effect snow should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Kenosha visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Kenosha include:",
+    services: garageServices,
+    localHeading: "Serving Kenosha Homeowners, Downtown to HarborPark",
+    localParagraphs: [
+      "Kenosha garages range from older doors behind Downtown, Simmons Island and Library Park homes to attached garages along Sheridan Road, Green Bay Road and 75th Street. Older doors fight lake-effect snow and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Kenosha coverage spans 5 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Kenosha do you cover for garage door repair?", answer: "We cover 5 Kenosha ZIP codes, including Downtown Kenosha, Kenosha Harbor, Sheridan Road, 52nd Street, Green Bay Road, Washington Road, 75th Street, Roosevelt Road, HarborPark, Simmons Island, Carthage College, University of Wisconsin-Parkside, 22nd Avenue, 39th Avenue, 60th Street, 80th Street, Pershing Boulevard, Wilson Road, Lakeshore and Library Park. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is buried in lake-effect snow. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Kenosha", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "arizona",
+    stateName: "Arizona",
+    stateAbbr: "AZ",
+    citySlug: "maricopa",
+    cityName: "Maricopa",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Maricopa, AZ",
+    description:
+      "Garage door repair in Maricopa, AZ — springs, cables, openers and heat-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Maricopa garages take the full Sonoran Desert year: triple-digit summer heat baking steel doors, dust storms that coat tracks and sensors, and monsoon downpours that flood garage floors. Doors here fight heat, dust and sudden storms, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Maricopa ZIP codes, from John Wayne Parkway and Honeycutt Road to Smith-Enke Road, Rancho El Dorado, Tortosa and Province. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the desert heat, a spring that snapped in the summer sun, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Maricopa", "John Wayne Parkway", "Honeycutt Road", "Smith-Enke Road", "Maricopa-Casa Grande Highway", "Bowlin Road", "Farrell Road", "Riggs Road", "Maricopa Road", "Estrella Parkway", "Rancho El Dorado", "Tortosa", "Province", "The Lakes", "Copper Sky Park", "Pacana Park", "Maricopa High School", "Ak-Chin Indian Community", "Santa Rosa", "State Route 347"],
+    zipSummary: "4 ZIP codes across Maricopa",
+    problemsHeading: "Garage Door Problems We Repair in Maricopa",
+    problemsIntro: "Desert heat, dust storms and monsoon downpours shape the failures Maricopa homeowners see most:",
+    problems: [
+      { title: "Heat-Strained Springs", text: "Long stretches above 100 degrees bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Heat-Strained Openers", text: "A garage that bakes all afternoon is hard on opener motors, belts and circuit boards. An opener that hums, reverses or stops responding in summer may be failing — or straining against a door that is out of balance. We test both separately to find the truth." },
+      { title: "Dust-Storm Sensor Faults", text: "Desert dust coats opener safety sensors and packs into tracks and rollers, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." },
+      { title: "Monsoon Track Damage", text: "Monsoon downpours flood garage floors and leave tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Sun-Baked Seals", text: "Desert sun dries out door seals until they crack and let dust and heat into the garage, and a dried seal can stick to the floor and tear. Renewing seals during a visit keeps the door running freely and the garage sealed against dust." }
+    ],
+    servicesIntro: "Every Maricopa visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Maricopa include:",
+    services: garageServices,
+    localHeading: "Serving Maricopa Homeowners, John Wayne Parkway to Tortosa",
+    localParagraphs: [
+      "Maricopa garages range from newer doors behind Rancho El Dorado, Tortosa and Province homes to attached garages along John Wayne Parkway, Honeycutt Road and Smith-Enke Road. Desert doors fight heat and dust; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Maricopa coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Maricopa do you cover for garage door repair?", answer: "We cover 4 Maricopa ZIP codes, including Maricopa, John Wayne Parkway, Honeycutt Road, Smith-Enke Road, Maricopa-Casa Grande Highway, Bowlin Road, Farrell Road, Riggs Road, Maricopa Road, Estrella Parkway, Rancho El Dorado, Tortosa, Province, The Lakes, Copper Sky Park, Pacana Park, Maricopa High School, Ak-Chin Indian Community, Santa Rosa and State Route 347. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door opener stopped working in the desert heat. What should I do?", answer: "Do not keep running it — a heat-strained opener motor can burn out, and the real fault may be a door out of balance. Book an appointment or call (737) 347-0061 and a technician will test the door and the opener separately and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Maricopa", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "arizona",
+    stateName: "Arizona",
+    stateAbbr: "AZ",
+    citySlug: "oro-valley",
+    cityName: "Oro Valley",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Oro Valley, AZ",
+    description:
+      "Garage door repair in Oro Valley, AZ — springs, cables, openers and heat-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Oro Valley garages sit at the foot of the Catalina Mountains in the Sonoran Desert: triple-digit summer heat baking steel doors, dust blowing down from the foothills, and monsoon downpours that flood garage floors. Doors here fight heat, dust and sudden storms, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Oro Valley ZIP codes, from Oracle Road and Lambert Lane to Rancho Vistoso Boulevard, Tangerine Road, Catalina State Park and Pusch Ridge. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the desert heat, a spring that snapped in the summer sun, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Oro Valley", "Oracle Road", "Lambert Lane", "La Cañada Drive", "Rancho Vistoso Boulevard", "Tangerine Road", "Catalina State Park", "Pusch Ridge", "First Avenue", "La Cholla Boulevard", "Naranja Drive", "Steam Pump Ranch", "Catalina Mountains", "Oro Valley Marketplace", "Desert View", "Big Wash", "Eagle Crest", "Suffolk Hills", "Rancho Vistoso", "El Conquistador"],
+    zipSummary: "4 ZIP codes across Oro Valley",
+    problemsHeading: "Garage Door Problems We Repair in Oro Valley",
+    problemsIntro: "Desert heat, foothill dust and monsoon downpours shape the failures Oro Valley homeowners see most:",
+    problems: [
+      { title: "Heat-Strained Springs", text: "Long stretches above 100 degrees bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Heat-Strained Openers", text: "A garage that bakes all afternoon is hard on opener motors, belts and circuit boards. An opener that hums, reverses or stops responding in summer may be failing — or straining against a door that is out of balance. We test both separately to find the truth." },
+      { title: "Dust-Storm Sensor Faults", text: "Desert dust coats opener safety sensors and packs into tracks and rollers, so a door that reverses for no reason or refuses to close is often a sensor out of alignment rather than a dead motor. We realign and test the sensors before recommending any replacement." },
+      { title: "Monsoon Track Damage", text: "Monsoon downpours flood garage floors and leave tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Sun-Baked Seals", text: "Desert sun dries out door seals until they crack and let dust and heat into the garage, and a dried seal can stick to the floor and tear. Renewing seals during a visit keeps the door running freely and the garage sealed against dust." }
+    ],
+    servicesIntro: "Every Oro Valley visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Oro Valley include:",
+    services: garageServices,
+    localHeading: "Serving Oro Valley Homeowners, Oracle Road to Rancho Vistoso",
+    localParagraphs: [
+      "Oro Valley garages range from older doors behind First Avenue and La Cañada Drive homes to large attached garages in Rancho Vistoso, Eagle Crest and Suffolk Hills. Foothill doors fight heat and dust; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Oro Valley coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Oro Valley do you cover for garage door repair?", answer: "We cover 4 Oro Valley ZIP codes, including Oro Valley, Oracle Road, Lambert Lane, La Cañada Drive, Rancho Vistoso Boulevard, Tangerine Road, Catalina State Park, Pusch Ridge, First Avenue, La Cholla Boulevard, Naranja Drive, Steam Pump Ranch, Catalina Mountains, Oro Valley Marketplace, Desert View, Big Wash, Eagle Crest, Suffolk Hills, Rancho Vistoso and El Conquistador. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door opener stopped working in the desert heat. What should I do?", answer: "Do not keep running it — a heat-strained opener motor can burn out, and the real fault may be a door out of balance. Book an appointment or call (737) 347-0061 and a technician will test the door and the opener separately and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Oro Valley", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "arizona",
+    stateName: "Arizona",
+    stateAbbr: "AZ",
+    citySlug: "peoria",
+    cityName: "Peoria",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Peoria, AZ",
+    description:
+      "Garage door repair in Peoria, AZ — springs, cables, openers and heat-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Peoria garages take the full Sonoran Desert year: triple-digit summer heat that bakes springs and opener motors, monsoon dust storms every summer, and cool desert nights that swing temperatures hard. Doors here fight heat, dust and sudden storms, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Peoria ZIP codes, from Downtown Peoria and the Peoria Sports Complex to Lake Pleasant, Vistancia, Westbrook Village and Fletcher Heights. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the summer heat, a panel dented by monsoon debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Peoria", "Lake Pleasant", "Westbrook Village", "Vistancia", "Fletcher Heights", "Terramar", "Pioneer", "83rd Avenue", "Bell Road", "Thunderbird Road", "Deer Valley Road", "Happy Valley Road", "Lake Pleasant Parkway", "Peoria Sports Complex", "P83", "Westwing", "Ventana Lakes", "Coyote Lakes", "Union Hills", "Arrowhead"],
+    zipSummary: "4 ZIP codes across Peoria",
+    problemsHeading: "Garage Door Problems We Repair in Peoria",
+    problemsIntro: "Desert heat, monsoon storms, dust and sharp temperature swings shape the failures Peoria homeowners see most:",
+    problems: [
+      { title: "Heat-Strained Springs", text: "Long stretches above 100 degrees bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Monsoon Storm Damage", text: "Summer monsoon winds drive branches and debris into panels and tracks, so a door that worked fine yesterday drags or jams today. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Dust-Clogged Tracks and Sensors", text: "Desert dust blows into tracks and coats opener safety sensors, so a door reverses for no reason or refuses to close. Clearing the tracks and realigning the sensors during a visit restores smooth, quiet travel." },
+      { title: "Sun-Baked Seals and Panels", text: "Years of harsh sun dry out bottom seals and fade panels, letting dust and heat pour into the garage. Renewing seals and checking panels during a visit keeps the door sealed and running safely." },
+      { title: "Ageing Hardware in Older Homes", text: "Many Peoria garages still run their original springs, cables and openers, and decades of desert heat wear them out. A yearly inspection of the lifting hardware catches fatigue before a cable or spring snaps without warning." }
+    ],
+    servicesIntro: "Every Peoria visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Peoria include:",
+    services: garageServices,
+    localHeading: "Serving Peoria Homeowners, Downtown to Lake Pleasant",
+    localParagraphs: [
+      "Peoria garages range from older doors behind Downtown Peoria and Pioneer homes to large attached garages in Vistancia, Westbrook Village and Fletcher Heights. Older doors fight desert heat and dust; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Peoria coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Peoria do you cover for garage door repair?", answer: "We cover 4 Peoria ZIP codes, including Downtown Peoria, Lake Pleasant, Westbrook Village, Vistancia, Fletcher Heights, Terramar, Pioneer, 83rd Avenue, Bell Road, Thunderbird Road, Deer Valley Road, Happy Valley Road, Lake Pleasant Parkway, Peoria Sports Complex, P83, Westwing, Ventana Lakes, Coyote Lakes, Union Hills and Arrowhead. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the summer heat. What should I do?", answer: "Do not force it — heat-weakened springs and dust in the tracks can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the springs, tracks, rollers and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Peoria", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "connecticut",
+    stateName: "Connecticut",
+    stateAbbr: "CT",
+    citySlug: "hamden",
+    cityName: "Hamden",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Hamden, CT",
+    description:
+      "Garage door repair in Hamden, CT — springs, cables, openers and snow-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Hamden garages take a southern New England year: nor'easters and snow off Long Island Sound, freeze-thaw winters, road salt tracked into the garage, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Hamden ZIP codes, from Downtown Hamden and Quinnipiac University to Whitneyville, Spring Glen, Mount Carmel and Sleeping Giant State Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Hamden", "Whitneyville", "Spring Glen", "Mount Carmel", "Quinnipiac University", "Hamden Plaza", "Dixwell Avenue", "Whitney Avenue", "State Street", "Ridge Road", "Mix Avenue", "Circular Avenue", "West Woods", "Sleeping Giant State Park", "Brooksvale Park", "Augur Street", "Waite Street", "Shepard Avenue", "Mill Rock Road", "Sherman Avenue"],
+    zipSummary: "4 ZIP codes across Hamden",
+    problemsHeading: "Garage Door Problems We Repair in Hamden",
+    problemsIntro: "Nor'easters, snow, ice, road salt and freeze-thaw cycles shape the failures Hamden homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Nor'easter-Dented Panels", text: "Nor'easters bring wind-blown debris that dents panels and bends tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Hamden visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Hamden include:",
+    services: garageServices,
+    localHeading: "Serving Hamden Homeowners, Whitneyville to Sleeping Giant",
+    localParagraphs: [
+      "Hamden garages range from older doors behind Whitneyville, Spring Glen and Mount Carmel homes to attached garages along Dixwell Avenue, Whitney Avenue and Ridge Road. Older doors fight snow and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Hamden coverage spans 4 ZIP codes across the town. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Hamden do you cover for garage door repair?", answer: "We cover 4 Hamden ZIP codes, including Downtown Hamden, Whitneyville, Spring Glen, Mount Carmel, Quinnipiac University, Hamden Plaza, Dixwell Avenue, Whitney Avenue, State Street, Ridge Road, Mix Avenue, Circular Avenue, West Woods, Sleeping Giant State Park, Brooksvale Park, Augur Street, Waite Street, Shepard Avenue, Mill Rock Road and Sherman Avenue. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Hamden", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "dunnellon",
+    cityName: "Dunnellon",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Dunnellon, FL",
+    description:
+      "Garage door repair in Dunnellon, FL — springs, cables, openers and humidity-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Dunnellon garages sit on the Rainbow and Withlacoochee rivers in humid central Florida: summer downpours, tropical storms every hurricane season, sandy soil, and humidity that swells timber doors. Doors here fight moisture, storm debris and heat, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Dunnellon ZIP codes, from Downtown Dunnellon and Rainbow Springs State Park to the Rainbow River, Blue Run Park, Rainbow Lakes Estates and Juliette Falls. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Dunnellon", "Rainbow Springs State Park", "Rainbow River", "Withlacoochee River", "US Highway 41", "Williams Street", "Pennsylvania Avenue", "Cedar Street", "Ohio Street", "Blue Run Park", "Rainbow Springs Country Club", "Spruce Street", "Maple Street", "Palmetto Way", "SW 36th Avenue", "Rainbow Lakes Estates", "Juliette Falls", "State Road 40", "Chestnut Street", "Dunnellon High School"],
+    zipSummary: "4 ZIP codes across Dunnellon",
+    problemsHeading: "Garage Door Problems We Repair in Dunnellon",
+    problemsIntro: "Humidity, tropical storms, heavy rain and sandy soil shape the failures Dunnellon homeowners see most:",
+    problems: [
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Storm-Dented Panels", text: "Tropical storms bring wind-blown branches that dent panels and bend tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Sandy-Soil Track Misalignment", text: "Dunnellon's sandy soil shifts under driveways and garage floors, slowly pulling tracks out of alignment until the door drags or jams. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." }
+    ],
+    servicesIntro: "Every Dunnellon visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Dunnellon include:",
+    services: garageServices,
+    localHeading: "Serving Dunnellon Homeowners, Downtown to Rainbow Springs",
+    localParagraphs: [
+      "Dunnellon garages range from older doors behind Downtown, Rainbow Springs Country Club and Rainbow Lakes Estates homes to attached garages along US Highway 41, Williams Street and Pennsylvania Avenue. Older doors fight humidity and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Dunnellon coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Dunnellon do you cover for garage door repair?", answer: "We cover 4 Dunnellon ZIP codes, including Downtown Dunnellon, Rainbow Springs State Park, Rainbow River, Withlacoochee River, US Highway 41, Williams Street, Pennsylvania Avenue, Cedar Street, Ohio Street, Blue Run Park, Rainbow Springs Country Club, Spruce Street, Maple Street, Palmetto Way, SW 36th Avenue, Rainbow Lakes Estates, Juliette Falls, State Road 40, Chestnut Street and Dunnellon High School. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the humidity. What should I do?", answer: "Do not force it — a swollen door or rusted track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Dunnellon", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "jupiter",
+    cityName: "Jupiter",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Jupiter, FL",
+    description:
+      "Garage door repair in Jupiter, FL — springs, cables, openers and salt-air doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Jupiter garages sit on the Atlantic coast where the Loxahatchee River meets the sea: salt air, summer downpours, sandy soil, and hurricane season every year. Doors here fight corrosion, humidity and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Jupiter ZIP codes, from Downtown Jupiter and Jupiter Beach to the Jupiter Inlet, Abacoa, Jonathan's Landing and Jupiter Farms. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Jupiter", "Jupiter Beach", "Jupiter Inlet", "Abacoa", "Jonathan's Landing", "Jupiter Island", "Donald Ross Road", "Indiantown Road", "Military Trail", "US Highway 1", "Alt A1A", "Jupiter Farms", "The Bluffs", "Jupiter Harbour", "Limestone Creek", "Pennock Point", "Carlin Park", "Dubois Park", "Riverbend Park", "Jupiter Village"],
+    zipSummary: "4 ZIP codes across Jupiter",
+    problemsHeading: "Garage Door Problems We Repair in Jupiter",
+    problemsIntro: "Salt air, hurricanes, humidity and heavy rain shape the failures Jupiter homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from the Atlantic corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Hurricane-Dented Panels", text: "Hurricane-season winds drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Sandy-Soil Track Misalignment", text: "Jupiter's sandy soil shifts under driveways and garage floors, slowly pulling tracks out of alignment until the door drags or jams. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Jupiter visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Jupiter include:",
+    services: garageServices,
+    localHeading: "Serving Jupiter Homeowners, Downtown to Jupiter Farms",
+    localParagraphs: [
+      "Jupiter garages range from older doors behind Jupiter Beach, Pennock Point and Jupiter Village homes to large attached garages in Abacoa, Jonathan's Landing and Jupiter Farms. Older doors fight salt air and hurricanes; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Jupiter coverage spans 4 ZIP codes across the town. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Jupiter do you cover for garage door repair?", answer: "We cover 4 Jupiter ZIP codes, including Downtown Jupiter, Jupiter Beach, Jupiter Inlet, Abacoa, Jonathan's Landing, Jupiter Island, Donald Ross Road, Indiantown Road, Military Trail, US Highway 1, Alt A1A, Jupiter Farms, The Bluffs, Jupiter Harbour, Limestone Creek, Pennock Point, Carlin Park, Dubois Park, Riverbend Park and Jupiter Village. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is rusting from the ocean air. What should I do?", answer: "Do not wait — a rusted spring or cable can snap without warning. Book an appointment or call (737) 347-0061 and a technician will inspect the lifting hardware, replace rusted parts, and explain how to protect the door from salt spray before any work starts." },
+      couponFaq,
+      bookingFaq("Jupiter", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "lutz",
+    cityName: "Lutz",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Lutz, FL",
+    description:
+      "Garage door repair in Lutz, FL — springs, cables, openers and humidity-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Lutz garages sit north of Tampa in humid central Florida: afternoon thunderstorms most summer days, tropical storms every hurricane season, heavy rain, and heat that bakes springs and opener motors. Doors here fight moisture, storm debris and heat, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Lutz ZIP codes, from Downtown Lutz and Cheval to Lake Bernadette, Northdale, Van Dyke Road and Heritage Harbor. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Lutz", "Cheval", "Lake Bernadette", "Northdale", "Van Dyke Road", "Dale Mabry Highway", "US Highway 41", "Livingston Avenue", "Lutz Lake Fern Road", "Collier Parkway", "Suncoast Parkway", "Bearss Avenue", "Northpointe Parkway", "Heritage Harbor", "Lake Padgett", "Country Place", "The Groves", "Cypress Creek", "Quail Hollow", "Ehren Cutoff"],
+    zipSummary: "4 ZIP codes across Lutz",
+    problemsHeading: "Garage Door Problems We Repair in Lutz",
+    problemsIntro: "Humidity, thunderstorms, hurricane season and heavy rain shape the failures Lutz homeowners see most:",
+    problems: [
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Thunderstorm-Dented Panels", text: "Daily summer thunderstorms drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Lightning-Damaged Openers", text: "Summer lightning strikes can surge through the power supply and damage opener circuit boards, leaving a door dead or opening on its own. We test the opener, wiring and sensors separately to find the fault before recommending any replacement." }
+    ],
+    servicesIntro: "Every Lutz visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Lutz include:",
+    services: garageServices,
+    localHeading: "Serving Lutz Homeowners, Downtown to Cheval",
+    localParagraphs: [
+      "Lutz garages range from older doors behind Downtown Lutz, Country Place and Quail Hollow homes to large attached garages in Cheval, Heritage Harbor and Lake Bernadette. Older doors fight humidity and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Lutz coverage spans 4 ZIP codes across the community. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Lutz do you cover for garage door repair?", answer: "We cover 4 Lutz ZIP codes, including Downtown Lutz, Cheval, Lake Bernadette, Northdale, Van Dyke Road, Dale Mabry Highway, US Highway 41, Livingston Avenue, Lutz Lake Fern Road, Collier Parkway, Suncoast Parkway, Bearss Avenue, Northpointe Parkway, Heritage Harbor, Lake Padgett, Country Place, The Groves, Cypress Creek, Quail Hollow and Ehren Cutoff. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the humidity. What should I do?", answer: "Do not force it — a swollen door or rusted track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Lutz", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "miramar",
+    cityName: "Miramar",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Miramar, FL",
+    description:
+      "Garage door repair in Miramar, FL — springs, cables, openers and salt-air doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Miramar garages sit in South Florida's humid coastal air: salt air off the Atlantic, summer downpours, sandy soil, and hurricane season every year. Doors here fight corrosion, humidity and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Miramar ZIP codes, from Downtown Miramar and Miramar Town Center to Silver Lakes, Sunset Lakes, Riviera Isles and Monarch Lakes. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Miramar", "Miramar Town Center", "Silver Lakes", "Pembroke Road", "Miramar Parkway", "Flamingo Road", "Red Road", "Palm Avenue", "Dykes Road", "University Drive", "Douglas Road", "Southwest 172nd Avenue", "Country Club Ranches", "Sunset Lakes", "Huntington", "Riviera Isles", "Monarch Lakes", "Vizcaya", "Miramar Regional Park", "Ansin Sports Complex"],
+    zipSummary: "4 ZIP codes across Miramar",
+    problemsHeading: "Garage Door Problems We Repair in Miramar",
+    problemsIntro: "Salt air, hurricanes, humidity and heavy rain shape the failures Miramar homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from the Atlantic corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Hurricane-Dented Panels", text: "Hurricane-season winds drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." }
+    ],
+    servicesIntro: "Every Miramar visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Miramar include:",
+    services: garageServices,
+    localHeading: "Serving Miramar Homeowners, Downtown to Sunset Lakes",
+    localParagraphs: [
+      "Miramar garages range from older doors behind Country Club Ranches and Huntington homes to large attached garages in Silver Lakes, Sunset Lakes, Riviera Isles and Monarch Lakes. Older doors fight salt air and hurricanes; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Miramar coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Miramar do you cover for garage door repair?", answer: "We cover 4 Miramar ZIP codes, including Downtown Miramar, Miramar Town Center, Silver Lakes, Pembroke Road, Miramar Parkway, Flamingo Road, Red Road, Palm Avenue, Dykes Road, University Drive, Douglas Road, Southwest 172nd Avenue, Country Club Ranches, Sunset Lakes, Huntington, Riviera Isles, Monarch Lakes, Vizcaya, Miramar Regional Park and Ansin Sports Complex. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is rusting from the ocean air. What should I do?", answer: "Do not wait — a rusted spring or cable can snap without warning. Book an appointment or call (737) 347-0061 and a technician will inspect the lifting hardware, replace rusted parts, and explain how to protect the door from salt spray before any work starts." },
+      couponFaq,
+      bookingFaq("Miramar", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "palm-bay",
+    cityName: "Palm Bay",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Palm Bay, FL",
+    description:
+      "Garage door repair in Palm Bay, FL — springs, cables, openers and salt-air doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Palm Bay garages sit on the Space Coast in humid Atlantic air: salt air off the Indian River Lagoon, summer downpours, sandy soil, and hurricane season every year. Doors here fight corrosion, humidity and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Palm Bay ZIP codes, from Downtown Palm Bay and Port Malabar to Turkey Creek, Lockmar Estates, Hammock Trace and Palm Bay Regional Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Palm Bay", "Palm Bay Road", "Malabar Road", "Babcock Street", "Minton Road", "Jupiter Boulevard", "Emerson Drive", "Port Malabar", "Turkey Creek", "Lockmar Estates", "Hammock Trace", "Country Club Estates", "Heron Creek", "Palm Bay Regional Park", "Eldron", "San Filippo Drive", "Fountainhead", "Bayfront", "Grant", "Palm Bay Shores"],
+    zipSummary: "4 ZIP codes across Palm Bay",
+    problemsHeading: "Garage Door Problems We Repair in Palm Bay",
+    problemsIntro: "Salt air, hurricanes, humidity and heavy rain shape the failures Palm Bay homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from the Indian River Lagoon corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Hurricane-Dented Panels", text: "Hurricane-season winds drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Sandy-Soil Track Misalignment", text: "Palm Bay's sandy soil shifts under driveways and garage floors, slowly pulling tracks out of alignment until the door drags or jams. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Palm Bay visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Palm Bay include:",
+    services: garageServices,
+    localHeading: "Serving Palm Bay Homeowners, Downtown to Turkey Creek",
+    localParagraphs: [
+      "Palm Bay garages range from older doors behind Port Malabar, Eldron and Grant homes to large attached garages in Lockmar Estates, Hammock Trace and Country Club Estates. Older doors fight salt air and hurricanes; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Palm Bay coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Palm Bay do you cover for garage door repair?", answer: "We cover 4 Palm Bay ZIP codes, including Downtown Palm Bay, Palm Bay Road, Malabar Road, Babcock Street, Minton Road, Jupiter Boulevard, Emerson Drive, Port Malabar, Turkey Creek, Lockmar Estates, Hammock Trace, Country Club Estates, Heron Creek, Palm Bay Regional Park, Eldron, San Filippo Drive, Fountainhead, Bayfront, Grant and Palm Bay Shores. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is rusting from the ocean air. What should I do?", answer: "Do not wait — a rusted spring or cable can snap without warning. Book an appointment or call (737) 347-0061 and a technician will inspect the lifting hardware, replace rusted parts, and explain how to protect the door from salt spray before any work starts." },
+      couponFaq,
+      bookingFaq("Palm Bay", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "plant-city",
+    cityName: "Plant City",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Plant City, FL",
+    description:
+      "Garage door repair in Plant City, FL — springs, cables, openers and storm-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Plant City garages sit in humid central Florida between Tampa and Lakeland: summer thunderstorms, tropical storms every hurricane season, sandy soil, and field dust from the strawberry farms around town. Doors here fight moisture, storm debris and heat, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Plant City ZIP codes, from Downtown Plant City and the Florida Strawberry Festival grounds to Walden Lake, Turkey Creek Road, Knights Avenue and Sam Allen Road. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Plant City", "Florida Strawberry Festival", "Park Road", "James L. Redman Parkway", "Dr. Martin Luther King Jr. Boulevard", "Alexander Street", "Reynolds Street", "Walden Lake", "Turkey Creek Road", "Knights Avenue", "Sam Allen Road", "Sydney Road", "Thonotosassa Road", "McIntosh Road", "Branch Forbes Road", "County Line Road", "Edward Medard Park", "Plant City Stadium", "Hillsborough River", "Coronet Road"],
+    zipSummary: "4 ZIP codes across Plant City",
+    problemsHeading: "Garage Door Problems We Repair in Plant City",
+    problemsIntro: "Humidity, thunderstorms, hurricane season and field dust shape the failures Plant City homeowners see most:",
+    problems: [
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Thunderstorm-Dented Panels", text: "Summer thunderstorms drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Field Dust in Tracks and Sensors", text: "Dust from the strawberry fields around Plant City blows into tracks and coats opener safety sensors, so a door reverses for no reason or refuses to close. Clearing the tracks and realigning the sensors during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." }
+    ],
+    servicesIntro: "Every Plant City visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Plant City include:",
+    services: garageServices,
+    localHeading: "Serving Plant City Homeowners, Downtown to Walden Lake",
+    localParagraphs: [
+      "Plant City garages range from older doors behind Downtown, Walden Lake and Turkey Creek Road homes to attached garages along Park Road, Alexander Street and Reynolds Street. Older doors fight humidity and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Plant City coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Plant City do you cover for garage door repair?", answer: "We cover 4 Plant City ZIP codes, including Downtown Plant City, Florida Strawberry Festival, Park Road, James L. Redman Parkway, Dr. Martin Luther King Jr. Boulevard, Alexander Street, Reynolds Street, Walden Lake, Turkey Creek Road, Knights Avenue, Sam Allen Road, Sydney Road, Thonotosassa Road, McIntosh Road, Branch Forbes Road, County Line Road, Edward Medard Park, Plant City Stadium, Hillsborough River and Coronet Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the humidity. What should I do?", answer: "Do not force it — a swollen door or rusted track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Plant City", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "seminole",
+    cityName: "Seminole",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Seminole, FL",
+    description:
+      "Garage door repair in Seminole, FL — springs, cables, openers and salt-air doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Seminole garages sit on the Pinellas County coast beside Boca Ciega Bay: salt air, summer downpours, sandy soil, and hurricane season every year. Doors here fight corrosion, humidity and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Seminole ZIP codes, from Downtown Seminole and Seminole City Center to Park Boulevard, Seminole Boulevard, Lake Seminole Park and Bay Pines. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Seminole", "Seminole City Center", "Park Boulevard", "Seminole Boulevard", "113th Street North", "102nd Avenue North", "Starkey Road", "Ridge Road", "Oakhurst Road", "Bay Pines", "Blossom Lake Park", "Boca Ciega Bay", "Seminole Lake", "Lake Seminole Park", "Freedom Lake Park", "Seminole Park", "Walsingham Road", "86th Avenue North", "70th Avenue North", "Orange Grove"],
+    zipSummary: "4 ZIP codes across Seminole",
+    problemsHeading: "Garage Door Problems We Repair in Seminole",
+    problemsIntro: "Salt air, hurricanes, humidity and heavy rain shape the failures Seminole homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from Boca Ciega Bay corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Hurricane-Dented Panels", text: "Hurricane-season winds drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Sandy-Soil Track Misalignment", text: "Seminole's sandy soil shifts under driveways and garage floors, slowly pulling tracks out of alignment until the door drags or jams. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Seminole visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Seminole include:",
+    services: garageServices,
+    localHeading: "Serving Seminole Homeowners, Downtown to Lake Seminole",
+    localParagraphs: [
+      "Seminole garages range from older doors behind Downtown Seminole, Bay Pines and Orange Grove homes to attached garages along Park Boulevard, Seminole Boulevard and Starkey Road. Older doors fight salt air and hurricanes; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Seminole coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Seminole do you cover for garage door repair?", answer: "We cover 4 Seminole ZIP codes, including Downtown Seminole, Seminole City Center, Park Boulevard, Seminole Boulevard, 113th Street North, 102nd Avenue North, Starkey Road, Ridge Road, Oakhurst Road, Bay Pines, Blossom Lake Park, Boca Ciega Bay, Seminole Lake, Lake Seminole Park, Freedom Lake Park, Seminole Park, Walsingham Road, 86th Avenue North, 70th Avenue North and Orange Grove. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is rusting from the ocean air. What should I do?", answer: "Do not wait — a rusted spring or cable can snap without warning. Book an appointment or call (737) 347-0061 and a technician will inspect the lifting hardware, replace rusted parts, and explain how to protect the door from salt spray before any work starts." },
+      couponFaq,
+      bookingFaq("Seminole", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "st-cloud",
+    cityName: "St. Cloud",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in St. Cloud, FL",
+    description:
+      "Garage door repair in St. Cloud, FL — springs, cables, openers and storm-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "St. Cloud garages sit on the south shore of East Lake Tohopekaliga in humid central Florida: afternoon thunderstorms, tropical storms every hurricane season, heavy rain, and heat that bakes springs and opener motors. Doors here fight moisture, storm debris and heat, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 St. Cloud ZIP codes, from Downtown St. Cloud and Lakefront Park to Canoe Creek Road, Harmony, Anthem Park and Stevens Plantation. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown St. Cloud", "Lakefront Park", "East Lake Tohopekaliga", "Canoe Creek Road", "13th Street", "10th Street", "Pennsylvania Avenue", "Michigan Avenue", "Florida Avenue", "Neptune Road", "Kissimmee Park Road", "Narcoossee Road", "Harmony", "Anthem Park", "Stevens Plantation", "Peghorn Nature Park", "Lakefront", "Twin Oaks", "Hickory Tree Road", "Old Hickory Tree Road"],
+    zipSummary: "4 ZIP codes across St. Cloud",
+    problemsHeading: "Garage Door Problems We Repair in St. Cloud",
+    problemsIntro: "Humidity, thunderstorms, hurricane season and heavy rain shape the failures St. Cloud homeowners see most:",
+    problems: [
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Thunderstorm-Dented Panels", text: "Daily summer thunderstorms drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Lightning-Damaged Openers", text: "Summer lightning strikes can surge through the power supply and damage opener circuit boards, leaving a door dead or opening on its own. We test the opener, wiring and sensors separately to find the fault before recommending any replacement." }
+    ],
+    servicesIntro: "Every St. Cloud visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in St. Cloud include:",
+    services: garageServices,
+    localHeading: "Serving St. Cloud Homeowners, Downtown to Harmony",
+    localParagraphs: [
+      "St. Cloud garages range from older doors behind Downtown, Lakefront and Twin Oaks homes to large attached garages in Harmony, Anthem Park and Stevens Plantation. Older doors fight humidity and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our St. Cloud coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of St. Cloud do you cover for garage door repair?", answer: "We cover 4 St. Cloud ZIP codes, including Downtown St. Cloud, Lakefront Park, East Lake Tohopekaliga, Canoe Creek Road, 13th Street, 10th Street, Pennsylvania Avenue, Michigan Avenue, Florida Avenue, Neptune Road, Kissimmee Park Road, Narcoossee Road, Harmony, Anthem Park, Stevens Plantation, Peghorn Nature Park, Lakefront, Twin Oaks, Hickory Tree Road and Old Hickory Tree Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the humidity. What should I do?", answer: "Do not force it — a swollen door or rusted track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("St. Cloud", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "florida",
+    stateName: "Florida",
+    stateAbbr: "FL",
+    citySlug: "sunrise",
+    cityName: "Sunrise",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Sunrise, FL",
+    description:
+      "Garage door repair in Sunrise, FL — springs, cables, openers and salt-air doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Sunrise garages sit in South Florida's humid coastal air, just inland from the Atlantic: salt air, summer downpours, sandy soil, and hurricane season every year. Doors here fight corrosion, humidity and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Sunrise ZIP codes, from Downtown Sunrise and Sawgrass Mills to Sunrise Lakes, Welleby Park, Markham Park and Piper Pines. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Sunrise", "Sawgrass Mills", "Sunrise Lakes", "Flamingo Road", "Oakland Park Boulevard", "Sunrise Boulevard", "University Drive", "Nob Hill Road", "Sunset Strip", "Welleby Park", "Markham Park", "Sawgrass Estates", "Springtree Lakes", "Sunrise Country Club", "Piper Pines", "New River", "Sunrise Lakes Boulevard", "NW 136th Avenue", "NW 44th Street", "The Village"],
+    zipSummary: "4 ZIP codes across Sunrise",
+    problemsHeading: "Garage Door Problems We Repair in Sunrise",
+    problemsIntro: "Salt air, hurricanes, humidity and heavy rain shape the failures Sunrise homeowners see most:",
+    problems: [
+      { title: "Salt-Air Corrosion", text: "Salt air from the Atlantic corrodes springs, cables and hinges faster than inland, and a rusted cable or spring is a safety risk — it can snap without warning. A yearly inspection of the lifting hardware catches rust before it fails." },
+      { title: "Hurricane-Dented Panels", text: "Hurricane-season winds drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." }
+    ],
+    servicesIntro: "Every Sunrise visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Sunrise include:",
+    services: garageServices,
+    localHeading: "Serving Sunrise Homeowners, Downtown to Markham Park",
+    localParagraphs: [
+      "Sunrise garages range from older doors behind Sunrise Lakes, Piper Pines and The Village homes to large attached garages in Sawgrass Estates, Springtree Lakes and Sunrise Country Club. Older doors fight salt air and hurricanes; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Sunrise coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Sunrise do you cover for garage door repair?", answer: "We cover 4 Sunrise ZIP codes, including Downtown Sunrise, Sawgrass Mills, Sunrise Lakes, Flamingo Road, Oakland Park Boulevard, Sunrise Boulevard, University Drive, Nob Hill Road, Sunset Strip, Welleby Park, Markham Park, Sawgrass Estates, Springtree Lakes, Sunrise Country Club, Piper Pines, New River, Sunrise Lakes Boulevard, NW 136th Avenue, NW 44th Street and The Village. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is rusting from the ocean air. What should I do?", answer: "Do not wait — a rusted spring or cable can snap without warning. Book an appointment or call (737) 347-0061 and a technician will inspect the lifting hardware, replace rusted parts, and explain how to protect the door from salt spray before any work starts." },
+      couponFaq,
+      bookingFaq("Sunrise", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "georgia",
+    stateName: "Georgia",
+    stateAbbr: "GA",
+    citySlug: "alpharetta",
+    cityName: "Alpharetta",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Alpharetta, GA",
+    description:
+      "Garage door repair in Alpharetta, GA — springs, cables, openers and storm-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Alpharetta garages take a north Georgia year: humid summers with heavy pollen, afternoon thunderstorms, tornado-season storms every spring, and mild winters with the odd freeze. Doors here fight humidity, pollen and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Alpharetta ZIP codes, from Downtown Alpharetta and Avalon to Windward Parkway, North Point Parkway, Wills Park and Big Creek Greenway. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Alpharetta", "Avalon", "Windward Parkway", "North Point Parkway", "Old Milton Parkway", "Westside Parkway", "Mansell Road", "Haynes Bridge Road", "Webb Bridge Road", "Kimball Bridge Road", "Thompson Street", "Main Street", "Crabapple", "Milton Avenue", "Alpharetta City Center", "Ameris Bank Amphitheatre", "Big Creek Greenway", "Wills Park", "Brooke Park", "Cogburn Road"],
+    zipSummary: "4 ZIP codes across Alpharetta",
+    problemsHeading: "Garage Door Problems We Repair in Alpharetta",
+    problemsIntro: "Humidity, thunderstorms, spring storms and heavy pollen shape the failures Alpharetta homeowners see most:",
+    problems: [
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Thunderstorm-Dented Panels", text: "Spring and summer thunderstorms drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Pollen-Clogged Tracks and Sensors", text: "Heavy spring pollen coats tracks and opener safety sensors, so a door reverses for no reason or refuses to close. Clearing the tracks and realigning the sensors during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." }
+    ],
+    servicesIntro: "Every Alpharetta visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Alpharetta include:",
+    services: garageServices,
+    localHeading: "Serving Alpharetta Homeowners, Downtown to Windward",
+    localParagraphs: [
+      "Alpharetta garages range from older doors behind Downtown Alpharetta, Crabapple and Milton Avenue homes to large attached garages in Avalon, Windward and along Windward Parkway. Older doors fight humidity and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Alpharetta coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Alpharetta do you cover for garage door repair?", answer: "We cover 4 Alpharetta ZIP codes, including Downtown Alpharetta, Avalon, Windward Parkway, North Point Parkway, Old Milton Parkway, Westside Parkway, Mansell Road, Haynes Bridge Road, Webb Bridge Road, Kimball Bridge Road, Thompson Street, Main Street, Crabapple, Milton Avenue, Alpharetta City Center, Ameris Bank Amphitheatre, Big Creek Greenway, Wills Park, Brooke Park and Cogburn Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the humidity. What should I do?", answer: "Do not force it — a swollen door or rusted track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Alpharetta", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "georgia",
+    stateName: "Georgia",
+    stateAbbr: "GA",
+    citySlug: "lawrenceville",
+    cityName: "Lawrenceville",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Lawrenceville, GA",
+    description:
+      "Garage door repair in Lawrenceville, GA — springs, cables, openers and heat-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Lawrenceville garages take a Gwinnett County year: humid summers with heavy pollen, afternoon thunderstorms, tornado-season storms every spring, and mild winters with the odd freeze. Doors here fight humidity, pollen and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Lawrenceville ZIP codes, from Downtown Lawrenceville and the Gwinnett County Courthouse to Grayson Highway, Duluth Highway, Sugarloaf Parkway and Collins Hill Road. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Lawrenceville", "Lawrenceville Historic District", "Gwinnett County Courthouse", "Grayson Highway", "Duluth Highway", "Pike Street", "Crogan Street", "College Street", "Sugarloaf Parkway", "Scenic Highway", "Ronald Reagan Parkway", "Hurricane Shoals Road", "Lawrenceville-Suwanee Road", "Collins Hill Road", "Discovery High School", "Rhodes Jordan Park", "Tribble Mill Park", "Gwinnett County Fairgrounds", "Lawrenceville Historic Cemetery", "Georgia Gwinnett College"],
+    zipSummary: "4 ZIP codes across Lawrenceville",
+    problemsHeading: "Garage Door Problems We Repair in Lawrenceville",
+    problemsIntro: "Humidity, thunderstorms, spring storms and heavy pollen shape the failures Lawrenceville homeowners see most:",
+    problems: [
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Thunderstorm-Dented Panels", text: "Spring and summer thunderstorms drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Pollen-Clogged Tracks and Sensors", text: "Heavy spring pollen coats tracks and opener safety sensors, so a door reverses for no reason or refuses to close. Clearing the tracks and realigning the sensors during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." }
+    ],
+    servicesIntro: "Every Lawrenceville visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Lawrenceville include:",
+    services: garageServices,
+    localHeading: "Serving Lawrenceville Homeowners, Downtown to Collins Hill",
+    localParagraphs: [
+      "Lawrenceville garages range from older doors behind Downtown Lawrenceville, the Historic District and Crogan Street homes to large attached garages along Sugarloaf Parkway, Collins Hill Road and Scenic Highway. Older doors fight humidity and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Lawrenceville coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Lawrenceville do you cover for garage door repair?", answer: "We cover 4 Lawrenceville ZIP codes, including Downtown Lawrenceville, Lawrenceville Historic District, Gwinnett County Courthouse, Grayson Highway, Duluth Highway, Pike Street, Crogan Street, College Street, Sugarloaf Parkway, Scenic Highway, Ronald Reagan Parkway, Hurricane Shoals Road, Lawrenceville-Suwanee Road, Collins Hill Road, Discovery High School, Rhodes Jordan Park, Tribble Mill Park, Gwinnett County Fairgrounds, Lawrenceville Historic Cemetery and Georgia Gwinnett College. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the humidity. What should I do?", answer: "Do not force it — a swollen door or rusted track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Lawrenceville", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "georgia",
+    stateName: "Georgia",
+    stateAbbr: "GA",
+    citySlug: "sandy-springs",
+    cityName: "Sandy Springs",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Sandy Springs, GA",
+    description:
+      "Garage door repair in Sandy Springs, GA — springs, cables, openers and storm-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Sandy Springs garages take a north Atlanta year: humid summers with heavy pollen, afternoon thunderstorms, tornado-season storms every spring, and mild winters with the odd freeze. Doors here fight humidity, pollen and storm debris, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Sandy Springs ZIP codes, from Downtown Sandy Springs and City Springs to Roswell Road, Abernathy Road, Glenridge Drive and Morgan Falls. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door dragging in the humidity, a panel dented by storm debris, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Sandy Springs", "City Springs", "Roswell Road", "Abernathy Road", "Dunwoody Club Drive", "Glenridge Drive", "Peachtree Dunwoody Road", "Hammond Drive", "Mount Vernon Road", "Sandy Springs Circle", "Northside Drive", "Riverside Drive", "Morgan Falls", "Riverwood", "Dunwoody Panhandle", "Huntcliff", "Spalding Drive", "Northridge Road", "Jett Ferry Road", "Johnson Ferry Road"],
+    zipSummary: "4 ZIP codes across Sandy Springs",
+    problemsHeading: "Garage Door Problems We Repair in Sandy Springs",
+    problemsIntro: "Humidity, thunderstorms, spring storms and heavy pollen shape the failures Sandy Springs homeowners see most:",
+    problems: [
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." },
+      { title: "Thunderstorm-Dented Panels", text: "Spring and summer thunderstorms drive branches and debris into panels and tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Pollen-Clogged Tracks and Sensors", text: "Heavy spring pollen coats tracks and opener safety sensors, so a door reverses for no reason or refuses to close. Clearing the tracks and realigning the sensors during a visit restores smooth, quiet travel." },
+      { title: "Rain-Flooded Tracks", text: "Heavy rain floods garage floors and leaves tracks sitting in water, which rusts rollers and weakens bottom brackets. Clearing drainage and renewing rusted hardware during a visit keeps the door running safely." },
+      { title: "Heat-Strained Springs", text: "Long hot summers bake springs, rollers and opener motors, and a spring weakened by heat can snap without warning. A door that suddenly feels too heavy to lift is a spring problem first — springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." }
+    ],
+    servicesIntro: "Every Sandy Springs visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Sandy Springs include:",
+    services: garageServices,
+    localHeading: "Serving Sandy Springs Homeowners, City Springs to Morgan Falls",
+    localParagraphs: [
+      "Sandy Springs garages range from older doors behind Riverside Drive, Riverwood and Huntcliff homes to large attached garages along Roswell Road, Abernathy Road and Glenridge Drive. Older doors fight humidity and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Sandy Springs coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Sandy Springs do you cover for garage door repair?", answer: "We cover 4 Sandy Springs ZIP codes, including Downtown Sandy Springs, City Springs, Roswell Road, Abernathy Road, Dunwoody Club Drive, Glenridge Drive, Peachtree Dunwoody Road, Hammond Drive, Mount Vernon Road, Sandy Springs Circle, Northside Drive, Riverside Drive, Morgan Falls, Riverwood, Dunwoody Panhandle, Huntcliff, Spalding Drive, Northridge Road, Jett Ferry Road and Johnson Ferry Road. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is dragging in the humidity. What should I do?", answer: "Do not force it — a swollen door or rusted track can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Sandy Springs", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "illinois",
+    stateName: "Illinois",
+    stateAbbr: "IL",
+    citySlug: "decatur",
+    cityName: "Decatur",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Decatur, IL",
+    description:
+      "Garage door repair in Decatur, IL — springs, cables, openers and ice-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Decatur garages take a central Illinois year: freeze-thaw winters with snow and ice off Lake Decatur, spring storms rolling in off the prairie, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Decatur ZIP codes, from Downtown Decatur and Millikin University to Lake Decatur, Scovill Park, Forsyth and Wyckles Road. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door sticking after a freeze, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Decatur", "Millikin University", "Lake Decatur", "Scovill Park", "Forsyth", "Wyckles Road", "North Main Street", "South Main Street", "Eldorado Street", "Pershing Road", "Mound Road", "Lost Bridge Road", "Fairview Park", "Nelson Park", "Wabash Avenue", "Wood Street", "Edward Street", "West Main Street", "East Main Street", "Oakland Avenue"],
+    zipSummary: "4 ZIP codes across Decatur",
+    problemsHeading: "Garage Door Problems We Repair in Decatur",
+    problemsIntro: "Freeze-thaw winters, snow, road salt and spring storms shape the failures Decatur homeowners see most:",
+    problems: [
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Springs Snapped by Cold Snaps", text: "Sharp swings between mild days and freezing nights fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Snow and Ice Build-Up", text: "Snow piled against the door and ice forming in the tracks bends rails and strains rollers, and meltwater refreezing overnight can seal the door to the floor. A door stuck in ice should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Ageing Hardware in Older Homes", text: "Many Decatur garages still run their original springs, cables and openers, and decades of freeze-thaw cycles wear them out. A yearly inspection of the lifting hardware catches rust and fatigue before a cable or spring snaps without warning." }
+    ],
+    servicesIntro: "Every Decatur visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Decatur include:",
+    services: garageServices,
+    localHeading: "Serving Decatur Homeowners, Downtown to Lake Decatur",
+    localParagraphs: [
+      "Decatur garages range from older doors behind Downtown, Fairview Park and Nelson Park homes to attached garages along North Main Street, Eldorado Street and Pershing Road. Older doors fight freeze-thaw cycles and storms; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Decatur coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Decatur do you cover for garage door repair?", answer: "We cover 4 Decatur ZIP codes, including Downtown Decatur, Millikin University, Lake Decatur, Scovill Park, Forsyth, Wyckles Road, North Main Street, South Main Street, Eldorado Street, Pershing Road, Mound Road, Lost Bridge Road, Fairview Park, Nelson Park, Wabash Avenue, Wood Street, Edward Street, West Main Street, East Main Street and Oakland Avenue. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is sticking after a freeze. What should I do?", answer: "Do not force it — ice in the tracks or a bent rail can jam the door and burn out the opener motor. Book an appointment or call (737) 347-0061 and a technician will check the door, seals, tracks and opener and explain what needs fixing before any work starts." },
+      couponFaq,
+      bookingFaq("Decatur", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "indiana",
+    stateName: "Indiana",
+    stateAbbr: "IN",
+    citySlug: "muncie",
+    cityName: "Muncie",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Muncie, IN",
+    description:
+      "Garage door repair in Muncie, IN — springs, cables, openers and ice-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Muncie garages take an east-central Indiana year: lake-effect snow and deep cold off the Great Lakes, road salt tracked into the garage, spring storms rolling up the White River, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Muncie ZIP codes, from Downtown Muncie and Ball State University to Minnetrista, McCulloch Park, Tuhey Park and Halteman Village. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Muncie", "Ball State University", "Minnetrista", "McCulloch Park", "Tuhey Park", "Wheeling Avenue", "Tillotson Avenue", "McGalliard Road", "Broadway Avenue", "Jackson Street", "Main Street", "Walnut Street", "Madison Street", "Bethel Avenue", "Riggin Road", "White River", "Westside", "Eastside", "Heekin Park", "Halteman Village"],
+    zipSummary: "4 ZIP codes across Muncie",
+    problemsHeading: "Garage Door Problems We Repair in Muncie",
+    problemsIntro: "Lake-effect snow, ice, road salt and freeze-thaw cycles shape the failures Muncie homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Ageing Hardware in Older Homes", text: "Many Muncie garages still run their original springs, cables and openers, and decades of freeze-thaw cycles wear them out. A yearly inspection of the lifting hardware catches rust and fatigue before a cable or spring snaps without warning." }
+    ],
+    servicesIntro: "Every Muncie visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Muncie include:",
+    services: garageServices,
+    localHeading: "Serving Muncie Homeowners, Downtown to Ball State",
+    localParagraphs: [
+      "Muncie garages range from older doors behind Downtown, Westside and Eastside homes to attached garages along Wheeling Avenue, Tillotson Avenue and McGalliard Road. Older doors fight ice and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Muncie coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Muncie do you cover for garage door repair?", answer: "We cover 4 Muncie ZIP codes, including Downtown Muncie, Ball State University, Minnetrista, McCulloch Park, Tuhey Park, Wheeling Avenue, Tillotson Avenue, McGalliard Road, Broadway Avenue, Jackson Street, Main Street, Walnut Street, Madison Street, Bethel Avenue, Riggin Road, White River, Westside, Eastside, Heekin Park and Halteman Village. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Muncie", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "maryland",
+    stateName: "Maryland",
+    stateAbbr: "MD",
+    citySlug: "bethesda",
+    cityName: "Bethesda",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Bethesda, MD",
+    description:
+      "Garage door repair in Bethesda, MD — springs, cables, openers and ice-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Bethesda garages take a Washington-area Maryland year: nor'easters and snow off the mid-Atlantic, freeze-thaw winters, road salt tracked into the garage, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Bethesda ZIP codes, from Downtown Bethesda and Bethesda Row to Woodmont Triangle, Chevy Chase, Friendship Heights and Glen Echo Park. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Bethesda", "Woodmont Triangle", "Bethesda Row", "Wisconsin Avenue", "Old Georgetown Road", "River Road", "East-West Highway", "Bradley Boulevard", "Chevy Chase", "Friendship Heights", "Cabin John", "Glen Echo Park", "National Institutes of Health", "Walter Reed", "Cedar Lane", "Battery Lane", "Montgomery Avenue", "Norfolk Avenue", "Hampden Lane", "Auburn Avenue"],
+    zipSummary: "4 ZIP codes across Bethesda",
+    problemsHeading: "Garage Door Problems We Repair in Bethesda",
+    problemsIntro: "Nor'easters, snow, ice, road salt and freeze-thaw cycles shape the failures Bethesda homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Nor'easter-Dented Panels", text: "Nor'easters bring wind-blown debris that dents panels and bends tracks. Damage that looks cosmetic can still throw the door out of balance, so a post-storm check of panels, tracks, rollers and cables is worthwhile before the opener is damaged too." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Bethesda visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Bethesda include:",
+    services: garageServices,
+    localHeading: "Serving Bethesda Homeowners, Downtown to Friendship Heights",
+    localParagraphs: [
+      "Bethesda garages range from older doors behind Woodmont Triangle, Chevy Chase and Friendship Heights homes to attached garages along Wisconsin Avenue, Old Georgetown Road and River Road. Older doors fight snow and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Bethesda coverage spans 4 ZIP codes across the community. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Bethesda do you cover for garage door repair?", answer: "We cover 4 Bethesda ZIP codes, including Downtown Bethesda, Woodmont Triangle, Bethesda Row, Wisconsin Avenue, Old Georgetown Road, River Road, East-West Highway, Bradley Boulevard, Chevy Chase, Friendship Heights, Cabin John, Glen Echo Park, National Institutes of Health, Walter Reed, Cedar Lane, Battery Lane, Montgomery Avenue, Norfolk Avenue, Hampden Lane and Auburn Avenue. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Bethesda", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "maryland",
+    stateName: "Maryland",
+    stateAbbr: "MD",
+    citySlug: "bowie",
+    cityName: "Bowie",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Bowie, MD",
+    description:
+      "Garage door repair in Bowie, MD — springs, cables, openers and snow-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Bowie garages take a Prince George's County year: nor'easters and snow off the mid-Atlantic, freeze-thaw winters, road salt tracked into the garage, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Bowie ZIP codes, from Old Town Bowie and Bowie Town Center to Belair, White Marsh Park, Bowie State University and Woodmore. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Old Town Bowie", "Bowie Town Center", "Belair", "White Marsh Park", "Bowie State University", "Annapolis Road", "Collington Road", "Church Road", "Race Track Road", "Mitchellville Road", "Woodmore", "Fairwood", "Rockledge", "Yorktown", "Kenilworth", "Highbridge Park", "Allen Pond Park", "Bowie Golf Club", "Governor Bridge Road", "Crain Highway"],
+    zipSummary: "4 ZIP codes across Bowie",
+    problemsHeading: "Garage Door Problems We Repair in Bowie",
+    problemsIntro: "Nor'easters, snow, ice, road salt and freeze-thaw cycles shape the failures Bowie homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Bowie visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Bowie include:",
+    services: garageServices,
+    localHeading: "Serving Bowie Homeowners, Old Town to Belair",
+    localParagraphs: [
+      "Bowie garages range from older doors behind Old Town Bowie, Belair and Yorktown homes to large attached garages in Fairwood, Woodmore and Rockledge. Older doors fight snow and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Bowie coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Bowie do you cover for garage door repair?", answer: "We cover 4 Bowie ZIP codes, including Old Town Bowie, Bowie Town Center, Belair, White Marsh Park, Bowie State University, Annapolis Road, Collington Road, Church Road, Race Track Road, Mitchellville Road, Woodmore, Fairwood, Rockledge, Yorktown, Kenilworth, Highbridge Park, Allen Pond Park, Bowie Golf Club, Governor Bridge Road and Crain Highway. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Bowie", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "maryland",
+    stateName: "Maryland",
+    stateAbbr: "MD",
+    citySlug: "frederick",
+    cityName: "Frederick",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Frederick, MD",
+    description:
+      "Garage door repair in Frederick, MD — springs, cables, openers and snow-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Frederick garages take a western Maryland year: snow and ice off the Catoctin Mountains, freeze-thaw winters, road salt tracked into the garage, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Frederick ZIP codes, from Downtown Frederick and Baker Park to Carroll Creek Park, Market Street, Golden Mile and Wormans Mill. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Downtown Frederick", "Baker Park", "Carroll Creek Park", "Market Street", "Patrick Street", "East Street", "Monocacy Boulevard", "Rosemont Avenue", "Seventh Street", "Golden Mile", "West Patrick Street", "Wormans Mill", "Ballenger Creek", "Urbana Pike", "Jefferson Street", "All Saints Street", "Clarke Place", "Hood College", "Fort Detrick", "Frederick Municipal Airport"],
+    zipSummary: "4 ZIP codes across Frederick",
+    problemsHeading: "Garage Door Problems We Repair in Frederick",
+    problemsIntro: "Snow, ice, road salt and freeze-thaw cycles shape the failures Frederick homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Ageing Hardware in Older Homes", text: "Many Frederick garages still run their original springs, cables and openers, and decades of freeze-thaw cycles wear them out. A yearly inspection of the lifting hardware catches rust and fatigue before a cable or spring snaps without warning." }
+    ],
+    servicesIntro: "Every Frederick visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Frederick include:",
+    services: garageServices,
+    localHeading: "Serving Frederick Homeowners, Downtown to Golden Mile",
+    localParagraphs: [
+      "Frederick garages range from older doors behind Downtown, All Saints Street and Clarke Place homes to attached garages along the Golden Mile, Monocacy Boulevard and Ballenger Creek. Older doors fight snow and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Frederick coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Frederick do you cover for garage door repair?", answer: "We cover 4 Frederick ZIP codes, including Downtown Frederick, Baker Park, Carroll Creek Park, Market Street, Patrick Street, East Street, Monocacy Boulevard, Rosemont Avenue, Seventh Street, Golden Mile, West Patrick Street, Wormans Mill, Ballenger Creek, Urbana Pike, Jefferson Street, All Saints Street, Clarke Place, Hood College, Fort Detrick and Frederick Municipal Airport. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Frederick", "Garage Door Repair")
+    ]
+  },
+  {
+    stateSlug: "maryland",
+    stateName: "Maryland",
+    stateAbbr: "MD",
+    citySlug: "laurel",
+    cityName: "Laurel",
+    serviceSlug: "garage-door-repair",
+    serviceTitle: "Garage Door Repair",
+    category: "Garage Door",
+    title: "Garage Door Repair in Laurel, MD",
+    description:
+      "Garage door repair in Laurel, MD — springs, cables, openers and snow-worn doors fixed across 4 ZIPs. Call (737) 347-0061 or book online.",
+    heroImage: garageImage,
+    intro: [
+      "Laurel garages take a central Maryland year: nor'easters and snow off the mid-Atlantic, freeze-thaw winters, road salt tracked into the garage, and humid summers that swell timber doors. Doors here cycle between deep cold and summer heat every year, and the hardware wears in step.",
+      "Home Fix Solution provides garage door repair across 4 Laurel ZIP codes, from Historic Main Street and Laurel Lakes to Laurel Town Center, Baltimore Avenue, Washington Boulevard and Cherry Lane. Our technicians trace the fault to the spring, cable, roller, track, panel or opener, explain the options plainly, and repair the door so it runs safely again.",
+      "Door frozen to the floor, a spring that snapped in a cold snap, or an opener that has stopped answering? Book a two-hour appointment slot online or call us Monday to Saturday, 8 AM to 7 PM."
+    ],
+    areas: ["Historic Main Street", "Laurel Lakes", "Laurel Town Center", "Baltimore Avenue", "Washington Boulevard", "Cherry Lane", "Bowie Road", "Van Dusen Road", "Contee Road", "Muirkirk Road", "Whiskey Bottom Road", "Gorman Avenue", "Laurel Park", "Granville Gude Park", "Riverfront Park", "Patuxent River", "Fort Meade", "Savage", "Maryland City", "Russett"],
+    zipSummary: "4 ZIP codes across Laurel",
+    problemsHeading: "Garage Door Problems We Repair in Laurel",
+    problemsIntro: "Nor'easters, snow, ice, road salt and freeze-thaw cycles shape the failures Laurel homeowners see most:",
+    problems: [
+      { title: "Doors Frozen to the Floor", text: "Meltwater refreezes overnight and seals the door to the concrete, and forcing it bends tracks and burns out the opener motor. A door frozen to the floor should never be forced — we free it safely and check the seal, tracks and opener before it runs again." },
+      { title: "Springs Snapped by Deep Cold", text: "Months below freezing fatigue spring steel until it snaps, leaving the door too heavy to lift or stuck halfway. Springs are wound under high tension, so safe replacement needs a technician and a spring matched to your door's weight." },
+      { title: "Freeze-Thaw Track Damage", text: "Water that seeps into tracks and freezes overnight expands and bends rails, so the door drags, rattles or jams once it thaws. Realigning tracks and renewing worn rollers during a visit restores smooth, quiet travel." },
+      { title: "Road Salt Corrosion", text: "Salt tracked in on cars and boots all winter corrodes springs, cables, hinges and bottom brackets. A yearly inspection of the lifting hardware catches rust before a cable or spring snaps without warning." },
+      { title: "Humidity-Swollen Doors", text: "Long humid summers swell wooden doors and corrode steel hardware, so a door that once ran smoothly starts to drag, stick or rattle. Adjusting tracks and renewing rollers and hardware during a visit restores smooth, quiet travel." }
+    ],
+    servicesIntro: "Every Laurel visit starts with a full-system inspection, so the repair fixes the cause, not just the symptom. Garage door services available in Laurel include:",
+    services: garageServices,
+    localHeading: "Serving Laurel Homeowners, Main Street to Laurel Lakes",
+    localParagraphs: [
+      "Laurel garages range from older doors behind Historic Main Street, Gorman Avenue and Savage homes to attached garages in Laurel Lakes, Russett and Maryland City. Older doors fight snow and salt; larger suburban doors put heavier loads on springs and openers, and our technicians work on all of them.",
+      "Our Laurel coverage spans 4 ZIP codes across the city. When you book, we ask for your ZIP and address first, so your request is matched to the right service path before your appointment slot is confirmed."
+    ],
+    reviewService: "Garage Door Repair",
+    faqs: [
+      { question: "Which parts of Laurel do you cover for garage door repair?", answer: "We cover 4 Laurel ZIP codes, including Historic Main Street, Laurel Lakes, Laurel Town Center, Baltimore Avenue, Washington Boulevard, Cherry Lane, Bowie Road, Van Dusen Road, Contee Road, Muirkirk Road, Whiskey Bottom Road, Gorman Avenue, Laurel Park, Granville Gude Park, Riverfront Park, Patuxent River, Fort Meade, Savage, Maryland City and Russett. Enter your ZIP in the booking form and we will confirm coverage for your address when we call you back." },
+      { question: "My garage door is frozen to the floor. What should I do?", answer: "Do not force it — a door frozen to the floor can bend tracks and burn out the opener motor. Clear loose snow from the bottom of the door if you can do so safely, then book an appointment or call (737) 347-0061 and a technician will free it and check the seal, tracks and opener." },
+      couponFaq,
+      bookingFaq("Laurel", "Garage Door Repair")
+    ]
+  },
 ];
 
 export function getCityPage(state: string, city: string, service: string) {
